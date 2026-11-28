@@ -197,6 +197,7 @@ def page(d, prev, nxt):
     video = (f'<figure class="poster"><h2>{e(vid["title"])}</h2><video controls preload="none" playsinline poster="{vid["poster"]}" src="{vid["src"]}"></video>'
              f'<figcaption>{e(vid["caption"])}' + (f' <a href="{e(vid["credit"]["url"])}" target="_blank" rel="noopener">{e(vid["credit"]["label"])}</a>' if vid.get('credit') else '')
              + '.</figcaption></figure>') if vid else ''
+    # optional hero: raw HTML block shown right under the title (a headline stat)
     # optional dossier: [{heading, html?, table?{cols, rows}, placement?}] — profile sections for organisation pages
     # placement "after_record" hangs a section after the sources table, before the pager
     def dossier_section(s):
@@ -260,6 +261,7 @@ def page(d, prev, nxt):
   <div class="crumbs"><a href="/">War Crimes Safari</a> › <a href="/{SECTION_ANCHOR[d['section']]}">{SECTION_NAME[d['section']]}</a> › {LABEL[d['id']]}</div>
   <h1><span class="num">{LABEL[d['id']]}</span>{d['title']}</h1>
   <div class="meta">{d['date']} · <span class="updated">Last updated <time datetime="{UPDATED[d['id']]}">{nice_date(UPDATED[d['id']])}</time></span></div>
+  {d.get('hero') or ''}
   {'<ul class="why">' + ''.join(f'<li>{b}</li>' for b in d['bullets']) + '</ul>' if d.get('bullets') else ''}{(chr(10)+'  '+f'<div class="notice" style="margin-top:1.1rem">{d["notice"]}</div>') if d.get('notice') else ''}
   <p class="lede">{d['summary']}</p>
   {f'<div class="comment">{d["comment"]}</div>' if d.get('comment') else ''}
