@@ -343,5 +343,14 @@
     }
    }
   ]
- }
+ },
+ "latest": [
+  {
+   "id": "msf-gaza-city-clinic",
+   "short": "Two MSF watchmen, killed at their clinic",
+   "when": "27 Nov 2026",
+   "line": "An Israeli drone strike killed two unarmed watchmen at a marked MSF clinic in Gaza City whose location, MSF says, the army knew; the army says both were Hamas fighters, and has published no evidence.",
+   "official": "The army says the two were “terrorists in Hamas’ military wing” and that no damage was caused to medical infrastructure."
+  }
+ ]
 }
