@@ -279,6 +279,607 @@
       ]
     },
     {
+      "id": "msf-gaza-city-clinic",
+      "slug": "msf-gaza-city-clinic-strike-2026",
+      "section": "developing",
+      "monitor": {
+        "status": "Developing: monitored",
+        "last_checked": "28 Nov 2026, about 20:00 UK time (22:00 Gaza time)",
+        "note": "This entry changes as the record does. Every change is a commit in the public repository."
+      },
+      "title": "Two MSF watchmen killed at a Gaza City clinic: aid workers, says MSF; Hamas, says the army",
+      "date": "27 Nov 2026, shortly before 22:30 Gaza time (20:30 UK time)",
+      "notice": "<b>In one sentence.</b> On the night of 27 November 2026 an Israeli drone strike killed two unarmed watchmen at a marked Médecins Sans Frontières (MSF) clinic in Gaza City whose location, MSF says, the army knew; the army says both men were Hamas fighters planning attacks, but has published no evidence.",
+      "summary": "On the evening of Friday 27 November 2026, an Israeli drone strike hit the premises of an MSF clinic near al-Shifa hospital in western Gaza City, killing two of its watchmen, Ahmed Sofyan Mohammed Abu Hassira, 25, and Moath Yousef Ali Sobeh, according to MSF, which says they were unarmed, on duty, and working at a clearly marked clinic whose location the Israeli army had been told. The army confirmed the strike within about three hours, named the same two men, and said both were members of Hamas's military wing “acting as security guards”, that Sobeh commanded an artillery cell, and that they had recently “advanced plans” for attacks; it has released no evidence for any of this (Reuters, ABC, Al Jazeera, ITV). The killings bring MSF's staff dead in Gaza since October 2023 to 17, by MSF's count; the head of the World Health Organization called the attack “outrageous and unacceptable”.",
+      "bullets": [
+        "<b>Agreed by both sides:</b> Israel struck; two MSF staff died; both worked as guards at an MSF clinic. Both sides even name the same two men.",
+        "<b>MSF's account:</b> unarmed watchmen, on duty, at a marked clinic whose location the army had been given. It calls the army's allegation part of a “pattern” used “to justify the killings of aid workers”.",
+        "<b>The army's account:</b> Hamas military-wing members, one an artillery-cell commander, planning attacks. <b>Evidence published: none.</b> Its denial that it damaged “medical infrastructure” sits beside MSF's own photos of a shrapnel-pocked courtyard and a damaged children's mental-health room.",
+        "<b>Who got heard:</b> MSF's first post on X drew about 1.4 million views; the army's English statement about 165,000. For once, the charity's account travelled further."
+      ],
+      "comment": "Read the army's rebuttal closely. It says the strike “was not directed at a hospital”. MSF never said it was: it said a <i>clinic</i>, its own, and its first statement never mentioned a hospital. The word seems to come from Palestinian media, which, The Times of Israel notes, placed the strike “near al-Shifa hospital”. Denying a claim nobody's main witness made is a familiar move. The question that matters is the one the army hasn't answered with evidence: what made two men guarding a clinic targetable, at the clinic, on duty? If it has that evidence, publishing it would settle the matter. Without it, “Hamas” is a label, not a finding. That is our commentary.",
+      "official": {
+        "url": "https://x.com/IDF/status/2126456222287081538",
+        "label": "Israeli army on X (@IDF), 27 Nov 2026, 23:20 UK time: “ELIMINATED: HAMAS TERRORISTS UNDER HUMANITARIAN COVER”"
+      },
+      "verify": "The army's statements on X (English and Hebrew) name the men and their alleged roles, but attach no photos, documents, intercepts or strike footage. Reuters, ABC, Al Jazeera and ITV each report that no evidence was provided. The only material offered publicly so far came from a commentator, not the army: see <a href=\"#the-only-evidence\">The only “evidence” so far</a>. X view counts were read about 19:55 UK time on 28 November. The Associated Press articles cited by ITV and CBS, and the original Reuters URL, block automated checks; we quote their text from the outlets that republished it.",
+      "figure": {
+        "src": "/img/msf-gaza-city-clinic-strike-2026-courtyard-shrapnel-chair-msf-photo.webp",
+        "alt": "A concrete courtyard wall pocked with dozens of shrapnel holes; a folding chair stands against it, with loose bricks, a black plastic bin and black hose on the dusty ground. MSF's photo of its Gaza City clinic after the strike.",
+        "title": "Where the watchmen were",
+        "caption": "“Damage and debris lie in the courtyard of an MSF clinic in the aftermath of an Israeli drone striking and killing two MSF watchmen in Gaza City. Palestine, 28 November 2026.” MSF's caption. Reuters footage from the scene also showed “a blood-splattered chair and shrapnel damage on the walls outside the clinic”. Photo © Ahmad Shehada/MSF.",
+        "credit": {
+          "label": "Source: MSF ↗",
+          "url": "https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city"
+        }
+      },
+      "dossier": [
+        {
+          "id": "timeline",
+          "heading": "What happened, hour by hour",
+          "html": "<p>Times are UK time (UTC; Gaza is two hours ahead), from the posts' own timestamps on X and the publishers' pages. The strike time is inferred: the first posts naming the dead appeared at 20:26, and at 21:27 a relative wrote that it had happened “an hour ago”.</p><ul><li><b>Before 20:26, Fri 27 Nov</b> (before 22:26 in Gaza): a drone strike hits MSF's clinic compound near al-Shifa hospital in western Gaza City. The first Palestinian posts naming the dead appear at 20:26. WAFA, citing medical sources, says the two were guards for MSF-Belgium, killed “inside the organization's premises”. MSF's Gaza clinic has run since April 2025 and saw over 91,700 people in 2026, about 1,990 a week, according to MSF.</li><li><b>21:27:</b> Hala Abou-Hassira, the Palestinian ambassador to France, posts that “an hour ago” her cousin Ahmed Abou Hassira, 25, was killed in the bombing of the MSF-Belgium clinic where he worked: “Ahmed était le plus gentil d'entre nous” (“Ahmed was the kindest of us”). (<a href=\"https://x.com/HalaAbouHassira/status/2126427607550013800\" target=\"_blank\" rel=\"noopener\">@HalaAbouHassira</a>)</li><li><b>22:04:</b> MSF on X: “a direct hit on MSF”; “Our premises were clearly marked with MSF logos, and their location had been communicated to and was known by the Israeli military.” (<a href=\"https://x.com/MSF/status/2126437061452275776\" target=\"_blank\" rel=\"noopener\">@MSF</a>)</li><li><b>22:31:</b> Euro-Med Human Rights Monitor condemns the attack.</li><li><b>23:02:</b> WHO Director-General Tedros Adhanom Ghebreyesus: “Attacks on health facilities, health workers and humanitarian personnel in #Gaza are outrageous and unacceptable… These attacks MUST STOP.” (<a href=\"https://x.com/DrTedros/status/2126451551632040098\" target=\"_blank\" rel=\"noopener\">@DrTedros</a>)</li><li><b>23:08:</b> The army's Hebrew statement (<a href=\"https://x.com/idfonline/status/2126453039712149753\" target=\"_blank\" rel=\"noopener\">@idfonline</a>); <b>23:20:</b> its English one (<a href=\"https://x.com/IDF/status/2126456222287081538\" target=\"_blank\" rel=\"noopener\">@IDF</a>). Both say the men were Hamas, deny hitting a hospital or damaging medical infrastructure.</li><li><b>00:45, Sat 28 Nov:</b> Joe Truzman, a researcher at the pro-Israel advocacy group HonestReporting, posts photos he says may show one of the men; see below. (<a href=\"https://x.com/JoeTruzman/status/2126477554823692584\" target=\"_blank\" rel=\"noopener\">@JoeTruzman</a>)</li><li><b>Overnight and morning:</b> wire reports (Reuters, AFP, AP) go out. Reuters and AFP note the army gave no evidence. Funerals in Gaza City; the bodies are carried in white sheets bearing MSF's logo (Reuters).</li><li><b>28 Nov:</b> MSF's full statement names both men and says medical activities at the clinic will be suspended “tomorrow”. (<a href=\"https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city\" target=\"_blank\" rel=\"noopener\">MSF</a>)</li><li><b>11:40</b> UNRWA chief Philippe Lazzarini: “This week alone, 5 aid workers including from @MSF and UNRWA have been killed… This not a ceasefire.” <b>19:36</b> UN relief chief Tom Fletcher: “International humanitarian law demands protection of hospitals, clinics, medical and aid workers.”</li></ul>"
+        },
+        {
+          "id": "msf-account",
+          "heading": "MSF's account",
+          "html": "<p>MSF's first post went up less than two hours after the strike. It drew about 1.4 million views on X by the next evening:</p><blockquote class=\"twitter-tweet\" data-dnt=\"true\" data-theme=\"light\"><a href=\"https://x.com/MSF/status/2126437061452275776\" target=\"_blank\" rel=\"noopener\">View the post on X</a></blockquote><p>Its full statement, published on 28 November in English, French and other languages (<a href=\"https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city\" target=\"_blank\" rel=\"noopener\">msf.org</a>, <a href=\"https://www.doctorswithoutborders.org/latest/israeli-drone-strike-kills-two-msf-staff-gaza-city\" target=\"_blank\" rel=\"noopener\">MSF USA</a>, <a href=\"https://www.msf.fr/communiques-presse/msf-denonce-le-meurtre-de-deux-membres-de-son-personnel-a-gaza-par-l-armee-israelienne\" target=\"_blank\" rel=\"noopener\">MSF France</a>), names the men and answers the army directly:</p><blockquote>“In the aftermath of last night's attack, the Israeli authorities have alleged that the two staff members had affiliations with Hamas. We have seen this pattern repeatedly in Gaza, where allegations against humanitarian workers are used after attacks to justify the killings of aid workers and strikes on healthcare facilities. The two colleagues killed were employed by MSF as unarmed watchmen and were carrying out their humanitarian duties when they were killed. Israel carried out a targeted attack on the premises of a fully functioning and identified MSF medical facility.”</blockquote><p>MSF says its efforts to get answers from the army about earlier attacks on its staff have met “nearly two years of procedural delays, a lack of substantive responses, and prolonged inaction”, and it calls for “independent international mechanisms”. It also predicts that Israel “will continue its ongoing smear campaign against MSF”. MSF has said before, as AFP notes, that it takes Israeli allegations about its staff seriously and would “never knowingly employ people engaging in military activity”.</p><p><b>Witnesses.</b> A relative, Ahmad Abu Haseira, told the Associated Press the two men were unarmed and wore MSF uniforms; a local MSF employee, Ahmad Shehada, said they were making their rounds of the clinic when a missile struck (AP, via ITV and CBS). Another relative told AFP Ahmed was “an unarmed civilian with no affiliation to any political faction or military organisation”. A mourner told Al Jazeera: “for three years he did not hide in a school or in a shelter… So why are you targeting him at this time?”</p><div class=\"gallery\"><figure class=\"wide\"><a href=\"/img/msf-gaza-city-clinic-strike-2026-children-mental-health-space-damaged-msf-photo.webp\"><img src=\"/img/msf-gaza-city-clinic-strike-2026-children-mental-health-space-damaged-msf-photo.webp\" alt=\"A small veranda room with toy shelves, children's plastic chairs and drawings on a table; the window frame and panels on the right are blown in and hanging. MSF's photo of the children's mental health space at its Gaza City clinic after the strike.\" loading=\"lazy\"></a><figcaption>“Mental health space for children in MSF's Gaza City clinic after it suffered an Israeli drone strike in the evening of 27 November.” MSF's caption. Photo © Ahmad Shehada/MSF, from <a href=\"https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city\" target=\"_blank\" rel=\"noopener\">MSF</a>. The army says “no damage was caused to medical infrastructure in the area”.</figcaption></figure></div>"
+        },
+        {
+          "id": "army-claim",
+          "heading": "The army's claim, word for word",
+          "html": "<p><b>This section is the Israeli army's allegation, not a finding.</b> Its English post on X, at 23:20 UK time on 27 November:</p><blockquote>“🔴 ELIMINATED: HAMAS TERRORISTS UNDER HUMANITARIAN COVER<br>Ahmed Sufyan Muhammad Ali Abu Hasira &amp; Moaz Yousef Alitsbach were eliminated in a precise strike in Gaza City. Both were terrorists in Hamas' military wing while acting as security guards at a clinic operated by MSF.<br>Prior to the strike, precautionary measures were taken to minimize harm to civilians. Contrary to reports, the strike was not directed at a hospital, and no damage was caused to medical infrastructure in the area.<br>Recently, the terrorists advanced plans to carry out attacks against Israeli civilians &amp; IDF troops. They were eliminated in order to remove the threats they posed.”</blockquote><blockquote class=\"twitter-tweet\" data-dnt=\"true\" data-theme=\"light\"><a href=\"https://x.com/IDF/status/2126456222287081538\" target=\"_blank\" rel=\"noopener\">View the post on X</a></blockquote><p>The Hebrew original (<a href=\"https://x.com/idfonline/status/2126453039712149753\" target=\"_blank\" rel=\"noopener\">@idfonline, 23:08 UK time</a>) says more than the English. In our translation: it calls the second man <i>“the terrorist Ma'ad Yousef Alitsbah, commander of an artillery cell in the military wing of the terror organisation Hamas”</i>; adds <i>“This is another example of the terror organisation Hamas embedding itself in international organisations”</i>; says that <i>“throughout the war and recently in particular”</i> the men advanced attacks and worked to rebuild armed groups' capabilities <i>“in systematic violation of the ceasefire”</i>; and lists the precautions as <i>“precise munitions and aerial observation”</i>. Reuters quotes the army calling the men “terrorists posing as humanitarian workers”; we did not find that phrase in the army's posts on X, so it presumably comes from a statement sent to journalists.</p><p><b>What the army released as evidence: nothing.</b> No photo, document, intercept or strike video is attached to either post, and Reuters, ABC, Al Jazeera and ITV all say none was provided.</p><p><b>A note on names.</b> Both sides name the same two men. The army's “Alitsbach” looks like the Hebrew עליצבח, which is “Ali” and “Subh” run together, transliterated back into English; The Times of Israel renders the same name as “Muath Yousef Ali Subh” (<a href=\"https://www.timesofisrael.com/idf-says-gaza-strike-killed-two-terror-operatives-working-for-doctors-without-borders/\" target=\"_blank\" rel=\"noopener\">ToI</a>). MSF spells it Moath Yousef Ali Sobeh. Many agencies copied “Alitsbach”. That reading is ours.</p>"
+        },
+        {
+          "id": "the-only-evidence",
+          "heading": "The only “evidence” so far",
+          "html": "<p>The only material offered publicly came from a commentator, not the army. Joe Truzman, a researcher and writer at <a href=\"/honestreporting-israel-advocacy-propaganda-media-watchdog/\">HonestReporting, a pro-Israel advocacy group</a>, posted at 00:45 UK time on 28 November (<a href=\"https://x.com/JoeTruzman/status/2126477554823692584\" target=\"_blank\" rel=\"noopener\">@JoeTruzman</a>):</p><blockquote>“A 2022 Al Jazeera photo shows someone with the same name in front of a poster that bears the Qassam (Hamas) emblem. Also, I found another photo of what appears to be a Hamas funeral, showing an individual who closely resembles Soboh. The photos warrant scrutiny. Has MSF looked into it?”</blockquote><p>The Times of Israel embedded the post in its report. Taken at its own words, it shows a matching name and a resemblance, not an identification, and a man photographed in front of a Hamas poster or at a Hamas funeral is not proof of membership of its armed wing, still less of a “continuous combat function” (below). We have not been able to verify the photos. The same Times of Israel report states, in its own voice, that MSF “has repeatedly denied that it employs members of terror groups, despite evidence to the contrary”; it does not say what that evidence is.</p><p>Separately, an account on X posted funeral footage on 28 November, saying it showed gunfire and “Allahu Akbar” around Abu Hassira's body. We have not verified it, and gunfire at Gaza funerals is not, by itself, evidence about the dead man.</p>"
+        },
+        {
+          "id": "evidence",
+          "heading": "Evidence assessment",
+          "table": {
+            "cols": [
+              "Claim",
+              "Who says it",
+              "Status",
+              "What supports it"
+            ],
+            "rows": [
+              [
+                "Israel carried out the strike",
+                "MSF; the army",
+                "<span class=\"st\">acknowledged by both</span>",
+                "The army's own posts on X; MSF's statements"
+              ],
+              [
+                "Two MSF staff were killed, and they are the same two men",
+                "MSF; the army",
+                "<span class=\"st\">acknowledged by both</span>",
+                "MSF: Ahmed Sofyan Mohammed Abu Hassira and Moath Yousef Ali Sobeh. The army: Ahmed Sufyan Muhammad Ali Abu Hasira and Moaz Yousef Alitsbach (Hebrew: Ali Subh run together)"
+              ],
+              [
+                "Both worked as security guards (watchmen) at the clinic",
+                "MSF; the army",
+                "<span class=\"st\">acknowledged by both</span>",
+                "Both sides' statements"
+              ],
+              [
+                "They were unarmed, on duty, in MSF uniforms",
+                "MSF; a relative and an MSF colleague (AP); a relative (AFP)",
+                "<span class=\"st\">MSF &amp; witnesses</span>",
+                "Testimony; the army's published statements don't dispute it"
+              ],
+              [
+                "The clinic was marked and its location given to the army",
+                "MSF",
+                "<span class=\"st\">MSF claim</span>",
+                "MSF statement. MSF says “location”; WAFA's wording is “locations and coordinates”. The army has not addressed it publicly"
+              ],
+              [
+                "The strike hit the clinic's premises",
+                "MSF (“direct hit”); WAFA (“inside the organization's premises”)",
+                "<span class=\"st\">MSF &amp; witnesses</span>",
+                "MSF photos of the courtyard; Reuters footage of shrapnel damage on walls outside the clinic. The army says only that it did not strike “a hospital”"
+              ],
+              [
+                "No damage to medical infrastructure",
+                "The army",
+                "<span class=\"st\">contradicted</span>",
+                "MSF's photos show a damaged children's mental-health room and a shrapnel-pocked courtyard at the clinic; Reuters filmed shrapnel damage outside it. Both are pictures, not a damage survey, and MSF is a party"
+              ],
+              [
+                "Both were Hamas military-wing members; Sobeh an artillery-cell commander",
+                "The army",
+                "<span class=\"st\">army allegation</span>",
+                "None published"
+              ],
+              [
+                "They were planning attacks on Israelis",
+                "The army",
+                "<span class=\"st\">army allegation</span>",
+                "None published"
+              ],
+              [
+                "Precautions: precise munitions, aerial observation",
+                "The army",
+                "<span class=\"st\">army allegation</span>",
+                "None published; unverifiable while foreign press is kept out of Gaza"
+              ],
+              [
+                "Abu Hassira had no political or armed affiliation",
+                "Relatives (AFP); mourners (Al Jazeera); a friend (BBC, via NewsCord)",
+                "<span class=\"st\">testimony</span>",
+                "Not independently verifiable"
+              ],
+              [
+                "A 2022 photo links Sobeh to Hamas",
+                "Joe Truzman (HonestReporting)",
+                "<span class=\"st\">open</span>",
+                "Same name, a resemblance; not an identification; unverified"
+              ],
+              [
+                "WHO's chief condemned the attack",
+                "Tedros Adhanom Ghebreyesus",
+                "<span class=\"st\">verified</span>",
+                "His post on X, 23:02 UK time, 27 Nov"
+              ],
+              [
+                "17 MSF staff killed in Gaza since October 2023",
+                "MSF",
+                "<span class=\"st\">MSF count</span>",
+                "MSF statements"
+              ]
+            ],
+            "note": "<b>acknowledged by both</b>: both MSF and the army say it. <b>army allegation</b>: the army says it and has published nothing to back it. <b>contradicted</b>: published visual evidence points the other way. <b>open</b>: offered, unverified."
+          }
+        },
+        {
+          "id": "the-law",
+          "heading": "What the law says",
+          "html": "<p>The rules below are as the International Committee of the Red Cross states them; how they apply here depends on facts nobody has yet shown.</p><ul><li><b>The clinic</b> is a medical unit. Medical units “must be respected and protected in all circumstances” and lose protection only if used, outside their humanitarian function, to commit acts harmful to the enemy (<a href=\"https://ihl-databases.icrc.org/en/customary-ihl/v1/rule28\" target=\"_blank\" rel=\"noopener\">ICRC customary IHL, Rule 28</a>).</li><li><b>Guards do not cost a medical unit its protection.</b> Treaty law says a medical unit guarded “by a picket or by sentries or by an escort” keeps its protection: <a href=\"https://ihl-databases.icrc.org/en/ihl-treaties/api-1977/article-13\" target=\"_blank\" rel=\"noopener\">Additional Protocol I, Art. 13</a> for civilian medical units (Israel has not ratified the Protocol), and <a href=\"https://ihl-databases.icrc.org/en/ihl-treaties/gci-1949/article-22\" target=\"_blank\" rel=\"noopener\">the First Geneva Convention, Art. 22</a> for military ones (Israel has).</li><li><b>The watchmen</b> were, on MSF's account, civilians, and civilians are protected “unless and for such time as they take a direct part in hostilities” (<a href=\"https://ihl-databases.icrc.org/en/customary-ihl/v1/rule6\" target=\"_blank\" rel=\"noopener\">Rule 6</a>). Under the Geneva rules, medical personnel include staff assigned to the administration of medical units, and they keep their protection unless they commit acts harmful to the enemy (<a href=\"https://ihl-databases.icrc.org/en/customary-ihl/v1/rule25\" target=\"_blank\" rel=\"noopener\">Rule 25</a>). Whether a hired watchman counts as medical personnel is a legal question; either way, on MSF's account, he is a civilian.</li><li><b>The army's case</b> rests on the other side of that line. In the ICRC's <a href=\"https://www.icrc.org/en/publication/0990-interpretive-guidance-notion-direct-participation-hostilities-under-international\" target=\"_blank\" rel=\"noopener\">Interpretive Guidance on direct participation in hostilities</a>, members of an organised armed group whose job is a “continuous combat function” can be targeted even when not fighting. If the army can show that, the men were targetable. If it can't, it killed two civilian employees of a medical charity at their workplace.</li><li><b>Even a lawful target</b> requires precautions and a proportionality judgement that counts expected harm to civilians and civilian objects, including a working clinic (<a href=\"https://ihl-databases.icrc.org/en/customary-ihl/v1/rule14\" target=\"_blank\" rel=\"noopener\">Rule 14</a>). Reuters' summary: “Although medical facilities can lose their protected status under certain conditions, rights groups say Israel has not shown sufficient evidence in many cases to justify its attacks on them during the war.”</li></ul>"
+        },
+        {
+          "id": "reactions",
+          "heading": "WHO and UN reactions",
+          "html": "<p>The WHO chief quoted MSF's post within an hour of it:</p><blockquote class=\"twitter-tweet\" data-dnt=\"true\" data-theme=\"light\"><a href=\"https://x.com/DrTedros/status/2126451551632040098\" target=\"_blank\" rel=\"noopener\">View the post on X</a></blockquote><p>UN relief chief <b>Tom Fletcher</b> (28 Nov, 19:36 UK time): “Outraged by the killing of two @MSF colleagues in an Israeli strike on one of their clinics in Gaza. This week, an @UNRWA aid worker was also killed and three injured in a strike. International humanitarian law demands protection of hospitals, clinics, medical and aid workers.” UNRWA chief <b>Philippe Lazzarini</b> (11:40): “This week alone, 5 aid workers including from @MSF and UNRWA have been killed… This not a ceasefire, it is a war on the people of Gaza, a war that is becoming almost invisible.” Two days before the strike, UN OCHA counted at least 600 aid workers killed in Gaza since October 2023, 13 of them since the ceasefire was announced.</p><p><b>Euro-Med Human Rights Monitor</b>, a Geneva-based group that documents Palestinian casualties, condemned “the systematic targeting of humanitarian personnel and facilities”. Saul Takahashi, a former UN human rights official, told Al Jazeera the attack was “part and parcel of the entire campaign of genocide”. That is his view, not a court's.</p><script async src=\"https://platform.twitter.com/widgets.js\" charset=\"utf-8\"></script>"
+        },
+        {
+          "id": "who-got-heard",
+          "heading": "Who got heard",
+          "table": {
+            "cols": [
+              "Post on X",
+              "Posted (UK time)",
+              "Views"
+            ],
+            "rows": [
+              [
+                "<a href=\"https://x.com/MSF/status/2126437061452275776\" target=\"_blank\" rel=\"noopener\">MSF: “a direct hit on MSF”</a>",
+                "27 Nov, 22:04",
+                "1,425,580"
+              ],
+              [
+                "<a href=\"https://x.com/IDF/status/2126456222287081538\" target=\"_blank\" rel=\"noopener\">Israeli army, English: “Hamas terrorists under humanitarian cover”</a>",
+                "27 Nov, 23:20",
+                "165,341"
+              ],
+              [
+                "<a href=\"https://x.com/HalaAbouHassira/status/2126427607550013800\" target=\"_blank\" rel=\"noopener\">Hala Abou-Hassira, ambassador, on her cousin</a>",
+                "27 Nov, 21:27",
+                "98,592"
+              ],
+              [
+                "<a href=\"https://x.com/DrTedros/status/2126451551632040098\" target=\"_blank\" rel=\"noopener\">WHO chief Tedros</a>",
+                "27 Nov, 23:02",
+                "37,972"
+              ],
+              [
+                "<a href=\"https://x.com/JoeTruzman/status/2126477554823692584\" target=\"_blank\" rel=\"noopener\">Joe Truzman (HonestReporting): the photos</a>",
+                "28 Nov, 00:45",
+                "24,377"
+              ],
+              [
+                "<a href=\"https://x.com/UNLazzarini/status/2126642410121757032\" target=\"_blank\" rel=\"noopener\">UNRWA chief Lazzarini</a>",
+                "28 Nov, 11:40",
+                "10,071"
+              ],
+              [
+                "<a href=\"https://x.com/idfonline/status/2126453039712149753\" target=\"_blank\" rel=\"noopener\">Israeli army, Hebrew</a>",
+                "27 Nov, 23:08",
+                "10,024"
+              ]
+            ],
+            "note": "X's own view counts, read about 19:55 UK time on 28 November. Compare <a href=\"/nasser-hospital-strike-surgical-building-ceasefire-november-2026/\">Nasser Hospital two weeks earlier</a>, where the army's posts outdrew Gaza's by roughly 280 to one. Reach also reflects audience size and who reposted."
+          }
+        },
+        {
+          "id": "how-it-was-reported",
+          "heading": "How it was headlined",
+          "html": "<p>NewsCord, an automated aggregator, compared 69 outlets on this story. We read the headlines ourselves. Each one makes a choice: who is the subject, who is the actor, and whose word becomes fact.</p>",
+          "table": {
+            "cols": [
+              "Outlet",
+              "Headline",
+              "Whose framing"
+            ],
+            "rows": [
+              [
+                "Times of Israel",
+                "IDF says Gaza strike killed two terror operatives working for Doctors Without Borders",
+                "The army's, attributed"
+              ],
+              [
+                "Ynet",
+                "IDF eliminates two Hamas terrorists working for Doctors Without Borders in Gaza, military says",
+                "The army's, attributed at the end"
+              ],
+              [
+                "Jerusalem Post",
+                "IDF kills two Hamas terrorists linked to Doctors Without Borders clinic (page title; the headline adds “military says”)",
+                "The army's; the page title states it as fact"
+              ],
+              [
+                "NDTV (AFP)",
+                "Israel Says Killed 2 'Terrorists' Working At Doctors Without Borders Clinic In Gaza",
+                "The army's, in quote marks"
+              ],
+              [
+                "CBS News",
+                "Israeli strike kills 2 Doctors Without Borders guards whom Israel claims were Hamas fighters",
+                "Both, each attributed"
+              ],
+              [
+                "Al Jazeera",
+                "Israeli ‘direct hit’ on Doctors Without Borders Gaza clinic kills 2 staff",
+                "MSF's"
+              ],
+              [
+                "The Guardian",
+                "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+                "MSF's, attributed"
+              ],
+              [
+                "Reuters",
+                "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
+                "MSF's; “outside” the clinic"
+              ],
+              [
+                "ITV News",
+                "Two MSF staff killed in Israeli strike near Gaza City clinic",
+                "Neutral; “near” the clinic"
+              ],
+              [
+                "ABC News (Australia)",
+                "Two killed in Israeli air strike on Doctors Without Borders building in Gaza",
+                "Neutral; the dead unnamed as staff"
+              ]
+            ],
+            "note": "“On”, “outside” or “near” the clinic: the prepositions differ, and so does the picture. MSF says the strike hit its premises, where the watchmen were posted."
+          }
+        },
+        {
+          "id": "context",
+          "heading": "Context",
+          "html": "<ul><li><b>The ceasefire.</b> A US-brokered ceasefire took effect in October 2025. Since then more than 1,650 Palestinians have been killed (AFP tally from Gaza health ministry data; the Guardian and Al Jazeera put it at 1,705), and the army says seven soldiers and a civilian contractor. More than 100 aid and rights groups call it a ceasefire “in name only” (<a href=\"https://reliefweb.int/report/occupied-palestinian-territory/ceasefire-name-deprivation-practice-one-year-gazas-failed-peace-plan-november-2026\" target=\"_blank\" rel=\"noopener\">ReliefWeb, 19 Nov 2026</a>). The strike came amid a stepped-up Israeli campaign of targeted killings of Hamas figures in Gaza that week (Ynet, CNN, Dawn).</li><li><b>Israel and MSF.</b> In January 2026 Israel revoked the operating licences of more than a dozen international aid groups, MSF among them, after they did not complete a new registration process. COGAT, the Israeli body that runs aid access to Gaza, accused MSF of refusing to hand over a list of its staff and said MSF employees had previously been identified as Hamas and Islamic Jihad members (Ynet). MSF says the requirements threaten its medical work. Earlier in 2026 MSF itself suspended some hospital work in Gaza over the presence of gunmen (Reuters).</li><li><b>Two weeks earlier,</b> on 12 November, an Israeli strike hit the surgical building of Nasser Hospital, killing six, including a surgeon. The army said it was targeting a Hamas commander; MSF condemned “another deadly attack”. See <a href=\"/nasser-hospital-strike-surgical-building-ceasefire-november-2026/\">our record of that strike</a>.</li><li><b>Six days earlier,</b> on 21 November, a strike on a vehicle carrying food in Tel al-Hawa, also in Gaza City, killed three men the army called Islamic Jihad operatives and Gaza called aid workers. See <a href=\"/tel-al-hawa-gaza-city-strike-vehicle-food-world-central-kitchen-islamic-jihad-november-2026/\">Tel al-Hawa</a>. The pattern is the same: killed first, labelled after, evidence pending.</li><li><b>Earlier attacks on aid and medical workers</b> on this site: <a href=\"/wck-strike/\">World Central Kitchen's seven, April 2024</a>, where the army later admitted “a grave mistake”; <a href=\"/rafah-paramedics/\">the 15 Rafah emergency workers, March 2025</a>; <a href=\"/doctors-under-fire/\">Gaza's health workers under fire</a>.</li></ul>"
+        },
+        {
+          "id": "open-questions",
+          "heading": "Open questions",
+          "html": "<ol><li>What evidence does the army have that either man belonged to Hamas's armed wing, and that Sobeh commanded an artillery cell? Will it publish it, or give it to MSF?</li><li>What “plans” for attacks? When, where, against whom?</li><li>Did the army know it was striking inside a marked MSF compound whose location it held? Who approved the strike, and what harm to the clinic did they expect?</li><li>Why strike them on duty at the clinic, rather than elsewhere? A mourner asked the same: “for three years he did not hide.”</li><li>Did MSF vet both men, and has it been given any information about them by Israel before or since? (COGAT says MSF refused to hand over staff lists.)</li><li>Will anyone investigate? MSF says nearly two years of requests about earlier deaths produced “prolonged inaction”.</li></ol>"
+        },
+        {
+          "id": "sources-sorted",
+          "heading": "The sources, sorted: 45 links are not 45 witnesses",
+          "placement": "after_record",
+          "html": "<p>A research list circulated with this story had 45 links. Many repeat the same three wire stories (Reuters, AFP, AP) or MSF's single statement. Here is what each actually is.</p><ul><li><b>Primary statements (the parties themselves):</b> MSF's statement, published by MSF International, USA, UK, France and South Asia (one text, five sites); MSF's two posts on X; the army's English and Hebrew posts on X; the WHO chief, UN relief chief, UNRWA chief, Euro-Med Monitor and the ambassador, on X.</li><li><b>Original journalism (own reporting or interviews):</b> Reuters (Emma Farge, Nidal al-Mughrabi; footage from the scene); AFP (relatives, funeral footage); AP (relative, MSF employee; we read it via ITV and CBS); Al Jazeera (mourners, analysts); The Guardian (William Christou); BBC (a friend, quoted by NewsCord); The Times of Israel (Emanuel Fabian); Ynet; The Jerusalem Post; CNN (via Egypt Independent); WAFA (medical sources).</li><li><b>Syndicated copies (same text, different site):</b> Reuters on Investing.com, Al-Monitor, Internazionale, RTÉ and Modern Ghana; AFP on Arab News, Arab News Pakistan, L'Orient Today, Dawn, NDTV and Malay Mail; VoM News retelling Euro-Med's post. Al-Monitor's two URLs lead to the same article.</li><li><b>Commentary and aggregation:</b> NewsCord (automated comparison of 69 outlets); Joe Truzman (HonestReporting) on X; Quds News Network.</li><li><b>Context, not this strike:</b> OCHA's 26 November report; the ReliefWeb ceasefire scorecard; MSF's 12 November Nasser statement; the EU Commissioner's 23 November speech; Al Jazeera's 26 November report on ceasefire talks.</li><li><b>Could not be checked or dropped:</b> UOL (Brazil) returns “not found”: dropped. The original Reuters URL, both AP articles (the 28 November report and the 26 November roundup), MarketScreener and the Washington Post's article body block automated readers: the Post's headline is confirmed; the rest are kept off the record table, and their text is quoted only where a verified republication carries it.</li></ul>"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city",
+          "source": "MSF International",
+          "headline": "MSF condemns Israeli drone strike that killed two staff working in Gaza City clinic",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.doctorswithoutborders.org/latest/israeli-drone-strike-kills-two-msf-staff-gaza-city",
+          "source": "MSF USA",
+          "headline": "Israeli drone strike kills two MSF staff in Gaza City",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://msf.org.uk/article/gaza-msf-condemns-israeli-strike-killing-two-msf-staff",
+          "source": "MSF UK",
+          "headline": "Gaza: MSF condemns Israeli strike killing two MSF staff",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.msf.fr/communiques-presse/msf-denonce-le-meurtre-de-deux-membres-de-son-personnel-a-gaza-par-l-armee-israelienne",
+          "source": "MSF France",
+          "headline": "MSF dénonce le meurtre de deux membres de son personnel à Gaza par l’armée israélienne",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://msfsouthasia.org/msf-condemns-the-israeli-drone-strike-that-killed-two-msf-staff-working-in-gaza-city-clinic/",
+          "source": "MSF South Asia",
+          "headline": "MSF condemns the Israeli drone strike that killed two MSF staff working in Gaza city clinic",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://x.com/MSF/status/2126437061452275776",
+          "source": "MSF International on X",
+          "headline": "“This is a direct hit on MSF, bringing the total number of MSF colleagues killed in Gaza to 17.”",
+          "published": "2026-11-27"
+        },
+        {
+          "url": "https://x.com/MSF/status/2126711581429965023",
+          "source": "MSF International on X",
+          "headline": "“An Israeli drone strike has killed two of our staff working as unarmed watchmen at our clinic in Gaza City.”",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://x.com/DrTedros/status/2126451551632040098",
+          "source": "Tedros Adhanom Ghebreyesus (WHO) on X",
+          "headline": "“Attacks on health facilities, health workers and humanitarian personnel in #Gaza are outrageous and unacceptable.”",
+          "published": "2026-11-27"
+        },
+        {
+          "url": "https://x.com/UNReliefChief/status/2126762166560620786",
+          "source": "Tom Fletcher (UN relief chief) on X",
+          "headline": "“Outraged by the killing of two @MSF colleagues in an Israeli strike on one of their clinics in Gaza.”",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://x.com/UNLazzarini/status/2126642410121757032",
+          "source": "Philippe Lazzarini (UNRWA) on X",
+          "headline": "“This week alone, 5 aid workers including from @MSF and UNRWA have been killed.”",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://x.com/EuroMedHR/status/2126443878400041298",
+          "source": "Euro-Med Monitor on X",
+          "headline": "“Euro-Med Monitor strongly condemns Israel’s attack on a clearly marked @MSF clinic in Gaza”",
+          "published": "2026-11-27"
+        },
+        {
+          "url": "https://x.com/HalaAbouHassira/status/2126427607550013800",
+          "source": "Hala Abou-Hassira (Palestinian ambassador to France) on X",
+          "headline": "“Il y a une heure, mon cousin Ahmed Abou Hassira (25 ans) a été assassiné…”",
+          "published": "2026-11-27",
+          "stance": "pro-palestinian"
+        },
+        {
+          "url": "https://www.investing.com/news/world-news/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says-5054212",
+          "source": "Reuters (via Investing.com)",
+          "headline": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.al-monitor.com/originals/2026/11/msf-charity-condemns-israeli-drone-strike-killed-two-staff-outside-gaza-clinic",
+          "source": "Reuters (via Al-Monitor)",
+          "headline": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/28/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says",
+          "source": "Reuters (via Internazionale)",
+          "headline": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.rte.ie/news/middle-east/2026/1128/1600979-israeli-gaza/",
+          "source": "RTÉ (Reuters)",
+          "headline": "MSF condemns Israel strike after two staff killed in Gaza",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.modernghana.com/news/1548813/israeli-strike-killed-two-staff-outside-gaza-clini.html",
+          "source": "Modern Ghana (Reuters)",
+          "headline": "Israeli strike killed two staff outside Gaza clinic, medical charity MSF says",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+          "source": "The Guardian",
+          "headline": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.itv.com/news/2026-11-28/two-msf-staff-killed-in-israeli-strike-near-gaza-city-clinic",
+          "source": "ITV News (AP)",
+          "headline": "Two MSF staff killed in Israeli strike near Gaza City clinic",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/",
+          "source": "CBS News (with AP)",
+          "headline": "Israeli strike kills 2 Doctors Without Borders guards whom Israel claims were Hamas fighters",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.washingtonpost.com/world/2026/11/28/israeli-strike-gaza-kills-2-doctors-without-borders-staff-charity-says/",
+          "source": "The Washington Post",
+          "headline": "Israeli strike on Gaza kills 2 Doctors Without Borders staff, charity says",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.abc.net.au/news/2026-11-28/two-killed-israeli-air-strike-gaza-msf/107438266",
+          "source": "ABC News (Australia)",
+          "headline": "Two killed in Israeli air strike on Doctors Without Borders building in Gaza",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff",
+          "source": "Al Jazeera",
+          "headline": "Israeli ‘direct hit’ on Doctors Without Borders Gaza clinic kills 2 staff",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.thenationalnews.com/news/mena/2026/11/28/msf-outraged-over-israels-killing-of-two-employees-in-gaza/",
+          "source": "The National",
+          "headline": "MSF ‘outraged’ over Israel’s killing of two employees in Gaza",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.egyptindependent.com/msf-outraged-as-two-workers-killed-in-israeli-strike-on-gaza/",
+          "source": "Egypt Independent (CNN)",
+          "headline": "MSF ‘outraged’ as two workers killed in Israeli strike on Gaza",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.arabnews.com/middle-east/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza-3014339",
+          "source": "Arab News (AFP)",
+          "headline": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.arabnews.pk/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-3008309",
+          "source": "Arab News Pakistan (AFP)",
+          "headline": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://today.lorientlejour.com/article/1555903/israeli-strike-kills-two-doctors-without-borders-staff.html",
+          "source": "L'Orient Today (AFP)",
+          "headline": "Israeli strike kills two Doctors Without Borders staff",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.dawn.com/news/2047658",
+          "source": "Dawn (AFP)",
+          "headline": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.ndtv.com/world-news/israel-says-killed-2-terrorists-working-at-doctors-without-borders-clinic-in-gaza-12387281",
+          "source": "NDTV (AFP)",
+          "headline": "Israel Says Killed 2 'Terrorists' Working At Doctors Without Borders Clinic In Gaza",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.malaymail.com/news/world/2026/11/28/doctors-without-borders-says-israel-hit-marked-clinic-in-gaza-killing-two-staff-who-chief-slams-outrageous-attack/245150",
+          "source": "Malay Mail (AFP)",
+          "headline": "Doctors Without Borders says Israel hit marked clinic in Gaza, killing two staff; WHO chief slams ‘outrageous’ attack",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://cadenaser.com/nacional/2026/11/28/medicos-sin-fronteras-denuncia-que-israel-ha-matado-a-dos-de-sus-trabajadores-en-un-ataque-en-ciudad-de-gaza-cadena-ser/",
+          "source": "Cadena SER",
+          "headline": "Médicos Sin Fronteras denuncia que Israel ha matado a dos de sus trabajadores en un ataque en ciudad de Gaza",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.timesofisrael.com/idf-says-gaza-strike-killed-two-terror-operatives-working-for-doctors-without-borders/",
+          "source": "The Times of Israel",
+          "headline": "IDF says Gaza strike killed two terror operatives working for Doctors Without Borders",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-gaza-strike-killed-two-terrorists-working-for-doctors-without-borders/",
+          "source": "The Times of Israel (live blog)",
+          "headline": "IDF says Gaza strike killed two terror operatives working for Doctors Without Borders",
+          "published": "2026-11-27"
+        },
+        {
+          "url": "https://www.ynetnews.com/article/bysj4opj7g",
+          "source": "Ynet",
+          "headline": "IDF eliminates two Hamas terrorists working for Doctors Without Borders in Gaza, military says",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.jpost.com/israel-news/defense-news/article-916350",
+          "source": "The Jerusalem Post",
+          "headline": "IDF kills two Hamas terrorists who also worked for Doctors Without Borders, military says",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://newscord.org/article/doctors-without-borders-says-israeli-strike-killed-two-guards-at-gaza-clinic--Story_20261127_DoctorsWithoutBorder63b275b6",
+          "source": "NewsCord (aggregator)",
+          "headline": "Israeli Air Strike Kills Two Doctors Without Borders Staff Near Al-Shifa Hospital in Gaza: 69 outlets compared",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://english.wafa.ps/Pages/Details/177366",
+          "source": "WAFA",
+          "headline": "MSF calls for accountability after Israeli strike kills two staff members at Gaza City clinic",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://qudsnen.com/post?id=68668&slug=msf-says-israeli-direct-hit-on-gaza-clinic-kills-two-staff-systematic-targeting",
+          "source": "Quds News Network",
+          "headline": "MSF Says Israeli ‘Direct Hit’ on Gaza Clinic Kills Two Staff: ‘Systematic Targeting’",
+          "published": "2026-11-28",
+          "stance": "pro-palestinian"
+        },
+        {
+          "url": "https://vomnews.in/euro-med-human-rights-monitor-condemns-attack-on-gaza-msf-clinic-says-two-staff-killed/",
+          "source": "VoM News",
+          "headline": "Euro-Med Human Rights Monitor Condemns Attack on Gaza MSF Clinic, Says Two Staff Killed",
+          "published": "2026-11-28"
+        },
+        {
+          "url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+          "source": "UN OCHA (context)",
+          "headline": "Humanitarian Situation Report | 26 November 2026",
+          "published": "2026-11-26"
+        },
+        {
+          "url": "https://www.unocha.org/publications/report/occupied-palestinian-territory/opt-humanitarian-situation-report-26-november-2026",
+          "source": "UN OCHA (context)",
+          "headline": "oPt: Humanitarian Situation Report | 26 November 2026",
+          "published": "2026-11-26"
+        },
+        {
+          "url": "https://reliefweb.int/report/occupied-palestinian-territory/ceasefire-name-deprivation-practice-one-year-gazas-failed-peace-plan-november-2026",
+          "source": "ReliefWeb (context)",
+          "headline": "Ceasefire in Name, Deprivation in Practice: One Year of Gaza's Failed Peace Plan (November 2026)",
+          "published": "2026-11-19"
+        },
+        {
+          "url": "https://prezly.msf.org.uk/msf-gaza-msf-condemns-another-deadly-attack-on-nasser-hospital",
+          "source": "MSF UK (context)",
+          "headline": "MSF GAZA: MSF condemns another deadly attack on Nasser hospital",
+          "published": "2026-11-12"
+        },
+        {
+          "url": "https://www.doctorswithoutborders.org/latest/our-response-israel-gaza-war",
+          "source": "MSF USA (context)",
+          "headline": "What's happening in Gaza? MSF response to the Gaza crisis"
+        },
+        {
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2581",
+          "source": "European Commission (context)",
+          "headline": "Speech by Commissioner Lahbib on the Humanitarian Situation in Gaza at the European Parliament",
+          "published": "2026-11-23"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/26/qatari-egyptian-leaders-discuss-gaza-ceasefire-and-regional-security",
+          "source": "Al Jazeera (context)",
+          "headline": "Qatari, Egyptian leaders discuss Gaza ‘ceasefire’ and regional security",
+          "published": "2026-11-26"
+        },
+        {
+          "url": "https://x.com/IDF/status/2126456222287081538",
+          "source": "Israeli army (@IDF) on X",
+          "headline": "“ELIMINATED: HAMAS TERRORISTS UNDER HUMANITARIAN COVER”",
+          "published": "2026-11-27"
+        },
+        {
+          "url": "https://x.com/idfonline/status/2126453039712149753",
+          "source": "Israeli army (@idfonline) on X, Hebrew",
+          "headline": "“מחבלים בחסות של עובדים הומניטריים” (“Terrorists under the cover of humanitarian workers”)",
+          "published": "2026-11-27"
+        },
+        {
+          "url": "https://x.com/JoeTruzman/status/2126477554823692584",
+          "source": "Joe Truzman (HonestReporting) on X",
+          "headline": "“A 2022 Al Jazeera photo shows someone with the same name in front of a poster that bears the Qassam (Hamas) emblem.”",
+          "published": "2026-11-28",
+          "stance": "pro-israel"
+        }
+      ]
+    },
+    {
       "id": "hind-rajab",
       "section": "main",
       "title": "Killing of Hind Rajab, her family, and two paramedics in Gaza City",
