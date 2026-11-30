@@ -20,7 +20,8 @@
       "dossier": "optional [{id?, heading, html?, table?{cols, rows, note?}}] — evidence and profile sections before the source table",
       "figures": "optional list of extra posters, same shape as figure, shown below it",
       "subsection_of": "optional parent incident id; a focused sub-entry does not advance the main incident numbering",
-      "label_suffix": "letter appended to the parent number for a sub-entry, e.g. B yields 07B"
+      "label_suffix": "letter appended to the parent number for a sub-entry, e.g. B yields 07B",
+      "number": "stable incident number for main/closers entries (01, 02, …). Never renumber: a new entry takes the next free number, wherever it sits."
     }
   },
   "incidents": [
@@ -882,6 +883,7 @@
     {
       "id": "hind-rajab",
       "section": "main",
+      "number": 1,
       "title": "Killing of Hind Rajab, her family, and two paramedics in Gaza City",
       "date": "29 Jan 2024 (bodies recovered 10 Feb 2024)",
       "summary": "Six-year-old Hind Rajab was killed on 29 January 2024 along with six family members when, according to the Palestine Red Crescent Society and subsequent investigations, Israeli tank fire struck the car in which they were fleeing Gaza City's Tal al-Hawa neighborhood; two Red Crescent paramedics dispatched to rescue her after she spent hours on the phone with emergency dispatchers were also killed when their ambulance was struck. Investigations by Forensic Architecture, The Washington Post, and Sky News concluded that Israeli tanks were present at the scene and that one likely fired 335 rounds into the car from close range, contradicting the Israeli military's initial claim that its forces were not in the area.",
@@ -971,6 +973,7 @@
     {
       "id": "nasser-double-tap",
       "section": "main",
+      "number": 2,
       "title": "Double-tap strike on Nasser Hospital kills journalists and rescuers",
       "date": "25 Aug 2025",
       "summary": "On 25 August 2025, Israeli forces struck Nasser Hospital in Khan Younis twice in quick succession, with the second strike hitting rescuers and journalists who had gathered at the scene of the first, an attack partly captured on a Reuters live camera feed. Gaza health officials said at least 20 people were killed, including five journalists working with Reuters, the Associated Press, Al Jazeera and other outlets; the Israeli military said the journalists were not the target and that a preliminary inquiry found troops had aimed at what they identified as a Hamas camera, while the UN Secretary-General and press-freedom groups called for an independent investigation.",
@@ -1199,6 +1202,7 @@
     {
       "id": "hospital-rocket-jump",
       "section": "main",
+      "number": 3,
       "title": "Strike on tent camp at Al-Aqsa Martyrs Hospital, Deir al-Balah",
       "date": "14 Oct 2024",
       "summary": "On 14 October 2024, an Israeli airstrike hit a tent camp for displaced people on the grounds of the Al-Aqsa Martyrs Hospital in Deir al-Balah, killing at least four people and injuring dozens, according to Gaza health officials, and igniting a fire that Doctors Without Borders said destroyed shelters housing 37 families. Widely shared footage verified by NBC News showed people burning alive, including a man lying on a bed reportedly attached to an IV drip; the Israeli military said it targeted a Hamas command center at the site, which Doctors Without Borders said it had no knowledge of.",
@@ -1309,6 +1313,7 @@
     {
       "id": "ghf-aid-shootings",
       "section": "main",
+      "number": 4,
       "title": "Killings of Palestinians seeking food at GHF aid distribution sites",
       "date": "27 May – October 2025 (recurring incidents)",
       "summary": "From late May 2025, Palestinians seeking food at distribution sites run by the US- and Israeli-backed Gaza Humanitarian Foundation were repeatedly fired upon; the UN human rights office reported that by mid-August 2025, 994 of the 1,760 Palestinians killed while seeking food since 27 May had died in the vicinity of GHF sites, with witnesses, Gaza health officials, and UN bodies attributing most of the killings to Israeli forces. In June 2025, Haaretz quoted Israeli soldiers who said commanders ordered them to fire on unarmed crowds near the sites — one called the area a \"killing field\" — allegations the Israeli military and government denied, with Netanyahu calling the report a \"blood libel.\"",
@@ -1422,6 +1427,7 @@
     {
       "id": "jenin-execution",
       "section": "main",
+      "number": 5,
       "title": "Killing of two surrendering Palestinian men during Israeli raid in Jenin",
       "date": "27 Nov 2025",
       "summary": "On 27 November 2025, Israeli forces shot dead two Palestinian men, Al-Muntasir Billah Abdullah, 26, and Youssef Asasa, 37, during a raid in Jenin in the occupied West Bank, after video showed the men emerging from a building with their hands raised and shirts lifted in apparent surrender. The UN human rights office said it was appalled by what it called a \"summary execution,\" the rights group B'Tselem said the footage showed an execution of men who had surrendered, and the Israeli military said the men were wanted militants and that it was investigating the incident.",
@@ -1535,6 +1541,7 @@
     {
       "id": "baby-cigarette",
       "section": "main",
+      "number": 6,
       "title": "Gaza toddler returned from Israeli detention with reported cigarette burns",
       "date": "19 Mar 2026",
       "summary": "On 19 March 2026, Israeli forces detained 21-month-old Jawad Abu Nassar and his father Osama near the al-Maghazi refugee camp in central Gaza, and the toddler was handed back through the Red Cross about ten hours later with circular wounds on his legs that his family and doctors at a Gaza hospital said were consistent with deliberate cigarette burns. The Israeli military rejected the abuse allegations as unfounded, suggesting the marks were splinter or shrapnel injuries, while the father reportedly remained in detention.",
@@ -1696,6 +1703,7 @@
     {
       "id": "sde-teiman-dogs",
       "section": "main",
+      "number": 7,
       "title": "Torture and sexual violence against Palestinian detainees",
       "date": "October 2023 onward; principal documentation May–August 2024",
       "summary": "According to UN OHCHR reporting and testimonies from released detainees, Palestinians held at Israel's Sde Teiman military detention facility were subjected to systematic torture and severe sexual and gender-based violence, including dogs being set on shackled detainees, with some testimonies collected by UN bodies and human-rights organizations alleging dog-involved sexual assault. Israeli whistleblowers who worked at the facility corroborated accounts of abuse in a CNN investigation, and UN experts described the reported treatment as flagrant violations of international law, while Israel has denied the specific allegations. A November 2025 investigation by Physicians for Human Rights–Israel (PHRI) documented at least 94 Palestinian deaths across Israeli detention facilities between 7 October 2023 and 31 August 2025; this wider custody record is featured below.",
@@ -2079,6 +2087,7 @@
     {
       "id": "organs-missing",
       "section": "main",
+      "number": 8,
       "title": "Returned bodies of Palestinians show signs of abuse; Gaza officials allege organ removal",
       "date": "Oct 2025 – Feb 2026 (ceasefire-era body returns; earlier returns from 2023 onward)",
       "summary": "During the ceasefire exchanges beginning in October 2025, Israel returned hundreds of Palestinian bodies to Gaza via the ICRC, and Gaza health officials and forensic doctors said many arrived bound, blindfolded, or bearing marks of torture and execution, with some allegedly missing corneas, livers, kidneys, and other organs. Gaza's government media office called for an international investigation into alleged organ theft, while Israel denied the accusations and Gaza forensic doctors noted they lack the equipment to conclusively confirm or refute organ removal.",
@@ -2173,6 +2182,7 @@
     {
       "id": "right-to-rape",
       "section": "main",
+      "number": 9,
       "title": "Sde Teiman detainee abuse case: base stormings and the fall of Israel's top military lawyer",
       "date": "29 Jul 2024 (arrests and base stormings); Oct–Nov 2025 (Military Advocate General's resignation and arrest)",
       "summary": "On 29 July 2024, after Israeli military police detained reservists suspected of severely sexually abusing a Palestinian detainee at the Sde Teiman detention facility, far-right mobs that included Knesset members and government ministers stormed the Sde Teiman and Beit Lid bases, while some Israeli lawmakers and commentators publicly defended the soldiers' actions against the detainee, according to Al Jazeera and CBS News. Leaked surveillance video of the alleged assault was broadcast by Israel's Channel 12 in August 2024, and in October–November 2025 Military Advocate General Maj. Gen. Yifat Tomer-Yerushalmi resigned, was formally dismissed, and was arrested after admitting she had authorized the leak, according to CNN.",
@@ -2301,6 +2311,7 @@
     {
       "id": "wck-strike",
       "section": "main",
+      "number": 10,
       "title": "Israeli drone strikes kill seven World Central Kitchen aid workers",
       "date": "1 Apr 2024",
       "summary": "On 1 April 2024, three successive Israeli drone strikes hit a clearly marked World Central Kitchen convoy near Deir al-Balah, Gaza, killing seven aid workers from Australia, Poland, the United Kingdom, Palestine, and a US-Canada dual citizen, even though the charity said it had coordinated the route with the Israeli military. The Israel Defense Forces acknowledged the convoy traveled a preapproved, deconflicted route, called the attack a grave mistake stemming from misidentification, and dismissed two officers, while WCK and the victims' home governments rejected the internal inquiry and demanded an independent investigation.",
@@ -2426,6 +2437,7 @@
     {
       "id": "children-sniped",
       "section": "main",
+      "number": 11,
       "title": "Children in Gaza treated for single gunshot wounds to the head or chest",
       "date": "October 2023 – July 2025 (de Volkskrant investigation published 2025; European Press Prize 2026)",
       "summary": "Foreign doctors and nurses who volunteered in Gaza reported treating children with single gunshot wounds to the head or chest as a recurring pattern rather than a stray-fire accident: in the 2025 de Volkskrant investigation “What the wounds are telling us” — awarded the 2026 European Press Prize for Distinguished Reporting — Willem Feenstra and Maud Effting interviewed 17 international doctors and one nurse who had worked across six hospitals and four clinics, 15 of whom described a combined 114 children aged 15 and under shot once in the head or chest, most of whom died, and two forensic pathologists who reviewed the imagery concluded the wounds were highly likely to be long-distance shots aimed with military-grade ammunition. Earlier accounts converge with it: 45 American clinicians wrote to the White House in July 2024 that they treated pre-teen children shot in the head and chest daily, 44 of 65 healthcare workers surveyed by the New York Times in October 2024 reported the same, and a BBC World Service investigation documented 168 children shot between October 2023 and July 2025, 95 of them hit in the head or chest — all of which Israel denies, saying its forces do not deliberately target civilians.",
@@ -2567,6 +2579,7 @@
     {
       "id": "flour-massacre",
       "section": "main",
+      "number": 12,
       "title": "Al-Rashid Street aid convoy killings, Gaza City",
       "date": "29 Feb 2024",
       "summary": "On 29 February 2024, at least 112 Palestinians were killed and roughly 760 wounded around an aid-flour convoy at the Nabulsi roundabout on al-Rashid Street in Gaza City; witnesses and Gaza health officials said Israeli forces fired on the crowd, while the Israeli military said most victims were trampled or run over in a crush around the trucks. UN experts condemned the killings and called for accountability, and a CNN review of video evidence and witness testimony, assessed by forensic experts, cast doubt on the Israeli military's timeline, indicating gunfire began before the stated start of the convoy crossing.",
@@ -2664,6 +2677,7 @@
     {
       "id": "doctors-under-fire",
       "section": "main",
+      "number": 13,
       "title": "Attacks on Gaza health workers and the documentary \"Gaza: Doctors Under Attack\"",
       "date": "Documented events Oct 2023–2025; film broadcast July 2025",
       "summary": "The 2025 documentary \"Gaza: Doctors Under Attack\" — originally commissioned by the BBC under the title \"Gaza: Medics Under Fire\" and broadcast by Channel 4 in July 2025 after the BBC dropped it — presents testimony from Palestinian health workers about Israeli military attacks on Gaza's hospitals and the killing, detention, and alleged torture of medical staff. According to Physicians for Human Rights–Israel, around 250 health workers have been taken from Gaza into Israeli detention since October 2023 and at least six have died in custody, including Al-Shifa surgeon Dr. Adnan al-Bursh, who died in Ofer prison in April 2024, while Kamal Adwan Hospital director Dr. Hussam Abu Safiya remains held without charge.",
@@ -2789,6 +2803,7 @@
     {
       "id": "genocidal-rhetoric",
       "section": "main",
+      "number": 14,
       "title": "Statements by Israeli officials calling for Gaza's destruction, cited as evidence of genocidal intent",
       "date": "Oct 2023 onward; nuclear-bomb remark 5 Nov 2023; ICJ provisional-measures order 26 Jan 2024",
       "summary": "On 5 November 2023, Israeli Heritage Minister Amichai Eliyahu said in a radio interview that dropping a nuclear bomb on Gaza was \"an option,\" prompting Prime Minister Netanyahu to suspend him from cabinet meetings amid a series of statements by Israeli ministers and public figures calling for Gaza to be flattened or erased. South Africa cited such statements as evidence of genocidal intent in its case before the International Court of Justice, which on 26 January 2024 ordered Israel to prevent and punish direct and public incitement to genocide against Palestinians in Gaza.",
@@ -2891,6 +2906,7 @@
     {
       "id": "journalist-legs",
       "section": "main",
+      "number": 15,
       "title": "TRT cameraman Sami Shehada loses leg in Israeli strike in Nuseirat",
       "date": "12 Apr 2024",
       "summary": "On 12 April 2024, Sami Shehada, a cameraman for Turkey's TRT Arabi, was severely wounded in an Israeli strike on the Nuseirat refugee camp in central Gaza and had his right leg amputated below the knee, with other journalists, including a CNN stringer, also injured in the attack. Shehada said the crew was wearing press-marked flak jackets and helmets and filming from a marked press vehicle in an open area when they were hit, and the Committee to Protect Journalists called for an investigation into the strike on journalists wearing press insignia; widely shared footage showed Shehada on a stretcher asking about his severed leg.",
@@ -2976,6 +2992,7 @@
     {
       "id": "anas-al-sharif",
       "section": "main",
+      "number": 16,
       "title": "Targeted killing of Al Jazeera's Anas al-Sharif and the journalist death toll in Gaza",
       "date": "2025-08-10 (overall toll: October 2023 – 2026)",
       "summary": "On 10 August 2025 an Israeli strike on the journalists' tent outside Al-Shifa Hospital in Gaza City killed Al Jazeera correspondent Anas al-Sharif together with colleague Mohammed Qreiqeh and camera operators Ibrahim Zaher, Mohammed Noufal and Moamen Aliwa; the Israeli military claimed al-Sharif led a Hamas cell, an allegation Al Jazeera and the Committee to Protect Journalists rejected as unproven, with CPJ noting the accusations were a recurring smear and that the military had threatened him beforehand. According to CPJ, at least 192 journalists had been killed by Israel by the day of the strike (a figure that passed 200 by mid-2026), while Gaza officials and UN-cited counts put the toll above 240, and Brown University's Costs of War project found this to be the deadliest conflict for journalists ever recorded, with more journalists killed than in the US Civil War, both world wars, Korea, Vietnam, the Yugoslav wars and the post-9/11 Afghanistan war combined.",
@@ -3107,6 +3124,7 @@
     {
       "id": "terrorist-label",
       "section": "main",
+      "number": 17,
       "title": "The expanding \"terrorist\" label: Palestine Action proscription and mass protest arrests; journalists and medics branded militants",
       "date": "Proscription 5 Jul 2025; arrests ongoing; judicial review Feb–Jun 2026",
       "summary": "The UK proscribed the protest group Palestine Action under the Terrorism Act in July 2025 — making support punishable by up to 14 years in prison — and police have since arrested more than 2,000 people, many of them elderly, for holding signs supporting the group, a ban UN human rights chief Volker Türk called a \"disturbing\" misuse of counter-terrorism legislation and Amnesty International UK called disproportionate legal overreach. Rights groups paired this with Israel's practice of labeling journalists and medics it killed or detained as terrorists: the Committee to Protect Journalists said Israel produced no credible evidence for its claim that Al Jazeera correspondent Anas al-Sharif, killed in a targeted August 2025 strike, was a Hamas operative — a pattern also applied to detained Kamal Adwan hospital director Dr. Hussam Abu Safiya. The ban was challenged by judicial review brought by Palestine Action co-founder Huda Ammori: the Divisional Court held the proscription unlawful on 13 February 2026, but the Court of Appeal allowed the Home Secretary's appeal that June, leaving the proscription in force pending any further appeal.",
@@ -3221,6 +3239,7 @@
     {
       "id": "doha-strike",
       "section": "main",
+      "number": 18,
       "title": "Israeli strike on Hamas negotiators in Doha, Qatar",
       "date": "2025-09-09",
       "summary": "On 9 September 2025, the Israeli military struck a residential compound in Doha, Qatar, where Hamas negotiators were meeting to discuss a US-backed ceasefire proposal, killing six people — five Hamas members, including chief negotiator Khalil al-Hayya's son Humam and office director Jihad Labad, plus Qatari Internal Security Force officer Badr al-Dosari — while the senior negotiators survived, according to Hamas and Qatari officials. Netanyahu's office called it \"a wholly independent Israeli operation\" for which \"Israel takes full responsibility\"; the UN Security Council condemned the strike, Qatar's prime minister denounced it as state terrorism, and on 29 September 2025 Netanyahu expressed regret to Qatar's prime minister in a call from the White House.",
@@ -3293,6 +3312,7 @@
     {
       "id": "al-nasr-babies",
       "section": "main",
+      "number": 19,
       "title": "Premature babies left to decompose in the ICU of al-Nasr Children's Hospital",
       "date": "Evacuated ~10 Nov 2023; bodies filmed 27 Nov 2023",
       "summary": "Around 10 November 2023, as Israeli ground forces encircled Gaza City's al-Nasr Children's Hospital, staff say they were ordered out within minutes under fire, with tanks at the gates and no ambulances able to reach them, and left behind premature infants on ventilators who could not be moved without life support; Médecins Sans Frontières relayed a volunteer nurse's account that day, and its deputy medical coordinator told The Washington Post that five babies were left \"alone in the intensive care on the machines.\" On 27 November, during the truce, Al Mashhad reporter Mohamed Baalousha filmed the decomposing remains of four to five infants still in their beds, which CNN geolocated to the hospital's ICU and two independent forensic pathologists told NBC News were consistent with roughly two weeks of abandonment; the ICRC said it received evacuation requests but was never involved, and the IDF said it \"did not operate inside the Al-Nasr hospital\" and called the allegations \"a perverse exploitation of innocent lives.\"",
@@ -3429,6 +3449,7 @@
       "id": "nasser-2026",
       "slug": "nasser-hospital-strike-surgical-building-ceasefire-november-2026",
       "section": "main",
+      "number": 20,
       "title": "Nasser Hospital, again: a strike on the surgical building during the ceasefire",
       "date": "12 Nov 2026, about 00:30 local time",
       "summary": "Shortly after midnight on 12 November 2026, an Israeli strike hit the al-Yasin surgical building of Nasser Medical Complex in Khan Younis, the largest hospital in southern Gaza. Gaza's Hamas-run health ministry says six people were killed — medical staff, patients and companions, among them surgeon Dr Rizq Abu Shaira and a 13-year-old boy — and about 30 injured. The Israeli army says it struck Mohammed Abu Ismail, commander of Hamas's Khan Younis Brigade, and other fighters using the hospital's second floor as a headquarters, after repeated warnings; the hospital's director says no warning was received, and Hamas denies any military use. The army's three posts drew about 363,000 views on X that day; the Gaza media office head's, about 1,300.",
@@ -3840,6 +3861,7 @@
       "id": "child-amputees",
       "slug": "gaza-child-amputees-1000-children-238-times-ukraine",
       "section": "main",
+      "number": 24,
       "title": "Gaza's child amputees: about 1,000 in eight weeks, 238 times Ukraine's rate",
       "date": "7 Oct 2023 – Nov 2026",
       "hero": "<div class=\"amp-hero\">\n  <div class=\"amp-big\"><span class=\"amp-num\">≈1,000</span><span class=\"amp-cap\">children in Gaza lost one or both legs in the first eight weeks of the war, by UNICEF's count with Gaza's health ministry</span></div>\n  <div class=\"amp-vs\">\n    <figure class=\"amp-side g\"><figcaption><b>Gaza</b> · per 100,000 children</figcaption><div class=\"amp-grid g\" aria-hidden=\"true\"><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"on\"></i><i class=\"part\" style=\"--f:24%\"></i><i></i><i></i><i></i><i></i></div><div class=\"amp-rate\">95.2</div><div class=\"amp-src\">1,000 of 1.05 million children · 55 days</div></figure>\n    <figure class=\"amp-side u\"><figcaption><b>Ukraine</b> · per 100,000 children</figcaption><div class=\"amp-grid u\" aria-hidden=\"true\"><i class=\"part\" style=\"--f:40%\"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class=\"amp-rate\">0.40</div><div class=\"amp-src\">30 of 7.5 million children · ≈22 months</div></figure>\n  </div>\n  <p class=\"amp-x\"><span>≈238×</span> more child amputees per child, as reported side by side by Reuters on 4 January 2024 — in about one-twelfth of the time. Each square is one child per 100,000.</p>\n</div>",
@@ -4342,6 +4364,7 @@
     {
       "id": "christians",
       "section": "closers",
+      "number": 21,
       "title": "Attacks on Christians: Jerusalem harassment and Gaza church killings",
       "date": "October 2023 – 2024",
       "summary": "According to CNN and Israeli press reporting, spitting attacks by ultra-Orthodox and nationalist Jews on Christian clergy, pilgrims and churches in Jerusalem's Old City escalated through 2023–2024 — monitors recorded near-daily incidents, and Israeli police made arrests after officials including Prime Minister Netanyahu condemned the practice. In Gaza, the Latin Patriarchate of Jerusalem said an Israeli sniper shot dead Nahida Anton and her daughter Samar \"in cold blood\" inside the Holy Family Catholic parish compound on 16 December 2023 — a killing Pope Francis condemned and the IDF denied responsibility for — two months after an Israeli strike on the Greek Orthodox Church of Saint Porphyrius compound killed 18 displaced people sheltering there, according to church officials.",
@@ -4457,6 +4480,7 @@
     {
       "id": "rafah-paramedics",
       "section": "closers",
+      "number": 22,
       "title": "Killing of 15 emergency workers in Rafah",
       "date": "23 March 2025 (bodies recovered 30 March 2025)",
       "summary": "On 23 March 2025, Israeli forces in Tel al-Sultan, Rafah, killed 15 emergency workers — eight Palestine Red Crescent paramedics, six Civil Defence members and a UN staffer — whose bodies were recovered a week later from a shallow mass grave alongside their crushed ambulances, with UN OCHA official Jonathan Whittall saying they were struck \"one by one\". Mobile-phone video recovered from paramedic Rifaat Radwan, verified and published by the New York Times and shown by the Red Crescent at the UN, showed the ambulances' emergency lights flashing — contradicting the IDF's initial claim that the vehicles advanced suspiciously without lights — and an IDF inquiry released on 20 April 2025 acknowledged \"professional failures\", dismissing the deputy battalion commander involved.",
@@ -4558,6 +4582,7 @@
     {
       "id": "human-shields",
       "section": "closers",
+      "number": 23,
       "title": "Palestinian civilians used as human shields by Israeli forces: the \"mosquito procedure\"",
       "date": "Reported October 2024 – May 2025 (practices documented from 2023 onward)",
       "summary": "An Associated Press investigation published in May 2025 — drawing on the accounts of Israeli soldiers and seven Palestinian former detainees, gathered in part by the Israeli veterans' group Breaking the Silence — found that Israeli units in Gaza routinely forced detained civilians, including teenagers and the elderly, to enter tunnels and possibly booby-trapped buildings ahead of troops, a practice soldiers called the \"mosquito procedure\"; CNN, +972 Magazine and Haaretz had earlier reported the same tactic. The Israeli military says using civilians for military missions is strictly prohibited and stated in March 2025 that its Military Police had opened criminal investigations, even as Israel has repeatedly cited Hamas's use of human shields to justify its strikes in Gaza.",
