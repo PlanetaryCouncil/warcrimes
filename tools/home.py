@@ -1,95 +1,106 @@
-"""Render the curated home page (Top 20 + the two 'ten names' panels) from tools/home.json + data.json
-into index.html, between the <!-- HOME:START --> and <!-- HOME:END --> markers. Static HTML: no JS needed."""
+"""Render the home page from tools/home.json + data.json into index.html (static HTML, no JS).
+Every card: number + title, one image, one short paragraph. Each entry appears exactly once.
+Blocks: <!-- HOME:MAIN --> (hero, developing, top 20 + 07B, 21-24, ten names), <!-- HOME:HAMAS -->, <!-- HOME:PROPAGANDA -->."""
 import json, re
 from html import escape as e
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-data = {d['id']: d for d in json.loads((ROOT / 'data.json').read_text())['incidents']}
+incidents = json.loads((ROOT / 'data.json').read_text())['incidents']
+data = {d['id']: d for d in incidents}
 home = json.loads((ROOT / 'tools/home.json').read_text())
+CARDS = home['cards']
 path = lambda d: d.get('slug') or d['id']
+sec = lambda s: [d for d in incidents if d['section'] == s]
+
+# labels exactly as the incident pages show them (tools/build.py): stable numbers, 07B-style focus entries, L/D/H/P
+LABEL = {}
+top = [d for s in ('main', 'closers') for d in sec(s) if not d.get('subsection_of')]
+n = max([d.get('number') or 0 for d in top], default=0)
+for d in top:
+    if d.get('number'): LABEL[d['id']] = f"{d['number']:02d}"
+    else: n += 1; LABEL[d['id']] = f'{n:02d}'
+for s, p in (('developing', 'L'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P')):
+    for i, d in enumerate(sec(s)): LABEL[d['id']] = f'{p}{i + 1}'
+for d in incidents:
+    if d.get('subsection_of'): LABEL[d['id']] = LABEL[d['subsection_of']] + d.get('label_suffix', 'B')
+numbered = sorted([d for d in incidents if d['section'] in ('main', 'closers')], key=lambda d: LABEL[d['id']])  # 01 … 07, 07B, 08 … 24
 
 def picture(d):
-    """the item's own preview image: share image, else its Commons image, else its poster figure"""
-    if d.get('share'):
-        return d['share'], ''
-    if d.get('image'):
-        im = d['image']
-        return im['src'], f'{im.get("credit", "")} · {im.get("license", "")}'.strip(' ·')
-    if d.get('figure'):
-        return d['figure']['src'], ''
-    return None, ''
+    if d.get('share'): return d['share']
+    if d.get('image'): return d['image']['src']
+    if d.get('figure'): return d['figure']['src']
+    return None
 
-def card(n, t, badge=None):
-    d = data[t['id']]
-    src, credit = picture(d)
+def card(d, eager=False):
+    c = CARDS[d['id']]
+    src = picture(d)
     url = f'/{path(d)}/'
-    media = (f'<img src="{e(src)}" alt="" loading="{"eager" if (n or 0) <= 3 else "lazy"}" decoding="async">' if src
-             else f'<span class="t20-type" aria-hidden="true">{e(t["when"])}</span>')
-    return f'''<article class="t20{'' if src else ' noimg'}{' t20-latest' if badge else ''}" id="{'latest' if badge else 'top'}-{e(d['id'])}">
-  <div class="t20-media">{media}<span class="t20-n{' t20-badge' if badge else ''}">{e(badge) if badge else f'{n:02d}'}</span>{f'<span class="t20-credit">{e(credit)}</span>' if credit else ''}</div>
-  <div class="t20-body">
-    <div class="t20-when">{e(t['when'])}</div>
-    <h3><a href="{url}">{e(t['short'])}</a></h3>
-    <p>{e(t['line'])}</p>
-    {f'<p class="t20-off"><span>Official line</span>{e(t["official"])}</p>' if t.get('official') else ''}
-    <a class="t20-more" href="{url}" aria-label="Full record: {e(t['short'])}">Full record · {len(d['links'])} sources →</a>
-  </div>
-</article>'''
+    media = f'<img src="{e(src)}" alt="" loading="{"eager" if eager else "lazy"}" decoding="async">' if src else ''
+    return (f'<article class="hc{"" if src else " noimg"}" id="{e(d["id"])}">'
+            f'<div class="hc-media" data-n="{LABEL[d["id"]]}">{media}</div>'
+            f'<h3><span class="num">{LABEL[d["id"]]}</span><a href="{url}">{e(c["short"])}</a></h3>'
+            f'<p>{e(c["line"])}</p></article>')
 
-def person(i, p, side):
+grid = lambda ds, eager=0: '<div class="hc-grid">\n' + '\n'.join(card(d, i < eager) for i, d in enumerate(ds)) + '\n</div>'
+
+def person(i, p):
     docket = data.get(p.get('id', ''))
     name = f'<a href="/{path(docket)}/">{e(p["name"])}</a>' if docket else e(p['name'])
-    line = p.get('basis') or p.get('death')
     return (f'<li><span class="tn-i">{i:02d}</span><div><div class="tn-name">{name}</div><div class="tn-role">{e(p["role"])}</div>'
-            f'<p>{e(line)} <a class="tn-src" href="{e(p["source"]["url"])}" target="_blank" rel="noopener">{e(p["source"]["label"])} ↗</a></p></div></li>')
+            f'<p>{e(p.get("basis") or p.get("death"))} <a class="tn-src" href="{e(p["source"]["url"])}" target="_blank" rel="noopener">{e(p["source"]["label"])} ↗</a></p></div></li>')
 
 def panel(key, cls):
     s = home[key]
     return (f'<section class="tn {cls}" aria-labelledby="tn-{key}"><h3 id="tn-{key}">{e(s["title"])}</h3><p class="tn-lede">{e(s["lede"])}</p>'
-            f'<ol>{"".join(person(i + 1, p, key) for i, p in enumerate(s["people"]))}</ol></section>')
+            f'<ol>{"".join(person(i + 1, p) for i, p in enumerate(s["people"]))}</ol></section>')
 
-def latest():
-    items = home.get('latest') or []
-    if not items:
-        return ''
-    return (f'''<section class="home-sec" id="latest">
-  <h2>Latest</h2>
-  <p class="sub">The newest entry, while the record is still being written. Not ranked: the Top 20 below is.</p>
-  <div class="latest-grid">
-{chr(10).join(card(0, t, 'New') for t in items)}
-  </div>
-</section>
-''')
+in_panel = {p.get('id') for p in home['israel']['people']}
+docket_rest = [d for d in sec('docket') if d['id'] not in in_panel]
+first20 = [d for d in numbered if int(LABEL[d['id']][:2]) <= 20]
+rest = [d for d in numbered if int(LABEL[d['id']][:2]) > 20]
+urls = {l['url'] for d in incidents for l in d['links']} | {d['wikipedia'] for d in incidents if d.get('wikipedia')} | {d['official']['url'] for d in incidents if d.get('official')}
 
-html = f'''<!-- HOME:START (generated by tools/home.py from tools/home.json — edit those, not this) -->
-<section class="hero" id="top">
-  <div class="hero-in">
-    <div class="overline">Planetary Council · Gaza &amp; the West Bank · 2023–2026</div>
-    <h1>The War Crimes Safari</h1>
-    <p class="hero-sub">The most-documented record of war crimes we can build: one sentence each, every claim sourced, every official excuse on file.</p>
-    <nav class="hero-cta">{'<a href="#latest">Latest</a>' if home.get('latest') else ''}<a href="#top20">The Top 20</a><a href="#ten-names">Ten names, two sides</a><a href="#full-record">The full record ↓</a></nav>
-    <p class="hero-counts" id="counts"></p>
-  </div>
-</section>
-{latest()}<section class="home-sec" id="top20">
+MAIN = f'''<header id="top" class="home-head">
+  <div class="overline">Planetary Council · Gaza &amp; the West Bank · 2023–2026</div>
+  <h1>The War Crimes Safari</h1>
+  <p class="sub">The most-documented record of war crimes we can build: one paragraph each on this page, and behind every card the full record — every source dated and named, every official excuse on file. Currently {len(incidents)} entries and {len(urls)} unique source URLs.</p>
+</header>
+<div class="section developing" id="sec-developing">
+  <h2>Developing situation</h2>
+  <p class="sub">Events still unfolding, monitored as the record comes in. Claims here are dated and attributed and may change; each entry says when it was last checked, and every change is a public commit.</p>
+</div>
+{grid(sec('developing'), 2)}
+<div class="section" id="top20">
   <h2>The Top 20</h2>
-  <p class="sub">The record's first twenty, in their original order and with their original numbers: 01 is on top for a reason. Each card is one sentence; the full page behind it carries every source, dated and named.</p>
-  <div class="t20-grid">
-{chr(10).join(card(data[t['id']]['number'], t) for t in sorted(home['top20'], key=lambda t: data[t['id']]['number']))}
-  </div>
-</section>
-<section class="home-sec" id="ten-names">
+  <p class="sub">In their original order and with their original numbers: 01 is on top for a reason. Numbers never change; 07B is a focus page on 07.</p>
+</div>
+<span id="sec-incidents"></span>
+{grid(first20, 3)}
+<div class="section" id="sec-closers">
+  <h2>The closers — three you haven't heard, and the newest entry</h2>
+  <p class="sub">Because everything became completely normalized.</p>
+</div>
+{grid(rest)}
+<div class="section" id="ten-names">
   <h2>Ten names, two sides</h2>
-  <p class="sub">The same question asked of both: who could be brought before a court of law?</p>
-  <div class="tn-wrap">{panel('israel', 'il')}{panel('hamas', 'hm')}</div>
-</section>
-<!-- HOME:END -->'''
+  <p class="sub">The same question asked of both: who could be brought before a court of law? Each Israeli name opens its page on The Docket.</p>
+</div>
+<span id="sec-docket"></span>
+<div class="tn-wrap">{panel('israel', 'il')}{panel('hamas', 'hm')}</div>
+{('<p class="sub tn-more">Also on The Docket: ' + ', '.join(f'<a href="/{path(d)}/">{LABEL[d["id"]]} {e(CARDS[d["id"]]["short"])}</a> — {e(CARDS[d["id"]]["line"])}' for d in docket_rest) + '</p>') if docket_rest else ''}'''
+
+def put(t, name, html):
+    pat = re.compile(rf'<!-- HOME:{name} -->.*?<!-- /HOME:{name} -->', re.S)
+    if not pat.search(t): raise SystemExit(f'index.html has no HOME:{name} block')
+    return pat.sub(lambda m: f'<!-- HOME:{name} -->\n{html}\n<!-- /HOME:{name} -->', t)
 
 idx = ROOT / 'index.html'
 t = idx.read_text()
-t2 = re.sub(r'<!-- HOME:START.*?<!-- HOME:END -->', lambda m: html, t, flags=re.S)
-if t2 == t and 'HOME:START' not in t:
-    raise SystemExit('index.html has no HOME markers')
-idx.write_text(t2)
-print('home: rendered', len(home['top20']), 'cards')
+t = put(t, 'MAIN', MAIN)
+t = put(t, 'HAMAS', grid(sec('hamas')))
+t = put(t, 'PROPAGANDA', grid(sec('propaganda')))
+idx.write_text(t)
+shown = re.findall(r'<article class="hc[^"]*" id="([^"]+)"', t)
+assert len(shown) == len(set(shown)), 'an entry appears twice on the home page'
+print('home: rendered', len(shown), 'cards, each once')
