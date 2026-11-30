@@ -3417,6 +3417,35 @@
           "tag": "propaganda",
           "published": "2024-03-21",
           "headline": "Sadly, WaPost Admits No Error in Story Filled with Them"
+        },
+        {
+          "url": "https://www.almashhad.com/article/773112298002792-News/361385578977910-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%AC%D8%AB%D8%AB-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%AE%D8%AF%D8%AC-%D9%85%D8%AA%D8%AD%D9%84%D9%84%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A9-%D8%A8%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A8%D8%BA%D8%B2%D8%A9/",
+          "source": "Al Mashhad",
+          "headline": "فيديو \"المشهد\" يجتاح المنصات - جثث أطفال خدّج متحللة في مستشفى النصر بغزة"
+        },
+        {
+          "url": "https://www.doctorswithoutborders.org/latest/gaza-hospital-staff-i-cant-leave-if-youre-shooting-me",
+          "source": "Médecins Sans Frontières",
+          "headline": "Gaza hospital staff: “I can't leave if you're shooting at me”",
+          "published": "2023-12-01"
+        },
+        {
+          "url": "https://www.faktisk.no/artikkel/verifisert-usladdet-video-viser-dode-og-forlatte-spedbarn/100654",
+          "source": "Faktisk Verifiserbar",
+          "headline": "Verifisert: Usladdet video viser døde og forlatte spedbarn",
+          "published": "2023-12-15"
+        },
+        {
+          "url": "https://www.un.org/unispal/document/coi-report-23jun26/",
+          "source": "UN Independent Commission of Inquiry",
+          "headline": "“The essence of childhood has been destroyed”: Israel’s deliberate targeting of Palestinian children in the Occupied Palestinian Territory since 7 October 2023 (A/HRC/62/CRP.2)",
+          "published": "2026-06-18"
+        },
+        {
+          "url": "https://www.un.org/unispal/wp-content/uploads/2026/06/a-hrc-62-crp-2.pdf",
+          "source": "UN Independent Commission of Inquiry — PDF",
+          "headline": "A/HRC/62/CRP.2 (full PDF, including paragraph 139)",
+          "published": "2026-06-18"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/Al-Nasr_Children%27s_Hospital",
@@ -3442,6 +3471,48 @@
           "alt": "Satirical poster, “Post-satire satirical guidance”. Left, “Updated medical guidance: Do not leave premature babies to decompose on hospital beds”, over a ruined hospital ward. Right, “Propaganda guidance: ‘We did not operate inside the hospital.’ Reading between the lines: tanks were parked outside”, over a silhouetted speaker at a lectern. Footer: post-satire is when reality sounds like satire but is real, so satire must be labelled.",
           "title": "Post-satire: labelled as satire",
           "caption": "Satire. The quote is real: the Israeli army's statement that it “did not operate inside the Al-Nasr hospital” (via Algemeiner, 30 Nov 2023). The tank outside is in the record above; the figure at the lectern is illustrative, not a named official."
+        }
+      ],
+      "dossier": [
+        {
+          "id": "corroboration",
+          "heading": "Independent corroboration of the footage",
+          "html": "<p>The footage that documented the infants' remains was filmed on 27 November 2023, during the first pause in fighting, by Mohamed Baalousha, a Gaza correspondent for the UAE-based channel Al Mashhad. Al Mashhad aired a report in which the remains were blurred. It later gave an unaltered copy to newsrooms that examined the video. <b>Content warning:</b> the footage shows deceased infants in an advanced state of decomposition. A copy remains online in an <a href=\"https://www.youtube.com/watch?v=EEW874ow6wU\" target=\"_blank\" rel=\"noopener\">AJ+ report on YouTube</a> (checked live on 30 November 2026). The uploader is AJ+, not Al Mashhad; the title is “Infants were left for dead after Israel forcibly evacuated al-Nasr hospital.” We link it rather than embedding it, so it does not autoplay. Al Mashhad's own write-up of the report is <a href=\"https://www.almashhad.com/article/773112298002792-News/361385578977910-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%AC%D8%AB%D8%AB-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%AE%D8%AF%D8%AC-%D9%85%D8%AA%D8%AD%D9%84%D9%84%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A9-%D8%A8%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A8%D8%BA%D8%B2%D8%A9/\" target=\"_blank\" rel=\"noopener\">here</a>.</p>\n<p class=\"epigraph\">Not merely reported. Filmed. Documented. Independently verified.</p>\n<p>Four separate examinations, in three newsrooms and then in a UN commission of inquiry, confirmed that the video was recorded inside al-Nasr's intensive-care ward and that the remains had decomposed there. Their wording is quoted below. None of them claims to have established, from the pictures alone, the precise medical cause of death, or the infants' condition at the moment staff left.</p>",
+          "table": {
+            "cols": [
+              "Organisation",
+              "What they examined",
+              "What they found, in their words"
+            ],
+            "rows": [
+              [
+                "<a href=\"https://www.washingtonpost.com/world/2023/12/03/gaza-premature-babies-dead-nasr/\" target=\"_blank\" rel=\"noopener\">The Washington Post</a><br>3 Dec 2023",
+                "An unaltered copy of the video, supplied by Al Mashhad.",
+                "The Post “verified that it was recorded inside al-Nasr’s neonatal intensive care unit by comparing it with images of the facility from before the war.”"
+              ],
+              [
+                "<a href=\"https://www.cnn.com/2023/12/08/middleeast/babies-al-nasr-gaza-hospital-what-we-know-intl\" target=\"_blank\" rel=\"noopener\">CNN</a><br>8 Dec 2023",
+                "An unblurred version shared by Baalousha; geolocation of the ward; review by Stefan Schmitt, a forensic scientist at Florida International University.",
+                "CNN geolocated the video to Al-Nasr hospital. Schmitt said the decomposition was advanced and that he believed the room had not been disturbed: “Those remains decomposed in situ, meaning they decomposed there on those beds.” “You can see that from the bodily fluids that have leaked out over the time of decomposition.” CNN “cannot independently confirm what state the children were in when they were left at the hospital.”"
+              ],
+              [
+                "<a href=\"https://www.faktisk.no/artikkel/verifisert-usladdet-video-viser-dode-og-forlatte-spedbarn/100654\" target=\"_blank\" rel=\"noopener\">Faktisk Verifiserbar</a><br>15 Dec 2023",
+                "An unblurred version of the video; comparison with 2018 photographs of the hospital published by the Palestinian health ministry; geolocation of videos from 9 and 10 November filmed in the same ward; review by Inge Morild, professor emeritus of forensic medicine at the University of Bergen.",
+                "Faktisk verified that the video was filmed in a ward at Al-Nasr Children's Hospital and that it shows several dead infants. Morild said three of the four infants pictured appeared to have been dead for some time, probably consistent with two weeks, depending on temperature (our translation from the Norwegian). Faktisk says it is not possible to establish what they died of."
+              ],
+              [
+                "<a href=\"https://www.un.org/unispal/wp-content/uploads/2026/06/a-hrc-62-crp-2.pdf\" target=\"_blank\" rel=\"noopener\">UN Independent Commission of Inquiry</a><br>A/HRC/62/CRP.2, para.&nbsp;139<br>18 June 2026",
+                "Digital verification of the video, as the Commission states in A/HRC/62/CRP.2, paragraph 139 — the paragraph that begins “On 27 November 2023, during the first pause in fighting.” The official symbol was confirmed in the <a href=\"https://www.un.org/unispal/wp-content/uploads/2026/06/a-hrc-62-crp-2.pdf\" target=\"_blank\" rel=\"noopener\">full PDF</a> and on the <a href=\"https://www.un.org/unispal/document/coi-report-23jun26/\" target=\"_blank\" rel=\"noopener\">UNISPAL page</a> (18 June 2026).",
+                "“The video was digitally verified by the Commission, as well as other entities including the Washington Post and CNN, confirming that it was recorded inside Al-Nasr Hospital’s NICU.” The same paragraph records Al Mashhad's report of “the decomposing bodies of four babies left in the neo-natal intensive care unit,” still attached to life-support machines “rendered defunct due to electrical outage and attacks on the hospital.”"
+              ]
+            ],
+            "note": "The four examinations agree on the location and on the fact that the remains decomposed in those beds. They do not all use the same count: the Commission and the Post describe four infants; some staff accounts, and the raw footage as described by Faktisk and CNN, leave open a possible fifth child at the far end of the room, not filmed close up. That discrepancy was already on this page."
+          }
+        },
+        {
+          "id": "legal-distinction",
+          "heading": "Further corroboration and a legal distinction",
+          "html": "<ul>\n<li><a href=\"https://www.nbcnews.com/news/world/abandoned-babies-found-decomposing-gaza-hospital-evacuated-rcna127533\" target=\"_blank\" rel=\"noopener\">NBC News</a> (2 December 2023), already in the record below, obtained the raw footage. Two independent forensic pathologists told NBC that the advanced decomposition was “consistent with the roughly two weeks from the time the infants would have been abandoned to the date the video was shot.” NBC “cannot independently confirm the status of the infants in Al-Nasr’s pediatric ICU between the time hospital staff evacuated and the point when the journalist accessed the unit.”</li>\n<li><a href=\"https://www.doctorswithoutborders.org/latest/gaza-hospital-staff-i-cant-leave-if-youre-shooting-me\" target=\"_blank\" rel=\"noopener\">Médecins Sans Frontières</a> published, on 1 December 2023, audio from staff during the siege of hospitals in northern Gaza. In a 24 November recording on that page, Dr Mohammad Abu Mughaiseb, MSF's deputy medical coordinator in Gaza, said a staff member “was volunteering in Al-Nasr Pediatric Hospital” and that “the hospital was targeted by the tanks, was being shelled by the tanks.” CNN, which reported the 10 November recording of that volunteer nurse (unnamed by CNN for security reasons), quotes him saying staff were given 30 minutes to leave, that no ambulances could reach the hospital, and: “To leave my patient dying in front of my eyes is the hardest thing I have ever experienced, it's indescribable, they broke our hearts, we couldn't help them, we couldn't take them.” MSF has said the nurse was volunteering in a personal capacity, not as part of an official MSF programme at al-Nasr.</li>\n<li>The International Committee of the Red Cross, speaking to CNN, said it had received “several requests” for evacuation from hospitals in the north of Gaza, but that because of the “security situation” it was “not involved in any operations or evacuations, nor did teams commit to doing so.” It called the footage an “unspeakable tragedy.” Sarah Davies of the ICRC in Jerusalem told the Post the agency “made no guarantees and could not safely reach the hospital.”</li>\n<li><a href=\"https://www.hrw.org/news/2023/12/01/birth-and-death-intertwined-gaza-strip\" target=\"_blank\" rel=\"noopener\">Human Rights Watch</a>, already in the record, reported the discovery and later corrected its dispatch to four babies, “based on a December 3 news report.”</li>\n</ul>\n<p>The Israeli army's response is already on file above: it said it “did not operate inside the Al-Nasr hospital” and called the allegations “a perverse exploitation of innocent lives.” IDF spokesman Doron Spielman, in an online Q&amp;A quoted by CNN, called the story a “rumor” and said: “There were no premature babies that decomposed because of the IDF. There were probably no babies that decomposed whatsoever.” The examinations in the table above were published after that denial.</p>\n<p><b>A legal distinction.</b> Verification of footage and observable facts is distinct from establishing individual criminal responsibility. The outlets above, and the Commission in paragraph 139, confirm what the video shows and where it was filmed. That verification, by itself, does not name a defendant or prove a charge in a court. In <a href=\"https://www.un.org/unispal/wp-content/uploads/2026/06/a-hrc-62-crp-2.pdf\" target=\"_blank\" rel=\"noopener\">paragraph 291</a> of the same paper, the Commission goes further and determines that the deprivation of indispensable paediatric care “constitutes the war crime of intentionally depriving civilians of objects indispensable to their survival,” and a breach of the Fourth Geneva Convention, because “the foreseeability of hospitalized newborns dying was clear and unequivocal.” That is a formal investigative finding by a UN Human Rights Council commission of inquiry. It is not a judgment of a court, and it does not by itself establish the criminal responsibility of any named individual.</p>"
         }
       ]
     },
