@@ -24,12 +24,13 @@ def last_updated():
     """Date each incident's entry last changed: the oldest run of commits, counting back from HEAD, in which
     the entry equals what is in data.json now. Uncommitted edits count as today."""
     today = datetime.date.today().isoformat()
-    want = {d['id']: json.dumps(d, sort_keys=True) for d in incidents}
+    sig = lambda d: json.dumps({k: v for k, v in d.items() if k != 'number'}, sort_keys=True)  # a stable number is bookkeeping, not an edit
+    want = {d['id']: sig(d) for d in incidents}
     out, open_ids = {i: today for i in want}, set(want)
     for line in git('log', '--format=%H %cs', '--', 'data.json').split('\n'):
         if not line or not open_ids: break
         sha, date = line.split()
-        try: then = {d['id']: json.dumps(d, sort_keys=True) for d in json.loads(git('show', f'{sha}:data.json'))['incidents']}
+        try: then = {d['id']: sig(d) for d in json.loads(git('show', f'{sha}:data.json'))['incidents']}
         except ValueError: continue
         for i in list(open_ids):
             if then.get(i) == want[i]: out[i] = date
@@ -42,11 +43,16 @@ file_updated = lambda f: (git('log', '-1', '--format=%cs', '--', f).strip() if n
 nice_date = lambda iso: datetime.date.fromisoformat(iso).strftime('%-d %b %Y')
 
 def labels():
-    out, n = {}, 0
-    for sec in ('main', 'closers'):
-        for d in incidents:
-            if d['section'] == sec and not d.get('subsection_of'):
-                n += 1; out[d['id']] = f'{n:02d}'
+    # main/closers numbers are stable: an explicit `number` is kept forever; an entry without one takes the next free number
+    out = {}
+    top = [d for sec in ('main', 'closers') for d in incidents if d['section'] == sec and not d.get('subsection_of')]
+    used = [d['number'] for d in top if d.get('number')]
+    if len(used) != len(set(used)):
+        raise ValueError('Duplicate incident number in data.json')
+    n = max(used, default=0)
+    for d in top:
+        if d.get('number'): out[d['id']] = f"{d['number']:02d}"
+        else: n += 1; out[d['id']] = f'{n:02d}'
     for sec, p in (('developing', 'L'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P')):
         for i, d in enumerate([d for d in incidents if d['section'] == sec]): out[d['id']] = f'{p}{i + 1}'
     for d in incidents:
@@ -63,7 +69,12 @@ def labels():
             out[d['id']] = label
     return out
 LABEL = labels()
-ORDER = sorted(incidents, key=lambda d: (['developing', 'main', 'closers', 'docket', 'hamas', 'propaganda'].index(d['section']), incidents.index(d)))
+def _order_key(d):
+    sec = ['developing', 'main', 'closers', 'docket', 'hamas', 'propaganda'].index(d['section'])
+    if d['section'] in ('main', 'closers'):  # numbered entries: walk them by their stable number (07, 07B, 08 …), whichever list they sit in
+        return (1, LABEL[d['id']], 0)
+    return (sec, '', incidents.index(d))
+ORDER = sorted(incidents, key=_order_key)
 SECTION_NAME = {'developing': 'Developing situation', 'main': 'Incidents', 'closers': 'Closers', 'docket': 'The Docket', 'hamas': 'Hamas', 'propaganda': 'Propaganda desk'}
 SECTION_ANCHOR = {'developing': '#sec-developing', 'main': '#top', 'closers': '#sec-closers', 'docket': '#sec-docket', 'hamas': '#sec-hamas', 'propaganda': '#sec-propaganda'}
 
