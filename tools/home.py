@@ -27,6 +27,8 @@ for d in incidents:
 numbered = sorted([d for d in incidents if d['section'] in ('main', 'closers')], key=lambda d: LABEL[d['id']])  # 01 … 07, 07B, 08 … 24
 
 def picture(d):
+    if CARDS[d['id']].get('image') == 'none': return None  # deliberate: this entry's own picture would repeat another card's
+    if CARDS[d['id']].get('image'): return CARDS[d['id']]['image']
     if d.get('share'): return d['share']
     if d.get('image'): return d['image']['src']
     if d.get('figure'): return d['figure']['src']
