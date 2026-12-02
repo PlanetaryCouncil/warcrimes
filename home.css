@@ -13,6 +13,9 @@ main > .section { max-width: 760px; }
 .hc-media { aspect-ratio: 16 / 9; overflow: hidden; background: var(--line); }
 .hc-media img { width: 100%; height: 100%; object-fit: cover; display: block; transform-origin: 50% 40%; }
 .hc.noimg .hc-media { aspect-ratio: 16 / 5; position: relative; background: linear-gradient(135deg, #ece9e2, #f6f5f2 55%, #efe6e2); }
+.hc.noimg:nth-child(3n+1) .hc-media { background: linear-gradient(135deg, #ece9e2, #f6f5f2 55%, #efe6e2); }
+.hc.noimg:nth-child(3n+2) .hc-media { background: linear-gradient(200deg, #e8ecef, #f6f5f2 60%, #ece9e2); }
+.hc.noimg:nth-child(3n) .hc-media { background: linear-gradient(160deg, #efe9dc, #f6f5f2 55%, #e9ece6); }
 .hc.noimg .hc-media::before { content: attr(data-n); position: absolute; right: 1rem; bottom: -0.6rem; font: 700 4.5rem/1 Georgia, serif; color: var(--accent); opacity: 0.14; }
 .hc h3 { font-size: 1.12rem; line-height: 1.3; padding: 0.9rem 1.2rem 0; }
 .hc h3 a { color: var(--text); text-decoration: none; }
