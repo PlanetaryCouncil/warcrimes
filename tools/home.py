@@ -68,17 +68,17 @@ MAIN = f'''<header id="top" class="home-head">
   <h1>The War Crimes Safari</h1>
   <p class="sub">The most-documented record of war crimes we can build: one paragraph each on this page, and behind every card the full record — every source dated and named, every official excuse on file. Currently {len(incidents)} entries and {len(urls)} unique source URLs.</p>
 </header>
-<div class="section developing" id="sec-developing">
-  <h2>Developing situation</h2>
-  <p class="sub">Events still unfolding, monitored as the record comes in. Claims here are dated and attributed and may change; each entry says when it was last checked, and every change is a public commit.</p>
-</div>
-{grid(sec('developing'), 2)}
 <div class="section" id="top20">
   <h2>The Top 20</h2>
   <p class="sub">In their original order and with their original numbers: 01 is on top for a reason. Numbers never change; 07B is a focus page on 07.</p>
 </div>
 <span id="sec-incidents"></span>
 {grid(first20, 3)}
+<div class="section developing" id="sec-developing">
+  <h2>Developing situation</h2>
+  <p class="sub">Events still unfolding, monitored as the record comes in. Claims here are dated and attributed and may change; each entry says when it was last checked, and every change is a public commit.</p>
+</div>
+{grid(sec('developing'))}
 <div class="section" id="sec-closers">
   <h2>The closers — three you haven't heard, and the newest entry</h2>
   <p class="sub">Because everything became completely normalized.</p>
