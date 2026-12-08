@@ -303,8 +303,8 @@ def page(d, prev, nxt):
 </html>
 '''
 
-STATIC_PAGES = ('talking-about-war-crimes-is-not-antisemitic', 'official-government-sources-exercise-extra-caution')  # hand-written pages listed in the sitemap
-STATIC_DIRS = ('talking-about-war-crimes-is-not-antisemitic', 'official-government-sources-exercise-extra-caution', 'img', 'video', 'archive')  # hand-written pages and assets, never cleaned up
+STATIC_PAGES = ('talking-about-war-crimes-is-not-antisemitic', 'antisemitism-weaponized', 'official-government-sources-exercise-extra-caution')  # hand-written pages listed in the sitemap
+STATIC_DIRS = ('talking-about-war-crimes-is-not-antisemitic', 'antisemitism-weaponized', 'official-government-sources-exercise-extra-caution', 'img', 'video', 'archive')  # hand-written pages and assets, never cleaned up
 
 def main():
     ids = {d['id'] for d in incidents} | {path(d) for d in incidents}
