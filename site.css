@@ -251,3 +251,8 @@ table.facts td.n, table.facts th.n { text-align: right; font-variant-numeric: ta
 @keyframes ampin { from { opacity: 0; transform: translateY(4px); } }
 @keyframes ampgrow { from { transform: scaleX(0); } }
 @keyframes amppulse { 50% { transform: scale(1.08); } }
+section.dossier .letter { margin: 0.8rem 0; padding: 0.9rem 1.1rem; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 4px; background: var(--card, transparent); }
+section.dossier .letter p { margin: 0 0 0.75rem; }
+section.dossier .letter p:last-child { margin-bottom: 0; }
+section.dossier button.cpletter { font: inherit; font-size: 0.85rem; padding: 0.3rem 0.8rem; border: 1px solid var(--accent); border-radius: 4px; background: transparent; color: var(--accent); cursor: pointer; }
+section.dossier .cpletter-msg { margin-left: 0.5rem; font-size: 0.85rem; color: var(--muted); }
