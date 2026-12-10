@@ -1405,6 +1405,18 @@
           "source": "ABC News",
           "headline": "WFP's Cindy McCain: Gaza could be 'a humanitarian catastrophe ... like none other’",
           "published": "2025-06-01"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=80Qrcgu_Kq8",
+          "source": "Declassified UK — David McIntosh",
+          "headline": "Ex-Marine exposes Israeli killings at Gaza aid sites",
+          "published": "2026-04-22"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=uKpkZNAFwkc",
+          "source": "Sen. Bernie Sanders — Tony Aguilar",
+          "headline": "Former U.S. Special Ops: What I Saw in Gaza | Sen. Bernie Sanders",
+          "published": "2025-07-31"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/2025_Gaza_Strip_aid_distribution_killings",
@@ -1422,6 +1434,18 @@
         "“It's a killing field” — an Israeli soldier describing his own orders, to Haaretz.",
         "994 people killed near GHF sites in eleven weeks, by UN count — shot waiting for food.",
         "Soldiers said commanders ordered live fire at unarmed crowds — one compared it to “red light, green light.”"
+      ],
+      "dossier": [
+        {
+          "id": "mcintosh",
+          "heading": "David McIntosh — Declassified UK, 22:47",
+          "html": "<iframe width=\"896\" height=\"504\" src=\"https://www.youtube-nocookie.com/embed/80Qrcgu_Kq8\" title=\"Ex-Marine exposes Israeli killings at Gaza aid sites — Declassified UK\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen style=\"display:block;width:100%;height:auto;aspect-ratio:16 / 9;max-width:896px;margin:0 auto;border:0;border-radius:8px\"></iframe><p>David McIntosh, a former Royal Marines commando and private security contractor who managed Gaza Humanitarian Foundation sites, in his first sit-down interview, published by Declassified UK on 22 April 2026. Declassified says he shows video he filmed at the sites, including what he calls a red-light, green-light system devised by Israeli forces for people seeking food. It also says he took eyewitness statements about a 12-year-old boy shot in the shoulder by an Israeli sniper at a GHF site in September 2025 and left untreated for more than 30 minutes. McIntosh says the boy would not survive that. Declassified says GHF did not investigate the killing or follow up on his report.</p><p class=\"sub\"><a href=\"https://www.youtube.com/watch?v=80Qrcgu_Kq8\" target=\"_blank\" rel=\"noopener\">Watch on YouTube ↗</a> · 22 minutes 47 seconds.</p>"
+        },
+        {
+          "id": "aguilar",
+          "heading": "Tony Aguilar — Sen. Bernie Sanders, 7:49",
+          "html": "<iframe width=\"896\" height=\"504\" src=\"https://www.youtube-nocookie.com/embed/uKpkZNAFwkc\" title=\"Former U.S. Special Ops: What I Saw in Gaza — Sen. Bernie Sanders\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen style=\"display:block;width:100%;height:auto;aspect-ratio:16 / 9;max-width:896px;margin:0 auto;border:0;border-radius:8px\"></iframe><p>Tony Aguilar, a retired US Army Special Forces lieutenant colonel, in a video published by Senator Bernie Sanders on 31 July 2025. The video description says he took a contract helping to distribute aid in Gaza and witnessed atrocities committed with American taxpayer money. In a separate interview he told the BBC: “I witnessed the Israeli Defense Forces shooting at the crowds of Palestinians.” The BBC reported that the Gaza Humanitarian Foundation called his allegations “categorically false” and said he was “a disgruntled former contractor who was terminated for misconduct,” which he denies, and that the IDF said the incidents were under review.</p><p class=\"sub\"><a href=\"https://www.youtube.com/watch?v=uKpkZNAFwkc\" target=\"_blank\" rel=\"noopener\">Watch on YouTube ↗</a> · 7 minutes 49 seconds. · <a href=\"https://www.bbc.com/news/videos/cy8k8045nx9o\" target=\"_blank\" rel=\"noopener\">BBC, 25 July 2025 ↗</a></p>"
+        }
       ]
     },
     {
