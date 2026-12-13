@@ -260,3 +260,36 @@ section.dossier .cpletter-msg { margin-left: 0.5rem; font-size: 0.85rem; color: 
 .satire .satire-tag { display: inline-block; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.78rem; color: #c8102e; margin-bottom: 0.4rem; }
 .satire .sign { font-style: italic; color: var(--muted); margin-top: 0.6rem; }
 .satire p { margin: 0.55rem 0; }
+
+/* 25 — Muhammad Bhar hero */
+.bh-hero { margin: 1.4rem 0 0.4rem; padding: 1.4rem 1.3rem 1.2rem; border-radius: 12px; background: #16110f; color: #f3ede6; }
+.bh-top { display: flex; align-items: center; gap: 1.1rem; flex-wrap: wrap; }
+.bh-num { font-size: clamp(4rem, 14vw, 7rem); font-weight: 800; line-height: 0.9; letter-spacing: -0.04em; color: #ff5a45; font-variant-numeric: tabular-nums; }
+.bh-cap { flex: 1 1 18rem; margin: 0; font-size: 1.02rem; line-height: 1.5; color: #e9e1d8; }
+.bh-days { list-style: none; margin: 1.3rem 0 0.5rem; padding: 0; display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px; }
+.bh-day { border-radius: 6px; padding: 0.55rem 0.2rem 0.5rem; background: #2c2420; text-align: center; font-size: 0.68rem; line-height: 1.2; color: #d6cabd; min-height: 4.2rem; }
+.bh-day b { display: block; font-size: 1.45rem; line-height: 1.1; color: #f3ede6; font-variant-numeric: tabular-nums; }
+.bh-day span { display: block; margin-top: 0.2rem; }
+.bh-day.raid { background: #ff5a45; color: #16110f; } .bh-day.raid b { color: #16110f; }
+.bh-day.gap { background: repeating-linear-gradient(135deg, #2c2420 0 7px, #3b2f29 7px 14px); background-size: 40px 40px; }
+.bh-day.found { background: #f3ede6; color: #16110f; } .bh-day.found b { color: #16110f; }
+.bh-legend { margin: 0.5rem 0 0; font-size: 0.8rem; line-height: 1.45; color: #b9ada2; }
+.bh-vs { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; margin-top: 1.1rem; }
+.bh-q { margin: 0; padding: 0.8rem 0.95rem; border-radius: 8px; font-size: 1.02rem; line-height: 1.4; font-weight: 600; }
+.bh-q cite { display: block; margin-top: 0.5rem; font-size: 0.76rem; font-weight: 400; font-style: normal; opacity: 0.8; }
+.bh-q.m { background: #2c2420; border-left: 4px solid #ff5a45; color: #f3ede6; }
+.bh-q.a { background: #1d2430; border-left: 4px solid #8fb3ff; color: #e6edf9; }
+@media (max-width: 640px) {
+  .bh-days { grid-template-columns: repeat(4, 1fr); }
+  .bh-vs { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .bh-num { animation: ampin 1s ease-out both; }
+  .bh-day { animation: bhday 0.55s ease-out both; animation-delay: calc(var(--i, 0) * 260ms + 0.3s); }
+  .bh-day.raid { animation: bhday 0.55s ease-out 0.3s both, bhpulse 2.2s ease-in-out 1s infinite; }
+  .bh-day.gap { animation: bhday 0.55s ease-out both, bhdrift 6s linear infinite; animation-delay: calc(var(--i, 0) * 260ms + 0.3s), 0s; }
+  .bh-q { animation: ampin 0.8s ease-out 2.4s both; }
+}
+@keyframes bhday { from { opacity: 0; transform: translateY(8px) scale(0.94); } }
+@keyframes bhpulse { 50% { box-shadow: 0 0 0 6px rgba(255, 90, 69, 0.28); } }
+@keyframes bhdrift { to { background-position: 40px 0; } }
