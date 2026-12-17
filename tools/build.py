@@ -55,6 +55,8 @@ def labels():
         else: n += 1; out[d['id']] = f'{n:02d}'
     for sec, p in (('developing', 'L'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P')):
         for i, d in enumerate([d for d in incidents if d['section'] == sec]): out[d['id']] = f'{p}{i + 1}'
+    for d in incidents:  # standalone category entries carry their own short `label` (e.g. "Framing") instead of a number
+        if d['id'] not in out and d.get('label'): out[d['id']] = d['label']
     for d in incidents:
         if d.get('subsection_of'):
             parent = next((p for p in incidents if p['id'] == d['subsection_of']), None)
@@ -70,13 +72,13 @@ def labels():
     return out
 LABEL = labels()
 def _order_key(d):
-    sec = ['developing', 'main', 'closers', 'docket', 'hamas', 'propaganda'].index(d['section'])
+    sec = ['developing', 'main', 'closers', 'docket', 'hamas', 'propaganda', 'framing'].index(d['section'])  # standalone category pages come last in the pager chain
     if d['section'] in ('main', 'closers'):  # numbered entries: walk them by their stable number (07, 07B, 08 …), whichever list they sit in
         return (1, LABEL[d['id']], 0)
     return (sec, '', incidents.index(d))
 ORDER = sorted(incidents, key=_order_key)
-SECTION_NAME = {'developing': 'Developing situation', 'main': 'Incidents', 'closers': 'Closers', 'docket': 'The Docket', 'hamas': 'Hamas', 'propaganda': 'Propaganda desk'}
-SECTION_ANCHOR = {'developing': '#sec-developing', 'main': '#top', 'closers': '#sec-closers', 'docket': '#sec-docket', 'hamas': '#sec-hamas', 'propaganda': '#sec-propaganda'}
+SECTION_NAME = {'framing': 'Framing and coverage', 'developing': 'Developing situation', 'main': 'Incidents', 'closers': 'Closers', 'docket': 'The Docket', 'hamas': 'Hamas', 'propaganda': 'Propaganda desk'}
+SECTION_ANCHOR = {'framing': '#sec-framing', 'developing': '#sec-developing', 'main': '#top', 'closers': '#sec-closers', 'docket': '#sec-docket', 'hamas': '#sec-hamas', 'propaganda': '#sec-propaganda'}
 
 def plain(s): return re.sub(r'<[^>]+>', '', s)
 def first_sentence(s):

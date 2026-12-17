@@ -5657,8 +5657,7 @@
     {
       "id": "suffering-from-a-distance",
       "slug": "suffering-to-watch-it-from-a-distance-israeli-suffering-gaza-cnn-bulldozer-pompeo",
-      "section": "main",
-      "number": 26,
+      "section": "framing",
       "title": "Suffering to watch it from a distance: Israeli trauma and suffering in the Gaza war, and how it is reported",
       "date": "21 October 2024 (CNN) – 16 December 2026 (X post)",
       "summary": "This page starts from an X post by @MarsitaTheUltra on 16 December 2026: “The suffering in Gaza is so unbearable, people suffer from a distance.” It collects reporting and commentary on one form of that distant suffering, the trauma and losses that Israeli soldiers, hostages and officials describe from the Gaza war, from CNN's October 2024 report on a bulldozer operator who said he could no longer eat meat to Mike Pompeo's January 2026 remark about the “victims of Gaza” in the history books. Every figure and quotation is attributed to its source, and the page sets out both sides of the debate over how this suffering is framed, alongside the Palestinian toll in Gaza.",
@@ -5928,7 +5927,8 @@
         }
       ],
       "scoreboard": false,
-      "share": "/img/suffering-to-watch-it-from-a-distance-gaza-riviera-versus-winter-tents-x-post.webp"
+      "share": "/img/suffering-to-watch-it-from-a-distance-gaza-riviera-versus-winter-tents-x-post.webp",
+      "label": "Framing"
     },
     {
       "id": "docket-netanyahu",

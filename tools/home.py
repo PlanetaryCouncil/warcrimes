@@ -24,6 +24,8 @@ for s, p in (('developing', 'L'), ('docket', 'D'), ('hamas', 'H'), ('propaganda'
     for i, d in enumerate(sec(s)): LABEL[d['id']] = f'{p}{i + 1}'
 for d in incidents:
     if d.get('subsection_of'): LABEL[d['id']] = LABEL[d['subsection_of']] + d.get('label_suffix', 'B')
+for d in incidents:  # standalone category entries carry their own short `label`
+    if d['id'] not in LABEL and d.get('label'): LABEL[d['id']] = d['label']
 numbered = sorted([d for d in incidents if d['section'] in ('main', 'closers')], key=lambda d: LABEL[d['id']])  # 01 … 07, 07B, 08 … 24
 
 def picture(d):
@@ -85,6 +87,11 @@ MAIN = f'''<header id="top" class="home-head">
   <p class="sub">Because everything became completely normalized.</p>
 </div>
 {grid(rest)}
+<div class="section" id="sec-framing">
+  <h2>Framing and coverage</h2>
+  <p class="sub">A separate category, outside the numbered record: how suffering is framed and reported, starting with Israeli trauma and suffering in the Gaza war, set against the suffering in Gaza itself.</p>
+</div>
+{grid(sec('framing'))}
 <div class="section" id="ten-names">
   <h2>Ten names, two sides</h2>
   <p class="sub">The same question asked of both: who could be brought before a court of law? Each Israeli name opens its page on The Docket.</p>
