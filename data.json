@@ -5668,17 +5668,12 @@
         "Mike Pompeo, MirYam Institute briefing, January 2026: “when the history books write this, they don't write about the victims of Gaza, right?” He then added that “the victims were the people of the nation-state of Israel” (<a href=\"https://www.mediaite.com/politics/mike-pompeo-applauded-for-saying-we-need-to-make-sure-that-history-books-dont-write-about-the-victims-of-gaza/\" target=\"_blank\" rel=\"noopener\">Mediaite</a>)."
       ],
       "comment": "Starter page: it will be expanded. Every claim is attributed to its source. The page does not dispute that Israeli soldiers, hostages and families have suffered; it records what was said, what was reported, and how that coverage is debated.",
-      "figure": {
-        "src": "/img/suffering-to-watch-it-from-a-distance-gaza-riviera-versus-winter-tents-x-post.webp",
-        "alt": "Two-panel image: above, a crowded sunny Gaza beach under the caption “Gaza riviera and the Mediterranean is not just summer heat”; below, makeshift tents in mud and floodwater under the caption “People living in tents, during winter storms, with no heating, flooded with sewage”.",
-        "title": "The image on the X post",
-        "caption": "Image attached to @MarsitaTheUltra's post of 16 December 2026. Top: “Gaza riviera and the Mediterranean is not just summer heat”. Bottom: “People living in tents, during winter storms, with no heating, flooded with sewage”.",
-        "credit": {
-          "label": "Post on X",
-          "url": "https://x.com/MarsitaTheUltra/status/2133318789651378642"
-        }
-      },
       "dossier": [
+        {
+          "id": "memes",
+          "heading": "Two memes, side by side",
+          "html": "<div class=\"gallery\">\n<figure>\n  <a href=\"/img/suffering-to-watch-it-from-a-distance-gaza-riviera-versus-winter-tents-x-post.webp\"><img src=\"/img/suffering-to-watch-it-from-a-distance-gaza-riviera-versus-winter-tents-x-post.webp\" alt=\"Two-panel image: above, a crowded sunny Gaza beach under the caption “Gaza riviera and the Mediterranean is not just summer heat”; below, makeshift tents in mud and floodwater under the caption “People living in tents, during winter storms, with no heating, flooded with sewage”.\" loading=\"lazy\" width=\"1001\" height=\"1001\"></a>\n  <figcaption>Image attached to @MarsitaTheUltra's post of 16 December 2026. Top: “Gaza riviera and the Mediterranean is not just summer heat”. Bottom: “People living in tents, during winter storms, with no heating, flooded with sewage”. <a href=\"https://x.com/MarsitaTheUltra/status/2133318789651378642\" target=\"_blank\" rel=\"noopener\">Post on X</a></figcaption>\n</figure>\n<figure>\n  <a href=\"/img/suffering-to-watch-it-from-a-distance-planetary-council-poster.webp\"><img src=\"/img/suffering-to-watch-it-from-a-distance-planetary-council-poster.webp\" alt=\"PlanetaryCouncil.org poster in English and Arabic. Top, in white and red: “The suffering in Gaza is so unbearable / People suffer from a distance”. Centre: a family sheltering under a tent in heavy rain, with a flooded camp and ruined buildings behind; small print reads “AI illustration inspired by a real photo”. Bottom: “Meanwhile in the UK, they want to make everyone pay for the BBC, which we hold responsible for whitewashing and enabling the atrocities.” Footer: PlanetaryCouncil.org.\" loading=\"lazy\" width=\"1254\" height=\"1254\"></a>\n  <figcaption>A PlanetaryCouncil.org poster in English and Arabic: “The suffering in Gaza is so unbearable / People suffer from a distance”, above a family sheltering in a tent in the rain in a flooded camp. The image is labelled “AI illustration inspired by a real photo”. Below: “Meanwhile in the UK, they want to make everyone pay for the BBC, which we hold responsible for whitewashing and enabling the atrocities.”</figcaption>\n</figure>\n</div>"
+        },
         {
           "id": "x-post",
           "heading": "The X post",
@@ -5932,7 +5927,8 @@
           "published": "2025-12-30"
         }
       ],
-      "scoreboard": false
+      "scoreboard": false,
+      "share": "/img/suffering-to-watch-it-from-a-distance-gaza-riviera-versus-winter-tents-x-post.webp"
     },
     {
       "id": "docket-netanyahu",
