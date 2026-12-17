@@ -67,6 +67,7 @@ MAIN = f'''<header id="top" class="home-head">
   <div class="overline">Planetary Council · Gaza &amp; the West Bank · 2023–2026</div>
   <h1>The War Crimes Safari</h1>
   <p class="sub">The most-documented record of war crimes we can build: one paragraph each on this page, and behind every card the full record — every source dated and named, every official excuse on file. Currently {len(incidents)} entries and {len(urls)} unique source URLs.</p>
+  <p class="curation-note">No one can take in thousands of bloody, mutilated bodies and massacres. That is why we highlight the most researched, best-documented and most unambiguous war crimes here; for the full raw record, see <a href="https://archivegenocide.com/" target="_blank" rel="noopener">Archive Genocide ↗</a>.</p>
 </header>
 <div class="section" id="top20">
   <h2>The Top 20</h2>

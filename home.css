@@ -1,6 +1,8 @@
 /* home page: the same light palette and type as the incident pages (site.css); only the card grid and motion live here */
 .home-head { max-width: 760px; margin: 0 0 0.5rem; border-bottom: 0; padding-bottom: 0; }
 .home-head h1 { font-size: clamp(2rem, 5vw, 2.8rem); }
+.home-head .curation-note { margin: 0.9rem 0 0; padding: 0.55rem 0 0.55rem 0.9rem; border-left: 3px solid var(--accent); }
+.curation-note a, footer a[href^="https://projectumbrellaa"], footer a[href^="https://archivegenocide"] { white-space: nowrap; }
 main > .section { max-width: 760px; }
 
 /* cards: number + title, one image, one paragraph */

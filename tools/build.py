@@ -296,7 +296,7 @@ def page(d, prev, nxt):
   </section>
 {('  ' + machine) if machine else ''}{('\n  ' + dossier_after) if dossier_after else ''}
   {pager}
-  <footer>Permalink: <a href="{url}">{url}</a> · Data: <a href="/data.json">data.json</a> · Corrections: <a href="https://github.com/PlanetaryCouncil/warcrimes/issues" target="_blank" rel="noopener">open an issue</a></footer>
+  <footer>Permalink: <a href="{url}">{url}</a> · Data: <a href="/data.json">data.json</a> · Corrections: <a href="https://github.com/PlanetaryCouncil/warcrimes/issues" target="_blank" rel="noopener">open an issue</a> · <a href="https://projectumbrellaa.com/" target="_blank" rel="noopener">Project Umbrella ↗</a> · <a href="https://archivegenocide.com/" target="_blank" rel="noopener">Archive Genocide ↗</a></footer>
 </main>
 <script src="/copy.js"></script>
 </body>
