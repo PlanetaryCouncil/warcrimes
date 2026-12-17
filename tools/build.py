@@ -227,7 +227,7 @@ def page(d, prev, nxt):
     monitor = ('\n  ' + f'<div class="monitor"><span class="live">● {e(mon["status"])}</span> Last checked {e(mon["last_checked"])}.'
                + (f' {e(mon["note"])}' if mon.get('note') else '') + '</div>') if mon else ''
     score = ''
-    if d['section'] in ('main', 'closers'):
+    if d['section'] in ('main', 'closers') and d.get('scoreboard', True):  # "scoreboard": false hides the satirical scoreboard on entries it does not fit
         score = f'''<div class="score" title="The scoreboard is satire. The facts in it are not.">
       <span>⚑ Excuse: {"on file" if d.get("official") else "none offered"}</span>
       <span>🕊 Response: condemnation &amp; concern</span><span>⚖ Sanctions: none</span><span>✈ Arms exports: uninterrupted</span></div>'''
