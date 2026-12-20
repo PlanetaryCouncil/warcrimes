@@ -293,3 +293,5 @@ section.dossier .cpletter-msg { margin-left: 0.5rem; font-size: 0.85rem; color: 
 @keyframes bhday { from { opacity: 0; transform: translateY(8px) scale(0.94); } }
 @keyframes bhpulse { 50% { box-shadow: 0 0 0 6px rgba(255, 90, 69, 0.28); } }
 @keyframes bhdrift { to { background-position: 40px 0; } }
+.militia-logo { float: right; width: 120px; height: auto; margin: 0 0 0.6rem 1rem; border-radius: 6px; border: 1px solid var(--line); }
+.dossier::after { content: ""; display: block; clear: both; }
