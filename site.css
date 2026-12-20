@@ -295,3 +295,5 @@ section.dossier .cpletter-msg { margin-left: 0.5rem; font-size: 0.85rem; color: 
 @keyframes bhdrift { to { background-position: 40px 0; } }
 .militia-logo { float: right; width: 120px; height: auto; margin: 0 0 0.6rem 1rem; border-radius: 6px; border: 1px solid var(--line); }
 .dossier::after { content: ""; display: block; clear: both; }
+.tsa-gallery { grid-template-columns: 1fr 1fr 1fr; }
+@media (max-width: 640px) { .tsa-gallery { grid-template-columns: 1fr; } }
