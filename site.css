@@ -316,3 +316,11 @@ ul.dlist li { margin-bottom: 0.55rem; line-height: 1.5; }
 ul.dlist .dl { display: block; font-size: 0.86rem; color: var(--muted); margin-top: 0.1rem; overflow-wrap: anywhere; }
 section.dossier h3 { font-size: 1.02rem; margin: 1.2rem 0 0.5rem; }
 @media (max-width: 640px) { .pbar { grid-template-columns: minmax(0, 1fr) 4.6rem; } .pbar .l { grid-column: 1 / -1; } }
+
+/* P8: promotional post screenshot */
+.promo { display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: 1.4rem; align-items: start; }
+.promo-shot { margin: 0; }
+.promo-shot img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); }
+.promo-shot figcaption { font-size: 0.82rem; color: var(--muted); margin-top: 0.5rem; }
+.promo-text p { margin-top: 0; }
+@media (max-width: 640px) { .promo { grid-template-columns: minmax(0, 1fr); } .promo-shot { max-width: 380px; margin: 0 auto; } }
