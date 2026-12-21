@@ -297,3 +297,22 @@ section.dossier .cpletter-msg { margin-left: 0.5rem; font-size: 0.85rem; color: 
 .dossier::after { content: ""; display: block; clear: both; }
 .tsa-gallery { grid-template-columns: 1fr 1fr 1fr; }
 @media (max-width: 640px) { .tsa-gallery { grid-template-columns: 1fr; } }
+
+/* P8: defanged dossier addresses (plain text, spaces added on purpose) and source bars */
+.du { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.86em; overflow-wrap: anywhere; word-break: break-word; background: #f3f1eb; padding: 0.05em 0.3em; border-radius: 3px; }
+code { overflow-wrap: anywhere; }
+.pbars { margin: 0.8rem 0 1rem; display: grid; gap: 0.55rem; max-width: 720px; }
+.pbar { display: grid; grid-template-columns: minmax(0, 15rem) 1fr 5.2rem; align-items: center; gap: 0.6rem; font-size: 0.88rem; }
+.pbar .t { display: block; background: #eeece6; border-radius: 3px; height: 1.1rem; }
+.pbar .b { display: block; height: 1.1rem; border-radius: 3px; background: var(--accent); }
+.pbar .v { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pbar .v small { font-weight: 400; color: var(--muted); }
+.pbar .l { color: var(--fg, inherit); }
+details.dgrp { border: 1px solid var(--line); border-radius: 6px; padding: 0.5rem 0.9rem; margin: 0.6rem 0; background: var(--card); }
+details.dgrp summary { cursor: pointer; font-weight: 700; }
+details.dgrp h4 { margin: 0.9rem 0 0.3rem; font-size: 0.98rem; }
+ul.dlist { list-style: none; padding-left: 0 !important; margin: 0.3rem 0 0.6rem; }
+ul.dlist li { margin-bottom: 0.55rem; line-height: 1.5; }
+ul.dlist .dl { display: block; font-size: 0.86rem; color: var(--muted); margin-top: 0.1rem; overflow-wrap: anywhere; }
+section.dossier h3 { font-size: 1.02rem; margin: 1.2rem 0 0.5rem; }
+@media (max-width: 640px) { .pbar { grid-template-columns: minmax(0, 1fr) 4.6rem; } .pbar .l { grid-column: 1 / -1; } }
