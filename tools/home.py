@@ -20,7 +20,7 @@ n = max([d.get('number') or 0 for d in top], default=0)
 for d in top:
     if d.get('number'): LABEL[d['id']] = f"{d['number']:02d}"
     else: n += 1; LABEL[d['id']] = f'{n:02d}'
-for s, p in (('developing', 'L'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P')):
+for s, p in (('developing', 'L'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P'), ('politics', 'IP')):
     for i, d in enumerate(sec(s)): LABEL[d['id']] = f'{p}{i + 1}'
 for d in incidents:
     if d.get('subsection_of'): LABEL[d['id']] = LABEL[d['subsection_of']] + d.get('label_suffix', 'B')
@@ -110,6 +110,7 @@ t = idx.read_text()
 t = put(t, 'MAIN', MAIN)
 t = put(t, 'HAMAS', grid(sec('hamas')))
 t = put(t, 'PROPAGANDA', grid(sec('propaganda')))
+t = put(t, 'POLITICS', grid(sec('politics')))
 idx.write_text(t)
 shown = re.findall(r'<article class="hc[^"]*" id="([^"]+)"', t)
 assert len(shown) == len(set(shown)), 'an entry appears twice on the home page'
