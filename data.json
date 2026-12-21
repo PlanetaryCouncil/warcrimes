@@ -10311,6 +10311,128 @@
       ]
     },
     {
+      "id": "naza-propaganda",
+      "slug": "fake-naza-documentary-and-breaking-ranks",
+      "section": "propaganda",
+      "title": "Fake NAZA, real NAZA, and Breaking Ranks: a counter-film on the Propaganda Desk",
+      "date": "Breaking Ranks on ITV 10 Nov 2025 · counter-film online 30 Sep 2026 · real NAZA free online 7 Dec 2026 · checked 21 Dec 2026",
+      "summary": "Two 2026 documentaries are called Naza. NAZA, by Yuval Abraham and Rachel Szor and produced by The Guardian, uses anonymised testimony from 24 Israeli military insiders about the systems behind the mass killing of civilians in Gaza. “Naza: The Real Story” is a separate Israeli counter-film, hosted on its own website, whose domain was registered six days after NAZA's Venice premiere; The Guardian reported that the site first presented itself as a promotional page for the real film. Breaking Ranks, a 2025 Zandland film for ITV, records IDF soldiers describing the conduct of the war in Gaza.",
+      "bullets": [
+        "<b>The real NAZA:</b> Yuval Abraham and Rachel Szor, produced by The Guardian; Venice special jury prize, September 2026; free online from 7 December 2026.",
+        "<b>The counter-film:</b> “Naza: The Real Story”, released online on 30 September 2026, made by Roi Danino, Ariel Averbuch and Hagay Gutman. Its website address is shown defanged, never as a link.",
+        "<b>Breaking Ranks:</b> Zandland for ITV, broadcast 10 November 2025, with IDF soldiers' first-hand accounts of the war in Gaza.",
+        "<b>“The most moral army in the world”:</b> the phrase is in the counter-film, captioned at about 2:04 to 2:08, after an opening of archive news footage."
+      ],
+      "verify": "Film details come from the films' own pages and descriptions, ITV, Zandland, The Guardian, Variety and Wikipedia, and are attributed in the text. The timing of the “most moral army” line was checked against the counter-film's published English, English-dub and Hebrew captions and a transcription of its English-dub audio, as hosted on 21 December 2026.",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=OZ2hZE6P37E",
+          "source": "Zandland (YouTube)",
+          "published": "2025-11-16",
+          "headline": "Breaking Ranks: The Untold Story of Israel's War in Gaza"
+        },
+        {
+          "url": "https://www.itv.com/presscentre/media-releases/ground-breaking-new-zandland-documentary-itv-reveals-first-hand-accounts-israeli",
+          "source": "ITV Press Centre",
+          "published": "2025-11-07",
+          "headline": "Ground breaking new Zandland documentary for ITV reveals first-hand accounts from Israeli soldiers about the conduct of the war in Gaza"
+        },
+        {
+          "url": "https://www.theguardian.com/world/2025/nov/10/israeli-soldiers-breaking-ranks-gaza-civilians-human-shields",
+          "source": "The Guardian",
+          "published": "2025-11-10",
+          "headline": "Israeli soldiers speak out on killings of Gaza civilians"
+        },
+        {
+          "url": "https://www.zand.land/stories/breaking-ranks-inside-israel-s-war",
+          "source": "Zandland",
+          "headline": "Breaking Ranks: Inside Israel's War"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=DZTgLBZ9Zuc",
+          "source": "The Guardian (YouTube)",
+          "published": "2026-12-07",
+          "headline": "NAZA | Watch the official documentary"
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/oct/08/israel-promotes-film-that-mimics-naza-documentary",
+          "source": "The Guardian",
+          "published": "2026-10-08",
+          "headline": "Israel promotes film that mimics NAZA documentary"
+        },
+        {
+          "url": "https://variety.com/2026/film/global/naza-rebuttal-doc-idf-reserve-members-1236898918/",
+          "source": "Variety",
+          "published": "2026-10-05",
+          "headline": "‘NAZA’ Rebuttal Doc Surfaces Online, Made by IDF Reserve Members"
+        },
+        {
+          "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/18/from-a-qr-code-to-a-counter-film-the-backlash-against-naza",
+          "source": "The Guardian",
+          "published": "2026-12-18",
+          "headline": "From a QR code to a counter-film: the backlash against NAZA"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/NAZA_(film)",
+          "source": "Wikipedia",
+          "headline": "NAZA (film)"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/NAZA:_The_Real_Story",
+          "source": "Wikipedia",
+          "headline": "NAZA: The Real Story"
+        }
+      ],
+      "dossier": [
+        {
+          "id": "three-films",
+          "heading": "Three films, two of them called Naza",
+          "html": "<p>Three documentaries are involved here, and two of them share a name. <b>NAZA</b>, by Yuval Abraham and Rachel Szor and produced by The Guardian, is built on anonymised testimony from Israeli military insiders about how targets were chosen in Gaza. <b>“Naza: The Real Story”</b>, hosted at <span class=\"du\">https:// nazadocumentary .com</span>, is a separate Israeli film made to counter it; it borrows the name and the night-time rooftop setting. <b>Breaking Ranks</b> is an earlier Zandland film for ITV, from November 2025, in which IDF soldiers describe the conduct of the war in Gaza.</p>\n<p>As on <a href=\"/front-lines-of-propaganda-bbc-bias-dossier/\">P8</a>, we do not want to pass search-engine authority (“SEO juice”) to the counter-film's website. Its address, and the addresses of the domains that redirect to it, are written as plain text with spaces added: one after <code>https://</code> and one before the domain ending. None of them is a clickable link. The real films and the journalism about them are linked normally.</p>"
+        },
+        {
+          "id": "breaking-ranks",
+          "heading": "Breaking Ranks: Israeli soldiers on the record",
+          "html": "<figure class=\"poster\" style=\"max-width:640px;margin:0.8rem auto\"><div style=\"position:relative;padding-top:56.25%\"><iframe src=\"https://www.youtube-nocookie.com/embed/OZ2hZE6P37E\" title=\"Breaking Ranks: The Untold Story of Israel's War in Gaza (Zandland)\" style=\"position:absolute;inset:0;width:100%;height:100%;border:0\" loading=\"lazy\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe></div><figcaption><i>Breaking Ranks: The Untold Story of Israel's War in Gaza</i>, on the Zandland YouTube channel. <a href=\"https://www.youtube.com/watch?v=OZ2hZE6P37E\" target=\"_blank\" rel=\"noopener\">Watch on YouTube ↗</a></figcaption></figure>\n<p><b>Breaking Ranks: Inside Israel's War</b> is a one-hour documentary directed by Ben Zand and made by Zandland for ITV. It aired on ITV1 and ITVX on Monday 10 November 2025 at 10:45 pm. On 16 November 2025 Zandland put it on YouTube under the title <b>“Breaking Ranks: The Untold Story of Israel's War in Gaza”</b>, saying it was “being made available here due to the significant public interest and the global debate around the conflict”. The YouTube description now also tells viewers who have “just watched NAZA” that Breaking Ranks is “a separate documentary”.</p>\n<p>ITV's press release says the film presents “the first-hand recollections of IDF soldiers who have broken official silence”, including conscripts, reservists and veterans, “many speaking for the first time”. Their testimonies describe “what they recall as indiscriminate bombardment, instances where Palestinian civilians were used as human shields, and an operational culture that some soldiers characterised as ‘no innocents in Gaza’”. The film also hears from Palestinians in Gaza.</p>\n<ul>\n<li>Capt Yotam Vilk, an armoured corps officer: “There's no such thing as ‘means, intent and ability’ in Gaza.”</li>\n<li>Daniel, a tank unit commander: “If you want to shoot without restraint, you can.”</li>\n<li>Eli, identified only by that name, on a man shot while hanging laundry on a roof because an officer decided he was a spotter.</li>\n<li>Maj Neta Caspin, on a brigade rabbi who spent half an hour explaining “why we must be just like they were on October 7”.</li>\n</ul>\n<p class=\"sub\">Quotes as reported by <a href=\"https://www.theguardian.com/world/2025/nov/10/israeli-soldiers-breaking-ranks-gaza-civilians-human-shields\" target=\"_blank\" rel=\"noopener\">The Guardian, 10 November 2025</a>. In a written statement to the Guardian, the IDF said it “remains committed to the rule of law” and operates “in accordance with its legal and ethical obligations, despite the unprecedented operational complexity posed by Hamas's systematic embedding within civilian infrastructure”.</p>\n<p>Zandland lists five 2026 awards for the film, including the International Emmy for Current Affairs, the Grierson award for Best Current Affairs Documentary and Best Documentary at the Edinburgh TV Awards, and BAFTA and RTS nominations.</p>"
+        },
+        {
+          "id": "real-naza",
+          "heading": "The real NAZA",
+          "html": "<figure class=\"poster\" style=\"max-width:640px;margin:0.8rem auto\"><a href=\"https://www.youtube.com/watch?v=DZTgLBZ9Zuc\" target=\"_blank\" rel=\"noopener\"><img src=\"/img/naza-propaganda-real-naza-guardian-youtube-thumbnail.webp\" alt=\"Thumbnail of The Guardian’s YouTube upload of NAZA: the word NAZA in large white capitals, with The Guardian logo beneath, over a dark image of apartment windows at night.\" loading=\"lazy\" width=\"480\" height=\"360\" style=\"display:block;width:100%;height:auto\"></a><figcaption><i>NAZA | Watch the official documentary</i>, on The Guardian's YouTube channel, uploaded 7 December 2026. This is the real NAZA. The Guardian does not allow this upload to be played on other websites, so the thumbnail links to YouTube. <a href=\"https://www.youtube.com/watch?v=DZTgLBZ9Zuc\" target=\"_blank\" rel=\"noopener\">Watch on YouTube ↗</a></figcaption></figure>\n<p><b>NAZA</b> was written and directed by Yuval Abraham and Rachel Szor and produced by The Guardian and JW Films. It premiered at the Venice Film Festival on 10 September 2026, where it won the special jury prize. It has streamed free on The Guardian's website and YouTube since 7 December 2026. The Guardian's YouTube description says it “details the systems behind Israel's mass killings in Gaza” through “testimony from 24 Israeli military insiders, shot at night on the rooftops of Tel Aviv”.</p>\n<p>“Naza” (נז״א) is an Israeli military acronym for <i>nezek agavi</i>, “collateral damage”: the number of civilians expected to be killed in a strike. In the film, a soldier explains: “We say 15 NAZA. We don't say 15 people killed.”</p>\n<p>The Israeli government denounced the film. Within a week of the premiere the culture ministry announced an investigation and called for the directors to be stripped of their citizenship, and the IDF called the film “manipulative” and “misleading”. The counter-film's own FAQ says the directors of the real NAZA are Yuval Abraham and Rachel Szor and that it is “a different film”.</p>"
+        },
+        {
+          "id": "counter-film",
+          "heading": "The counter-film: “Naza: The Real Story”",
+          "html": "<p><b>“Naza: The Real Story”</b> (נז״א: הסיפור האמיתי) is hosted at <span class=\"du\">https:// nazadocumentary .com</span>. Its site describes a 41-minute Israeli documentary, released on 30 September 2026, “told by the IDF officers who fought it”: “Filmed at night on Tel Aviv rooftops: IDF commanders who fought in Gaza show how the terrorist organization Hamas fought from among civilians.” The officers sit with their backs to the camera and are identified by role. The site says the film was created by Roi Danino, Ariel Averbuch and Hagay Gutman, and lists Hagay Gutman and Nick Kloev as directors. A 12-minute short cut is also offered.</p>\n<ul>\n<li><b>Who made it.</b> The site describes Danino as an IDF reserve lieutenant colonel and Averbuch as an IDF reserve major and attorney, co-founder and chairman of Sword of Gideon, “an organization dedicated to combating antisemitism through proactive international advocacy”. Variety described Danino as a candidate for the right-wing Israel First party and Averbuch as an “ultra-nationalist influencer”. The Guardian reported in December 2026 that Gutman works as an editor on the morning show of Channel 14.</li>\n<li><b>Funding and army review, as the makers state it.</b> The FAQ says three private citizens paid for the film, with help from crowdfunding, and that “no government, army or organisation funded it”. It also says the finished film “was submitted to the army's review, as the army's rules require”, and that the army “approved the soldiers who speak in it and what they say, and removed some parts for reasons of military censorship”. Wikipedia says the film was edited quickly, “in 12 days” according to Gutman, and approved by the army in a day.</li>\n<li><b>Government promotion.</b> The Guardian reported on 8 October 2026 that Israeli embassies were promoting the film, and that the Israeli government awarded its makers a certificate of appreciation “for their contribution to Israeli public diplomacy”. The makers' FAQ says the Israeli Embassy in the United States shared the film “on its own initiative, without our prior knowledge or coordination”.</li>\n</ul>"
+        },
+        {
+          "id": "how-quickly",
+          "heading": "How quickly it appeared",
+          "html": "<p>The counter-film came together fast, and it used the real film's identity first:</p>\n<ul>\n<li><b>10 September 2026:</b> NAZA premieres at Venice.</li>\n<li><b>16 September 2026:</b> the domain <span class=\"du\">https:// nazadocumentary .com</span> is registered, six days after the premiere, according to The Guardian. Wikipedia adds that two redirect domains, <span class=\"du\">https:// whatisnaza .com</span> and <span class=\"du\">https:// watchnaza .com</span>, were also registered to send visitors to it.</li>\n<li><b>Before launch:</b> The Guardian reported that the website “falsely presented itself as a promotional page for NAZA itself, naming Abraham and Szor as the directors, and listing film festivals where the documentary was due to be screened”. Its text adapted the real film's synopsis, saying the film reveals “Israel's calculated mass killing of terrorists in Gaza” where the original referred to Palestinian civilians.</li>\n<li><b>30 September 2026:</b> “Naza: The Real Story” is released on the site, less than three weeks after the Venice premiere. It went up on its YouTube channel on 5 October.</li>\n</ul>\n<p>Mars's reaction to that speed, in the labelled Commentary below, is that the people behind it “are absolutely brilliant”. The dates above are the record; the judgement is commentary.</p>"
+        },
+        {
+          "id": "side-by-side",
+          "heading": "Side by side",
+          "html": "<div class=\"tw\"><table class=\"facts\"><thead><tr><th></th><th>Breaking Ranks</th><th>NAZA (the real film)</th><th>“Naza: The Real Story” (the counter-film)</th></tr></thead><tbody>\n<tr><td><b>Made by</b></td><td>Ben Zand, Zandland, for ITV</td><td>Yuval Abraham and Rachel Szor; produced by The Guardian and JW Films</td><td>Roi Danino, Ariel Averbuch and Hagay Gutman (site also credits director Nick Kloev)</td></tr>\n<tr><td><b>Released</b></td><td>ITV1, 10 November 2025; YouTube, 16 November 2025</td><td>Venice premiere, 10 September 2026; free online from The Guardian, 7 December 2026</td><td>Online, 30 September 2026</td></tr>\n<tr><td><b>Who speaks</b></td><td>IDF conscripts, reservists and veterans, some on the record and some anonymous; also Palestinians in Gaza</td><td>24 Israeli military insiders, anonymised as silhouettes with distorted voices</td><td>IDF commanders and intelligence officers, filmed from behind and identified by role; the makers say the army approved who speaks and what they say</td></tr>\n<tr><td><b>Setting</b></td><td>Interviews</td><td>Night-time interviews on Tel Aviv rooftops</td><td>“Filmed at night on Tel Aviv rooftops”</td></tr>\n<tr><td><b>What it argues</b></td><td>Soldiers describe indiscriminate bombardment, the use of Palestinians as human shields, and a culture some called “no innocents in Gaza”</td><td>Insider testimony on the systems behind the mass killing of civilians in Gaza, including “NAZA” counts of expected civilian deaths</td><td>That Hamas fought from among civilians, and that the IDF weighed decisions “on the scales of law and morality”</td></tr>\n</tbody></table></div>\n<p>The counter-film's site says its interviewees are identified by role, while the real NAZA relies on anonymous testimony “which the IDF says it cannot verify”. The Guardian reported that the counter-film mimics “some of the style of the real documentary, including the use of anonymised interviews shot on rooftops in Tel Aviv”. Yuval Abraham called the counter-film “a bit shady” for mimicking the title and style, and “manipulative” (quoted by Wikipedia).</p>\n<p><b>Promotion and view counts.</b> The Guardian reported on 18 December 2026 that when NAZA went live on its website in early December, adverts funded by the Israeli government mimicked the documentary's branding and clicked through to the counter-film; The Guardian said the ads were removed. It also reported a woman handing out flyers outside a Los Angeles cinema screening, with a QR code leading to the counter-film's site. The counter-film's site carried a view counter that passed 42 million by 8 October, while The Guardian noted its YouTube page had about 30,000 views; an Al Jazeera investigation concluded the promoted viewing figures were fabricated.</p>"
+        },
+        {
+          "id": "most-moral",
+          "heading": "“The most moral army in the world”: when the line is said",
+          "html": "<p>The counter-film does use the phrase. In the English subtitles published on its own site, the line is captioned from <b>2:04 to 2:08</b>, and in the Hebrew original from 2:04 to 2:08 as well. The English dub's caption places it at about 2:07 to 2:11. A machine transcription of the English-dub audio we downloaded from the site matches: the phrase is spoken at about 2:05.</p>\n<blockquote>“When films are made in air-conditioned studios, far from the line of fire, it's very easy to paint reality in black and white. Easy to edit, easy to leave things out, and easy to create a false narrative about the most moral army in the world.”<br><cite>English subtitles of “Naza: The Real Story”, as published on its site, captioned from 1:45; the phrase itself at 2:04–2:08</cite></blockquote>\n<p>The first 30 seconds are archive news footage about Hamas fighting Fatah for control of Gaza in 2007, beginning at about 0:24. The phrase comes in the film's own opening narration, roughly a minute and a half in, not inside the first 30 seconds. The Guardian wrote on 8 October 2026 that “the film claims that Israel has the ‘most moral army in the world’”.</p>"
+        },
+        {
+          "id": "commentary",
+          "heading": "Commentary — Marsita the Ultra (@MarsitaTheUltra)",
+          "html": "<div class=\"letter\">\n<p><b>Commentary, not a finding.</b> The paragraphs below are opinion by Marsita the Ultra.</p>\n<p>Ultimately, everything can be seen as propaganda. That is why we created the Ministry of Memes and Better Propaganda. And that is why testimonies coming from Israeli sources and whistleblowers matter so much: they are harder to dismiss as Hamas propaganda. Breaking Ranks, and the real NAZA, are built on Israeli soldiers and military insiders describing what they saw and did.</p>\n<p>We should have the real NAZA and the fake NAZA side by side, here on the Propaganda Desk. It is amazing that they managed to create a fake movie within days. They are brilliant. They are absolutely brilliant.</p>\n<p>But they said “the most moral army in the world”, which works like a code name. When they said it, it gave the signal that this is satire and parody. Yet there is an inertia of moral inversion: not everyone picks up the signal. It was hilarious all the same.</p>\n<p class=\"sub\">— Marsita the Ultra (<a href=\"https://x.com/MarsitaTheUltra\" target=\"_blank\" rel=\"noopener\">@MarsitaTheUltra</a>)</p>\n</div>"
+        },
+        {
+          "id": "satire",
+          "heading": "Satire",
+          "html": "<div class=\"satire\"><span class=\"satire-tag\">Sharper laws require sharper satire</span>\n<div class=\"gallery\"><figure class=\"wide\" style=\"max-width:560px;margin:0.6rem auto\"><a href=\"/img/naza-propaganda-admiral-fl-amingo-most-moral-army-satire.webp\"><img src=\"/img/naza-propaganda-admiral-fl-amingo-most-moral-army-satire.webp\" alt=\"Satirical poster: ‘WHEN WAR PROPAGANDA GETS INFILTRATED’, above ‘THE MOST MORAL ARMY IN THE WORLD’ in red. A pink flamingo in a red military uniform and peaked cap, with a name tag reading ‘PROFESSOR GENERAL ADMIRAL F.L. AMINGO’, says in a speech bubble: ‘They really said that in the first 30 seconds of the fake Naza movie’. Panels read: ‘Gaza before October 2023: 365 km², 2.2 million people. Estimated Hamas fighters: 40,000. 40,000 ÷ 365 ≈ 110 per km² (that is not accounting for agricultural land)’ and ‘To say that Hamas is embedded in civilian infrastructure is like saying hot dog stands are embedded in NYC. For comparison, IDF headquarters is in Tel Aviv.’ A large panel asks: ‘Someone should be asking: What events led to 7th October?’ At the bottom: ‘For the avoidance of doubt: Doing the maths and asking about history is common sense, not support.’\" loading=\"lazy\" width=\"1122\" height=\"1402\"></a><figcaption>Professor General Admiral F.L. Amingo on the fake Naza movie. Satire by Marsita the Ultra (<a href=\"https://x.com/MarsitaTheUltra\" target=\"_blank\" rel=\"noopener\">@MarsitaTheUltra</a>).</figcaption></figure></div>\n<p class=\"sign\">Satire by Marsita the Ultra (<a href=\"https://x.com/MarsitaTheUltra\" target=\"_blank\" rel=\"noopener\">@MarsitaTheUltra</a>). The speech bubble repeats the meme's own line about “the first 30 seconds”; the timing check above places the phrase at about 2:04.</p></div>",
+          "placement": "after_record"
+        }
+      ]
+    },
+    {
       "id": "torture-self-assessment-form",
       "slug": "torture-self-assessment-form-hostages-detainees-english-arabic-hebrew",
       "section": "framing",
