@@ -183,6 +183,11 @@
   "hamas-leaders-abroad": {
    "short": "Hamas leaders abroad: 35 names, 5 killed",
    "line": "Every senior Hamas official based outside Gaza, according to an Israeli OSINT list of December 2026, in English, Arabic and Hebrew. They are also the people who would have to sign a peace."
+  },
+  "bbc-bias-dossier": {
+   "short": "From the front lines of propaganda: a “BBC bias” dossier",
+   "line": "A preserved copy of “BBC and Israel: the evidence of bias”. Of the 135 addresses it cites, 22 go to The Jewish Chronicle, 22 to The Telegraph and 19 to CAMERA UK, and the first two items at its top are sourced to CAMERA UK and HonestReporting. Every address is shown defanged, with spaces, so none passes on SEO authority.",
+   "image": "none"
   }
  },
  "israel": {

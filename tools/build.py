@@ -238,6 +238,18 @@ def page(d, prev, nxt):
                 f'<a href="{e(off["url"])}" target="_blank" rel="noopener">{e(off["label"])}</a></div>') if off else ''
     wiki = (f'<div class="wiki"><b>Wikipedia</b><a href="{e(d["wikipedia"])}" target="_blank" rel="noopener">'
             f'{e(host(d["wikipedia"]))}{e(urlparse(d["wikipedia"]).path)}</a></div>') if d.get('wikipedia') else ''
+    record_section = '' if not (record_links or machine_links) else f'''<section class="record">
+    <h2>The record — {len(record_links)} sources</h2>
+    <p class="sub">Date, publication and headline for each source, as the source itself published them, grouped by stance. {"Forensic Architecture is pinned first; the rest" if fa else "Sorted"} by publication date. {dated} of {len(record_links)} dated; a blank means the publisher's page didn't expose it, and we don't guess.</p>
+    <div class="tweetbar"><button class="cpall" type="button" data-head="{e(plain(d['title']))}&#10;{url}">𝕏 Copy all as tweet</button><span class="cpmsg" aria-live="polite"></span></div>
+    <table class="sources">
+      <thead><tr><th>Date</th><th>Publication</th><th>Headline</th><th></th></tr></thead>
+      <tbody>
+      {record_rows}
+      </tbody>
+    </table>
+  </section>'''
+
     pager = '<nav class="pager">' + (f'<a href="/{path(prev)}/">← {LABEL[prev["id"]]} {e(plain(prev["title"]))}</a>' if prev else '<span></span>') + \
             (f'<a href="/{path(nxt)}/" style="text-align:right">{LABEL[nxt["id"]]} {e(plain(nxt["title"]))} →</a>' if nxt else '<span></span>') + '</nav>'
     return f'''<!doctype html>
@@ -285,17 +297,7 @@ def page(d, prev, nxt):
   {video}
   {figure}
   {dossier}
-  <section class="record">
-    <h2>The record — {len(record_links)} sources</h2>
-    <p class="sub">Date, publication and headline for each source, as the source itself published them, grouped by stance. {"Forensic Architecture is pinned first; the rest" if fa else "Sorted"} by publication date. {dated} of {len(record_links)} dated; a blank means the publisher's page didn't expose it, and we don't guess.</p>
-    <div class="tweetbar"><button class="cpall" type="button" data-head="{e(plain(d['title']))}&#10;{url}">𝕏 Copy all as tweet</button><span class="cpmsg" aria-live="polite"></span></div>
-    <table class="sources">
-      <thead><tr><th>Date</th><th>Publication</th><th>Headline</th><th></th></tr></thead>
-      <tbody>
-      {record_rows}
-      </tbody>
-    </table>
-  </section>
+  {record_section}
 {('  ' + machine) if machine else ''}{('\n  ' + dossier_after) if dossier_after else ''}
   {pager}
   <footer>Permalink: <a href="{url}">{url}</a> · Data: <a href="/data.json">data.json</a> · Corrections: <a href="https://github.com/PlanetaryCouncil/warcrimes/issues" target="_blank" rel="noopener">open an issue</a> · <a href="https://projectumbrellaa.com/" target="_blank" rel="noopener">Project Umbrella ↗</a> · <a href="https://archivegenocide.com/" target="_blank" rel="noopener">Archive Genocide ↗</a></footer>
