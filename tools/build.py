@@ -53,7 +53,7 @@ def labels():
     for d in top:
         if d.get('number'): out[d['id']] = f"{d['number']:02d}"
         else: n += 1; out[d['id']] = f'{n:02d}'
-    for sec, p in (('developing', 'L'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P'), ('politics', 'IP')):
+    for sec, p in (('developing', 'L'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P'), ('politics', 'IP'), ('outrage', 'O')):
         for i, d in enumerate([d for d in incidents if d['section'] == sec]): out[d['id']] = f'{p}{i + 1}'
     for d in incidents:  # standalone category entries carry their own short `label` (e.g. "Framing") instead of a number
         if d['id'] not in out and d.get('label'): out[d['id']] = d['label']
@@ -72,13 +72,13 @@ def labels():
     return out
 LABEL = labels()
 def _order_key(d):
-    sec = ['developing', 'main', 'closers', 'docket', 'hamas', 'propaganda', 'politics', 'framing'].index(d['section'])  # standalone category pages come last in the pager chain
+    sec = ['developing', 'main', 'closers', 'docket', 'hamas', 'propaganda', 'politics', 'outrage', 'framing'].index(d['section'])  # standalone category pages come last in the pager chain
     if d['section'] in ('main', 'closers'):  # numbered entries: walk them by their stable number (07, 07B, 08 …), whichever list they sit in
         return (1, LABEL[d['id']], 0)
     return (sec, '', incidents.index(d))
 ORDER = sorted(incidents, key=_order_key)
-SECTION_NAME = {'framing': 'Framing and coverage', 'developing': 'Developing situation', 'main': 'Incidents', 'closers': 'Closers', 'docket': 'The Docket', 'hamas': 'Hamas', 'propaganda': 'Propaganda desk', 'politics': 'Israeli Politics'}
-SECTION_ANCHOR = {'framing': '#sec-framing', 'developing': '#sec-developing', 'main': '#top', 'closers': '#sec-closers', 'docket': '#sec-docket', 'hamas': '#sec-hamas', 'propaganda': '#sec-propaganda', 'politics': '#sec-israeli-politics'}
+SECTION_NAME = {'framing': 'Framing and coverage', 'developing': 'Developing situation', 'main': 'Incidents', 'closers': 'Closers', 'docket': 'The Docket', 'hamas': 'Hamas', 'propaganda': 'Propaganda desk', 'politics': 'Israeli Politics', 'outrage': 'Things that should cause outrage'}
+SECTION_ANCHOR = {'framing': '#sec-framing', 'developing': '#sec-developing', 'main': '#top', 'closers': '#sec-closers', 'docket': '#sec-docket', 'hamas': '#sec-hamas', 'propaganda': '#sec-propaganda', 'politics': '#sec-israeli-politics', 'outrage': '#sec-outrage'}
 
 def plain(s): return re.sub(r'<[^>]+>', '', s)
 def first_sentence(s):
@@ -279,6 +279,7 @@ def page(d, prev, nxt):
   <a href="/#sec-hamas">Hamas</a>
   <a href="/#sec-propaganda">Propaganda</a>
   <a href="/#sec-israeli-politics">Israeli Politics</a>
+  <a href="/#sec-outrage">Outrage</a>
   <a href="/talking-about-war-crimes-is-not-antisemitic/">Not antisemitic</a>
   <a href="/al-ahli.html">Contested</a>
   <a href="https://planetarycouncil.org/publications/psychology-of-war-crimes-and-genocide.pdf" target="_blank" rel="noopener">Psychology ↗</a>
