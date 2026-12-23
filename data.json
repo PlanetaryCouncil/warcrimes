@@ -2414,8 +2414,8 @@
       "section": "main",
       "number": 8,
       "title": "Returned bodies of Palestinians show signs of abuse; Gaza officials allege organ removal",
-      "date": "Oct 2025 – Feb 2026 (ceasefire-era body returns; earlier returns from 2023 onward)",
-      "summary": "During the ceasefire exchanges beginning in October 2025, Israel returned hundreds of Palestinian bodies to Gaza via the ICRC, and Gaza health officials and forensic doctors said many arrived bound, blindfolded, or bearing marks of torture and execution, with some allegedly missing corneas, livers, kidneys, and other organs. Gaza's government media office called for an international investigation into alleged organ theft, while Israel denied the accusations and Gaza forensic doctors noted they lack the equipment to conclusively confirm or refute organ removal.",
+      "date": "Dec 2023 – Sept 2024 (415 bodies); Oct 2025 – Feb 2026 (414 bodies under the ceasefire)",
+      "summary": "Israel returned 414 Palestinian bodies to Gaza between October 2025 and February 2026, almost all without names. Reporters who examined photographs saw bound wrists and ankles; Gaza’s health officials and Euro-Med Monitor describe blindfolds, ropes around necks, close-range gunshot wounds and bodies crushed by tanks. Gaza officials also allege organ removal, which has not been proven or ruled out. Israel denies tying the bodies before their release and rejects the organ claims.",
       "links": [
         {
           "url": "https://www.aljazeera.com/news/2025/10/15/gaza-medics-find-signs-of-torture-on-palestinian-bodies-returned-by-israel",
@@ -2471,12 +2471,6 @@
           "headline": "Clear evidence of brutal torture: Condition of Palestinian bodies released from Israeli prisons demands urgent int’l investigation"
         },
         {
-          "url": "https://www.lemonde.fr/en/international/article/2025/11/20/ngo-warns-explosive-weapons-killed-record-number-of-children-in-2024_6747645_4.html",
-          "source": "Le Monde",
-          "headline": "NGO warns explosive weapons killed record number of children in 2024",
-          "published": "2025-11-20"
-        },
-        {
           "url": "https://www.independent.co.uk/news/world/middle-east/israel-palestine-detainees-prison-gaza-b2866785.html",
           "source": "The Independent",
           "headline": "98 Palestinians died in Israeli detention in ‘systematic policy of killing’: report",
@@ -2485,8 +2479,70 @@
         {
           "url": "https://www.cbsnews.com/news/israel-palestinian-prisoner-deaths-since-oct-7-2023-alarming-rights-group-phri/",
           "source": "CBS News",
-          "headline": "Palestinians dying at",
+          "headline": "Palestinians dying at \"alarming rate\" in Israeli prisons since Oct 7, 2023, rights group says",
           "published": "2025-11-17"
+        },
+        {
+          "url": "https://www.adn.com/nation-world/2025/10/24/as-israel-returns-bodies-palestinians-face-a-grisly-search-through-corpses-for-lost-loved-ones/",
+          "source": "Associated Press (via Anchorage Daily News)",
+          "headline": "As Israel returns bodies, Palestinians face a grisly search through corpses for lost loved ones",
+          "published": "2025-10-24"
+        },
+        {
+          "url": "https://www.myjoyonline.com/gaza-doctors-struggle-to-investigate-signs-of-torture-on-unnamed-dead-returned-by-israel",
+          "source": "BBC (via MyJoyOnline)",
+          "headline": "Gaza doctors struggle to investigate signs of torture on unnamed dead returned by Israel"
+        },
+        {
+          "url": "https://www.cbc.ca/news/world/gaza-bodies-handover-israel-9.7074193",
+          "source": "CBC News",
+          "headline": "54 bodies, 66 boxes of remains released by Israel, Gaza Health Ministry says"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/2/8/families-inconsolable-in-gaza-as-israel-returns-more-unidentified-bodies",
+          "source": "Al Jazeera",
+          "headline": "Families ‘inconsolable’ in Gaza as Israel returns more unidentified bodies",
+          "published": "2026-02-08"
+        },
+        {
+          "url": "https://today.lorientlejour.com/article/1499266/in-gaza-the-search-for-truth-about-bodies-returned-by-israel.html",
+          "source": "L’Orient Today",
+          "headline": "In Gaza, the search for truth about bodies returned by Israel",
+          "published": "2026-03-16"
+        },
+        {
+          "url": "https://en.ara.cat/international/gaza-forensic-experts-accuse-israel-of-stealing-organs-from-dead-palestinians_1_5579037.html",
+          "source": "Ara",
+          "headline": "Gaza forensic experts accuse Israel of stealing organs from dead Palestinians"
+        },
+        {
+          "url": "https://www.middleeasteye.net/news/war-gaza-israel-palestinian-ran-over-tank-images-suggest",
+          "source": "Middle East Eye",
+          "headline": "War on Gaza: Images suggest Israel ran over Palestinian detainee with armoured vehicle",
+          "published": "2024-03-01"
+        },
+        {
+          "url": "https://www.newarab.com/news/israel-returns-tortured-mutilated-palestinian-bodies-gaza",
+          "source": "The New Arab",
+          "headline": "Israel returns bodies of abused and mutilated Palestinians to Gaza, as elderly detainee dies",
+          "published": "2025-10-21"
+        },
+        {
+          "url": "https://greatreporter.com/2026/10/06/gazas-returned-dead-organ-removal-allegations-remain-unresolved-as-un-calls-for/",
+          "source": "The Great Reporter",
+          "headline": "Gaza’s Returned Dead: Organ-Removal Allegations Remain Unresolved as UN Calls for Investigators",
+          "published": "2026-10-06"
+        },
+        {
+          "url": "https://www.nbcnews.com/world/middle-east/israel-prisons-palestinian-prisoner-deaths-surge-physicians-report-rcna244426",
+          "source": "NBC News / AP",
+          "headline": "Palestinian deaths in Israeli custody have surged, physicians rights group finds"
+        },
+        {
+          "url": "https://abcnews.go.com/International/israel-harvested-organs-permission-families-dead/story?id=9390407",
+          "source": "ABC News",
+          "headline": "Israel Took Organs of Dead Without Permission",
+          "published": "2009-12-21"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/Israeli_razing_of_cemeteries_and_necroviolence_against_Palestinians",
@@ -2499,9 +2555,117 @@
         "source": "Al Jazeera"
       },
       "bullets": [
-        "Bodies returned bound and blindfolded — some, doctors say, missing corneas, livers, kidneys.",
-        "Gaza's forensics cannot verify organ theft: the labs that could are destroyed.",
-        "Israel admitted taking organs from Palestinians without consent in the 1990s — the precedent is on record."
+        "AP reviewed photos of 162 returned bodies: at least 13 showed signs of binding, or cloths that may have been blindfolds or gags.",
+        "Gaza’s health officials and Euro-Med Monitor say some bodies were crushed by tanks.",
+        "Organ removal is alleged, not proven. Gaza cannot carry out the autopsies that would settle it.",
+        "The precedent is real: Israeli pathologists took tissue from the dead without consent in the 1990s, from Israelis and Palestinians."
+      ],
+      "verify": "Most of the medical descriptions come from Gaza’s Hamas-run health authorities, who had no means of doing full autopsies. The independent checks so far are of photographs. Where a report was quoted by another outlet, the link goes to the page we actually read.",
+      "dossier": [
+        {
+          "id": "how-sure",
+          "heading": "What was found, and how sure we can be",
+          "html": "<p style=\"margin:0.7rem 0\">Four different claims tend to get rolled into one. They do not have the same evidence behind them.</p>",
+          "table": {
+            "cols": [
+              "Claim",
+              "What is reported",
+              "How strong is it?"
+            ],
+            "rows": [
+              [
+                "<b>Bound, some blindfolded</b>",
+                "AP looked at photos of 162 bodies. At least 13 had zip ties or handcuffs, marks of binding, or clothes that may have been used as blindfolds or gags (<a href=\"https://www.adn.com/nation-world/2025/10/24/as-israel-returns-bodies-palestinians-face-a-grisly-search-through-corpses-for-lost-loved-ones/\" target=\"_blank\" rel=\"noopener\">AP</a>). The BBC saw cable ties and deep marks on wrists, arms and ankles (<a href=\"https://www.myjoyonline.com/gaza-doctors-struggle-to-investigate-signs-of-torture-on-unnamed-dead-returned-by-israel\" target=\"_blank\" rel=\"noopener\">BBC</a>).",
+                "<b>Strongest.</b> Seen in photographs by two news organisations. Israel denies tying bodies before release."
+              ],
+              [
+                "<b>Tortured or executed</b>",
+                "Gaza’s forensic doctors report beatings, fractured skulls and legs, rope marks, and gunshots to the head and chest (<a href=\"https://www.pbs.org/newshour/show/palestinians-say-bodies-and-detainees-returned-by-israel-show-signs-of-torture-and-abuse\" target=\"_blank\" rel=\"noopener\">PBS</a>, <a href=\"https://www.myjoyonline.com/gaza-doctors-struggle-to-investigate-signs-of-torture-on-unnamed-dead-returned-by-israel\" target=\"_blank\" rel=\"noopener\">BBC</a>).",
+                "<b>Serious, not settled.</b> All three outside experts the BBC consulted said the marks raise questions, but firm conclusions need post-mortems."
+              ],
+              [
+                "<b>Crushed by tanks</b>",
+                "Reported by <a href=\"https://euromedmonitor.org/en/article/6889/Clear-evidence-of-brutal-torture:-Condition-of-Palestinian-bodies-released-from-Israeli-prisons-demands-urgent-int%E2%80%99l-investigation\" target=\"_blank\" rel=\"noopener\">Euro-Med Monitor</a> and by Gaza’s health director, Dr Munir al-Bursh: “a body crushed by a tank” (<a href=\"https://en.ara.cat/international/gaza-forensic-experts-accuse-israel-of-stealing-organs-from-dead-palestinians_1_5579037.html\" target=\"_blank\" rel=\"noopener\">Ara</a>).",
+                "<b>Reported by named sources.</b> We found no independent forensic confirmation, or finding on whether the men were alive at the time."
+              ],
+              [
+                "<b>Organs removed</b>",
+                "Gaza officials describe missing hearts, livers, kidneys and corneas, and long cuts down the torso (<a href=\"https://en.ara.cat/international/gaza-forensic-experts-accuse-israel-of-stealing-organs-from-dead-palestinians_1_5579037.html\" target=\"_blank\" rel=\"noopener\">Ara</a>, <a href=\"https://www.middleeasteye.net/news/palestinian-bodies-returned-israel-signs-torture-incisions\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a>).",
+                "<b>Alleged, unproven.</b> Gaza’s own forensic director says the bodies can only be examined externally."
+              ]
+            ]
+          }
+        },
+        {
+          "id": "numbers",
+          "heading": "How many, and when",
+          "html": "<p style=\"margin:0.7rem 0\">There were two separate waves. They are often mixed up because the totals happen to be almost identical.</p>",
+          "table": {
+            "cols": [
+              "When",
+              "Bodies",
+              "What came with them"
+            ],
+            "rows": [
+              [
+                "Dec 2023 – Mar 2024",
+                "227, in three deliveries: 80, 100 and 47",
+                "No names. The first came in a shipping container: men, women and children."
+              ],
+              [
+                "Aug – Sept 2024",
+                "188, in two deliveries: 100 and 88",
+                "No names. +972 reports that none of the 415 bodies in this first wave has been identified (<a href=\"https://www.972mag.com/gaza-palestinian-bodies-israel-transfer-chaos/\" target=\"_blank\" rel=\"noopener\">+972</a>)."
+              ],
+              [
+                "From Oct 2025, by about 22 Oct",
+                "195",
+                "Identification for six, five of them wrong, according to Gaza’s forensics committee (<a href=\"https://www.myjoyonline.com/gaza-doctors-struggle-to-investigate-signs-of-torture-on-unnamed-dead-returned-by-israel\" target=\"_blank\" rel=\"noopener\">BBC</a>)."
+              ],
+              [
+                "By early Dec 2025",
+                "345",
+                "99 identified. Most of the rest were buried in mass graves (<a href=\"https://www.middleeasteye.net/news/palestinian-bodies-returned-israel-signs-torture-incisions\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a>)."
+              ],
+              [
+                "4 Feb 2026",
+                "54 more, plus 66 boxes of remains",
+                "No information on who they were or how they died. Total since the ceasefire: 414 (<a href=\"https://www.cbc.ca/news/world/gaza-bodies-handover-israel-9.7074193\" target=\"_blank\" rel=\"noopener\">CBC</a>)."
+              ]
+            ],
+            "note": "Israel was also still withholding at least 776 Palestinian bodies as of January 2026, some since 1967. That includes 88 people who died in Israeli custody after 7 October (<a href=\"https://www.972mag.com/gaza-palestinian-bodies-israel-transfer-chaos/\" target=\"_blank\" rel=\"noopener\">+972</a>)."
+          }
+        },
+        {
+          "id": "crushed-by-tanks",
+          "heading": "The bodies crushed by tanks",
+          "html": "<p style=\"margin:0.7rem 0\"><b>Zeitoun, 29 February 2024.</b> Euro-Med Monitor published images of a man’s crushed body on Salah al-Din road. A zip tie was still on his remaining hand. Witnesses told the group he had been detained and interrogated before an armoured vehicle drove over him. <a href=\"https://www.middleeasteye.net/news/war-gaza-israel-palestinian-ran-over-tank-images-suggest\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a> reviewed the images and reported that it was unclear whether he was alive or dead when it happened. The Israeli military said it was “checking”. We have not found a published result.</p><p style=\"margin:0.7rem 0\"><b>The bodies returned in October 2025.</b> Euro-Med’s field team, reporting on the first 120, said <a href=\"https://euromedmonitor.org/en/article/6889/Clear-evidence-of-brutal-torture:-Condition-of-Palestinian-bodies-released-from-Israeli-prisons-demands-urgent-int%E2%80%99l-investigation\" target=\"_blank\" rel=\"noopener\">some had been crushed under tank tracks</a>. Dr al-Bursh separately described “a body crushed by a tank”.</p><p style=\"margin:0.7rem 0\"><b>Mahmoud Shabat, 34, from Beit Hanoun.</b> He performed the call to prayer at a mosque and played for the local football team. His mother told <a href=\"https://www.adn.com/nation-world/2025/10/24/as-israel-returns-bodies-palestinians-face-a-grisly-search-through-corpses-for-lost-loved-ones/\" target=\"_blank\" rel=\"noopener\">AP</a> his body came back naked, hands zip-tied behind his back, ankles scarred, jaw broken. <a href=\"https://www.newarab.com/news/israel-returns-tortured-mutilated-palestinian-bodies-gaza\" target=\"_blank\" rel=\"noopener\">The New Arab</a> reports that his legs were crushed by tank tracks and that his neck bore hanging marks. His mother says he had rushed into Israel on 7 October. She says he was not a fighter.</p>"
+        },
+        {
+          "id": "who-were-they",
+          "heading": "Who were they?",
+          "html": "<p style=\"margin:0.7rem 0\">Mostly, nobody outside Israel knows, and that is a large part of the problem.</p><p style=\"margin:0.7rem 0\">Israel’s military says all the bodies returned in those first weeks were combatants. AP could not verify that. At least 49 of the 162 it saw appeared to be in military clothing, so were likely militants. Several families said their relatives were not fighters. Al-Bursh told <a href=\"https://www.adn.com/nation-world/2025/10/24/as-israel-returns-bodies-palestinians-face-a-grisly-search-through-corpses-for-lost-loved-ones/\" target=\"_blank\" rel=\"noopener\">AP</a> that many appeared to be fighters or others killed on or just after 7 October 2023, and that none was known to have died in detention.</p><p style=\"margin:0.7rem 0\">Other signs point to Israeli custody. More than 150 bodies carried serial numbers beginning “ST”, which Gaza officials think could mean the morgue at Sde Teiman, the military base and detention camp. Israel did not answer AP’s questions about the code. A morgue tag shows where a body was stored. It does not show where the person died.</p><p style=\"margin:0.7rem 0\">None of this changes the law. A fighter who has been captured and tied up is protected. Killing or torturing him is a war crime, whatever he did before.</p>"
+        },
+        {
+          "id": "missing-organs",
+          "heading": "The missing organs: what is claimed, and what is known",
+          "html": "<p style=\"margin:0.7rem 0\"><b>The claim.</b> Al-Bursh told <a href=\"https://en.ara.cat/international/gaza-forensic-experts-accuse-israel-of-stealing-organs-from-dead-palestinians_1_5579037.html\" target=\"_blank\" rel=\"noopener\">Ara</a> that some bodies were cut from neck to pubis, with the breastbone opened and the heart, kidneys or liver missing. The surgeon Ghassan Abu Sittah drew the same conclusion from photographs. One relative told <a href=\"https://today.lorientlejour.com/article/1499266/in-gaza-the-search-for-truth-about-bodies-returned-by-israel.html\" target=\"_blank\" rel=\"noopener\">L’Orient-Le Jour</a> that seven bodies were stuffed with cotton. In February 2026 the director of al-Shifa Hospital made similar allegations.</p><p style=\"margin:0.7rem 0\"><b>What is missing.</b> Proof. Gaza’s head of forensic medicine, Khalil Hamada, told <a href=\"https://www.middleeasteye.net/news/palestinian-bodies-returned-israel-signs-torture-incisions\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a> there is no possibility of internal examination: the bodies arrive frozen, and Gaza has no DNA testing or suitable scanners. L’Orient-Le Jour found no conclusive evidence. <a href=\"https://greatreporter.com/2026/10/06/gazas-returned-dead-organ-removal-allegations-remain-unresolved-as-un-calls-for/\" target=\"_blank\" rel=\"noopener\">A review in October 2026</a> reached the same point.</p><p style=\"margin:0.7rem 0\"><b>What else could explain it.</b> A long stitched cut down the torso is also what an ordinary autopsy leaves. Internal organs decompose, and eyes are among the first things to go. These are possibilities, not findings. Israel could help settle the matter by releasing its records on each body, including any post-mortems.</p><p style=\"margin:0.7rem 0\"><b>The fingers and toes.</b> Hamada says Israeli authorities often remove fingertips, thumbs or toes, in most cases for DNA testing. That is a different thing from organ theft, and the two should not be confused.</p><p style=\"margin:0.7rem 0\"><b>Israel’s answer.</b> A military spokesperson called the claims “completely false” and a “wild baseless blood libel”, but gave <a href=\"https://greatreporter.com/2026/10/06/gazas-returned-dead-organ-removal-allegations-remain-unresolved-as-un-calls-for/\" target=\"_blank\" rel=\"noopener\">no autopsy findings</a> on individual bodies.</p>"
+        },
+        {
+          "id": "precedent",
+          "heading": "The precedent from the 1990s",
+          "html": "<p style=\"margin:0.7rem 0\">In 2009 Israeli television broadcast an interview with Dr Yehuda Hiss, former head of the Abu Kabir forensic institute. “We started to harvest corneas,” he said. “No permission was asked from the family.” The programme said skin, heart valves and bones were taken too. The dead included Israeli soldiers and civilians as well as Palestinians. The military confirmed it and said it had <a href=\"https://abcnews.go.com/International/israel-harvested-organs-permission-families-dead/story?id=9390407\" target=\"_blank\" rel=\"noopener\">ended a decade earlier</a>.</p><p style=\"margin:0.7rem 0\">The report did not support the separate claim that Israel killed Palestinians for their organs. The precedent is a good reason to investigate now. It is not evidence about these bodies.</p>"
+        },
+        {
+          "id": "deaths-in-custody",
+          "heading": "Deaths in Israeli custody",
+          "html": "<p style=\"margin:0.7rem 0\">The strongest evidence of abuse does not depend on the returned bodies at all. By November 2025, Physicians for Human Rights–Israel had documented <a href=\"https://www.nbcnews.com/world/middle-east/israel-prisons-palestinian-prisoner-deaths-surge-physicians-report-rcna244426\" target=\"_blank\" rel=\"noopener\">98 deaths in Israeli custody</a> since October 2023. It used official data, interviews with former detainees and prison medical staff, and reports by doctors who observed autopsies. By July 2026 its count was <a href=\"https://www.972mag.com/gaza-palestinian-bodies-israel-transfer-chaos/\" target=\"_blank\" rel=\"noopener\">104, including 70 people from Gaza</a>. The group believes the true number is higher. Israel’s Prison Service says it operates within the law.</p><p style=\"margin:0.7rem 0\">More on this site: <a href=\"/sde-teiman-dogs/\">torture and sexual violence against detainees</a> and <a href=\"/right-to-rape/\">the Sde Teiman abuse case</a>.</p>"
+        },
+        {
+          "id": "what-would-settle-it",
+          "heading": "What would settle it",
+          "html": "<p style=\"margin:0.7rem 0\">The forensic pathologist Michael Pollanen told the BBC that “the only way to know the truth is to do autopsies”. He and Stephen Cordner, who reviewed photographs for AP, both called this an international forensic emergency. Three things would help:</p><ul><li>Independent forensic teams and DNA equipment allowed into Gaza.</li><li>Israel’s records for each body: name, date, place, cause of death and any post-mortem.</li><li>The remaining bodies kept, mapped and numbered, so that they can be examined later.</li></ul><p style=\"margin:0.7rem 0\">The Red Cross moved the bodies, but <a href=\"https://greatreporter.com/2026/10/06/gazas-returned-dead-organ-removal-allegations-remain-unresolved-as-un-calls-for/\" target=\"_blank\" rel=\"noopener\">it does not open body bags or examine them</a>. Its involvement does not confirm or refute any of these claims.</p>"
+        }
       ]
     },
     {
