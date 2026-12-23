@@ -195,8 +195,8 @@
    "image": "none"
   },
   "naza-propaganda": {
-   "short": "Fake NAZA, real NAZA, and Breaking Ranks",
-   "line": "The real NAZA, by Yuval Abraham and Rachel Szor for The Guardian, set beside “Naza: The Real Story”, the Israeli counter-film that took its name, and Breaking Ranks, the 2025 ITV film of IDF soldiers' testimony. How fast the counter-film appeared, where it says “the most moral army in the world”, and why testimonies from Israeli sources are harder to dismiss.",
+   "short": "NAZA documentary and fake NAZA",
+   "line": "The real NAZA, by Yuval Abraham and Rachel Szor for The Guardian, set beside “Naza: The Real Story”, the Israeli counter-film that took its name. How fast the counter-film appeared, where it says “the most moral army in the world”, and why testimonies from Israeli sources are harder to dismiss.",
    "image": "/img/naza-propaganda-admiral-fl-amingo-most-moral-army-satire.webp"
   },
   "sinwar-wsj-messages": {
@@ -218,6 +218,11 @@
    "short": "MintPress News: fearless reporting, often very inconvenient",
    "line": "An independent, reader-funded outlet founded in 2012 by Mnar Adley. PayPal banned it in April 2022 without a reason, GoFundMe shut its campaigns, and in December 2025 MintPress said Indiegogo withheld $51,411 in pledges. In December 2026 it published State Department records in which a contractor labelled it “Russian Gray Propaganda”. What is documented, and the criticisms.",
    "image": "none"
+  },
+  "breaking-ranks": {
+   "short": "Breaking Ranks: IDF soldiers' first-hand accounts on ITV",
+   "line": "A one-hour Zandland documentary for ITV, broadcast on 10 November 2025 and free on YouTube, in which IDF conscripts, reservists and veterans describe loosened rules of fire, Palestinians used as human shields and fire on civilians at aid sites in Gaza. The IDF's response, and the film's International Emmy for Current Affairs.",
+   "image": "/img/breaking-ranks-zandland-youtube-thumbnail.webp"
   }
  },
  "israel": {
