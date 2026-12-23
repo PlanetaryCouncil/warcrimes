@@ -15,7 +15,7 @@ F = '/System/Library/Fonts/Supplemental/'
 font = lambda name, size: ImageFont.truetype(F + name + '.ttf', size)
 W, H, M = 1200, 630, 64
 BG, INK, MUTED, RED = (20, 20, 22), (250, 248, 243), (176, 172, 164), (226, 48, 66)
-SECTION = {'main': 'The record', 'closers': 'The record', 'developing': 'Developing situation', 'docket': 'The docket', 'hamas': 'Hamas',
+SECTION = {'beyond': 'Beyond Gaza', 'main': 'The record', 'closers': 'The record', 'developing': 'Developing situation', 'docket': 'The docket', 'hamas': 'Hamas',
            'propaganda': 'Propaganda desk', 'framing': 'Framing and coverage'}
 
 def wrap(d, text, f, width):

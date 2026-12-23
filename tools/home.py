@@ -20,7 +20,7 @@ n = max([d.get('number') or 0 for d in top], default=0)
 for d in top:
     if d.get('number'): LABEL[d['id']] = f"{d['number']:02d}"
     else: n += 1; LABEL[d['id']] = f'{n:02d}'
-for s, p in (('developing', 'L'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P'), ('courageous', 'C'), ('politics', 'IP'), ('outrage', 'O')):
+for s, p in (('developing', 'L'), ('beyond', 'BG'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P'), ('courageous', 'C'), ('politics', 'IP'), ('outrage', 'O')):
     for i, d in enumerate(sec(s)): LABEL[d['id']] = f'{p}{i + 1}'
 for d in incidents:
     if d.get('subsection_of'): LABEL[d['id']] = LABEL[d['subsection_of']] + d.get('label_suffix', 'B')
@@ -66,7 +66,7 @@ rest = [d for d in numbered if int(LABEL[d['id']][:2]) > 20]
 urls = {l['url'] for d in incidents for l in d['links']} | {d['wikipedia'] for d in incidents if d.get('wikipedia')} | {d['official']['url'] for d in incidents if d.get('official')}
 
 MAIN = f'''<header id="top" class="home-head">
-  <div class="overline">Planetary Council · Gaza &amp; the West Bank · 2023–2026</div>
+  <div class="overline">Planetary Council · Gaza, the West Bank &amp; beyond · 2023–2026</div>
   <h1>The War Crimes Safari</h1>
   <p class="sub">The most-documented record of war crimes we can build: one paragraph each on this page, and behind every card the full record — every source dated and named, every official excuse on file. Currently {len(incidents)} entries and {len(urls)} unique source URLs.</p>
   <p class="curation-note">No one can take in thousands of bloody, mutilated bodies and massacres. That is why we highlight the most researched, best-documented and most unambiguous war crimes here; for the full raw record, see <a href="https://archivegenocide.com/" target="_blank" rel="noopener">Archive Genocide ↗</a>.</p>
@@ -82,6 +82,11 @@ MAIN = f'''<header id="top" class="home-head">
   <p class="sub">Events still unfolding, monitored as the record comes in. Claims here are dated and attributed and may change; each entry says when it was last checked, and every change is a public commit.</p>
 </div>
 {grid(sec('developing'))}
+<div class="section" id="sec-beyond">
+  <h2>Beyond Gaza</h2>
+  <p class="sub">An apology first: we started with Gaza and stayed there. While Israel was striking Lebanon, we were not documenting it. There is always a new war crime around the corner, so this section covers alleged war crimes elsewhere, and we may go back for ones we missed. Already on file: <a href="/doha-strike/">18, the strike on Doha, Qatar</a>.</p>
+</div>
+{grid(sec('beyond'))}
 <div class="section" id="sec-closers">
   <h2>The closers — three you haven't heard, and the newest entry</h2>
   <p class="sub">Because everything became completely normalized.</p>
