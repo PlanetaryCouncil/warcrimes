@@ -2415,7 +2415,7 @@
       "number": 8,
       "title": "Returned bodies of Palestinians show signs of abuse; Gaza officials allege organ removal",
       "date": "Dec 2023 – Sept 2024 (415 bodies); Oct 2025 – Feb 2026 (414 bodies under the ceasefire)",
-      "summary": "Israel returned 414 Palestinian bodies to Gaza between October 2025 and February 2026, almost all without names. Reporters who examined photographs saw bound wrists and ankles; Gaza’s health officials and Euro-Med Monitor describe blindfolds, ropes around necks, close-range gunshot wounds and bodies crushed by tanks. Gaza officials also allege organ removal, which has not been proven or ruled out. Israel denies tying the bodies before their release and rejects the organ claims.",
+      "summary": "Israel returned 414 Palestinian bodies to Gaza between October 2025 and February 2026, almost all without names. Photographs seen by AP, the BBC and CNN show bound wrists, and two outside experts told CNN that one man was bound, and probably blindfolded, before he died. Gaza officials also allege organ removal, which has not been proven or ruled out. Separately, Israel has acknowledged that its pathologists took tissue from the dead without consent in the 1990s. Israel denies the recent claims.",
       "links": [
         {
           "url": "https://www.aljazeera.com/news/2025/10/15/gaza-medics-find-signs-of-torture-on-palestinian-bodies-returned-by-israel",
@@ -2543,29 +2543,110 @@
           "source": "ABC News",
           "headline": "Israel Took Organs of Dead Without Permission",
           "published": "2009-12-21"
+        },
+        {
+          "url": "https://kvia.com/news/us-world/cnn-world/2025/10/17/uncertainty-surrounds-identities-of-more-than-100-palestinian-bodies-handed-over-by-israel/",
+          "source": "CNN (via KVIA)",
+          "headline": "Uncertainty surrounds identities of more than 100 Palestinian bodies handed over by Israel",
+          "published": "2025-10-17"
+        },
+        {
+          "url": "https://www.icrc.org/en/article/how-icrc-supports-return-deceased-part-hamas-israel-ceasefire-agreement",
+          "source": "ICRC",
+          "headline": "How the ICRC supports the return of the deceased as part of the Hamas-Israel ceasefire agreement"
+        },
+        {
+          "url": "https://www.icrc.org/en/news-release/israel-and-occupied-territories-release-and-transfer-operations-under-ceasefire-agreement-completed",
+          "source": "ICRC",
+          "headline": "Release and transfer operations under ceasefire agreement completed"
+        },
+        {
+          "url": "https://www.ochaopt.org/content/humanitarian-situation-update-357-gaza-strip",
+          "source": "UN OCHA",
+          "headline": "Humanitarian Situation Update #357 | Gaza Strip"
+        },
+        {
+          "url": "https://media.un.org/unifeed/en/asset/d353/d3532755",
+          "source": "UN Media",
+          "headline": "Gaza / Human remains identification",
+          "published": "2026-02-05"
+        },
+        {
+          "url": "https://www.idf.il/en/mini-sites/israel-hamas-war-gaza/articles-israel-hamas-war-gaza/february-24-2026-idf-international-spokesperson-ltc-nadav-shoshani-responds-to-claims-of-idf-harvesting-organs-in-gaza/",
+          "source": "Israel Defense Forces",
+          "headline": "IDF International Spokesperson responds to claims of IDF harvesting organs in Gaza",
+          "published": "2026-02-24"
+        },
+        {
+          "url": "https://www.alaraby.com/news/خيوط-جراحية-جثامين-أعيدت-إلى-غزة-تكشف-سرقة-الاحتلال-أعضاء-الشهداء",
+          "source": "Al Araby TV (Arabic)",
+          "headline": "Surgical threads on bodies returned to Gaza (our translation)",
+          "published": "2026-02-06"
+        },
+        {
+          "url": "https://www.independentarabia.com/node/642649",
+          "source": "Independent Arabia (Arabic)",
+          "headline": "Has Israel set a record in kidney transplants from the bodies of Gazans? (our translation)",
+          "published": "2026-02-27"
+        },
+        {
+          "url": "https://euromedmonitor.org/en/article/5982/",
+          "source": "Euro-Med Human Rights Monitor",
+          "headline": "Int’l committee must investigate Israel’s holding of dead bodies in Gaza",
+          "published": "2023-11-26"
+        },
+        {
+          "url": "https://u.aa.com.tr/en/middle-east/gaza-health-official-reports-signs-of-torture-burns-on-palestinian-bodies-returned-by-israel/3719158",
+          "source": "Anadolu Agency",
+          "headline": "Gaza health official reports signs of torture, burns on Palestinian bodies returned by Israel",
+          "published": "2025-10-16"
+        },
+        {
+          "url": "https://novaramedia.com/2025/10/29/israeli-military-accused-of-palestinian-organ-theft-again/",
+          "source": "Novara Media",
+          "headline": "Israeli Military Accused of Palestinian Organ Theft Again",
+          "published": "2025-10-29"
+        },
+        {
+          "url": "https://www.cnn.com/2009/WORLD/meast/12/21/israel.organs/",
+          "source": "CNN",
+          "headline": "Israel harvested organs without permission, officials say",
+          "published": "2009-12-21"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2009/12/21/israel-admits-to-organ-thefts",
+          "source": "Al Jazeera",
+          "headline": "Israel admits to organ thefts",
+          "published": "2009-12-21"
+        },
+        {
+          "url": "https://www.nbcnews.com/id/wbna34503294",
+          "source": "NBC News / AP",
+          "headline": "Israel harvested organs in ’90s without consent",
+          "published": "2009-12-21"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/Israeli_razing_of_cemeteries_and_necroviolence_against_Palestinians",
       "official": {
-        "url": "https://www.pbs.org/newshour/show/palestinians-say-bodies-and-detainees-returned-by-israel-show-signs-of-torture-and-abuse",
-        "label": "Israeli military response (via PBS NewsHour)"
+        "url": "https://www.idf.il/en/mini-sites/israel-hamas-war-gaza/articles-israel-hamas-war-gaza/february-24-2026-idf-international-spokesperson-ltc-nadav-shoshani-responds-to-claims-of-idf-harvesting-organs-in-gaza/",
+        "label": "IDF spokesperson, 24 February 2026: “a wild baseless blood libel”"
       },
       "photo": {
         "url": "https://www.aljazeera.com/gallery/2025/10/23/gaza-funerals-held-for-unidentified-palestinians-bodies-returned-by-israel",
         "source": "Al Jazeera"
       },
       "bullets": [
-        "AP reviewed photos of 162 returned bodies: at least 13 showed signs of binding, or cloths that may have been blindfolds or gags.",
+        "AP, the BBC and CNN all saw binding in photos of the returned bodies. Two outside experts told CNN one man was bound before death.",
         "Gaza’s health officials and Euro-Med Monitor say some bodies were crushed by tanks.",
-        "Organ removal is alleged, not proven. Gaza cannot carry out the autopsies that would settle it.",
-        "The precedent is real: Israeli pathologists took tissue from the dead without consent in the 1990s, from Israelis and Palestinians."
+        "Recent: organ removal is alleged, not proven. Gaza cannot carry out the autopsies that would settle it.",
+        "Historical: confirmed. Israeli pathologists took tissue from the dead without consent in the 1990s, from Israelis and Palestinians."
       ],
       "verify": "Most of the medical descriptions come from Gaza’s Hamas-run health authorities, who had no means of doing full autopsies. The independent checks so far are of photographs. Where a report was quoted by another outlet, the link goes to the page we actually read.",
       "dossier": [
         {
           "id": "how-sure",
           "heading": "What was found, and how sure we can be",
-          "html": "<p style=\"margin:0.7rem 0\">Four different claims tend to get rolled into one. They do not have the same evidence behind them.</p>",
+          "html": "<p style=\"margin:0.7rem 0\">This page keeps two things apart. <b>Part 1</b> is recent: the bodies Israel returned between 2023 and 2026. <b>Part 2</b> is historical: what Israeli pathologists did in the 1990s, which Israel has acknowledged. The second does not prove the first.</p><p style=\"margin:0.7rem 0\">Within Part 1, four different claims tend to get rolled into one. They do not have the same evidence behind them.</p>",
           "table": {
             "cols": [
               "Claim",
@@ -2575,8 +2656,8 @@
             "rows": [
               [
                 "<b>Bound, some blindfolded</b>",
-                "AP looked at photos of 162 bodies. At least 13 had zip ties or handcuffs, marks of binding, or clothes that may have been used as blindfolds or gags (<a href=\"https://www.adn.com/nation-world/2025/10/24/as-israel-returns-bodies-palestinians-face-a-grisly-search-through-corpses-for-lost-loved-ones/\" target=\"_blank\" rel=\"noopener\">AP</a>). The BBC saw cable ties and deep marks on wrists, arms and ankles (<a href=\"https://www.myjoyonline.com/gaza-doctors-struggle-to-investigate-signs-of-torture-on-unnamed-dead-returned-by-israel\" target=\"_blank\" rel=\"noopener\">BBC</a>).",
-                "<b>Strongest.</b> Seen in photographs by two news organisations. Israel denies tying bodies before release."
+                "AP looked at photos of 162 bodies. At least 13 had zip ties or handcuffs, marks of binding, or clothes that may have been used as blindfolds or gags (<a href=\"https://www.adn.com/nation-world/2025/10/24/as-israel-returns-bodies-palestinians-face-a-grisly-search-through-corpses-for-lost-loved-ones/\" target=\"_blank\" rel=\"noopener\">AP</a>). The BBC saw cable ties and deep marks on wrists, arms and ankles (<a href=\"https://www.myjoyonline.com/gaza-doctors-struggle-to-investigate-signs-of-torture-on-unnamed-dead-returned-by-israel\" target=\"_blank\" rel=\"noopener\">BBC</a>). CNN saw zip ties, blindfolds and gunshot wounds (<a href=\"https://kvia.com/news/us-world/cnn-world/2025/10/17/uncertainty-surrounds-identities-of-more-than-100-palestinian-bodies-handed-over-by-israel/\" target=\"_blank\" rel=\"noopener\">CNN</a>).",
+                "<b>Strongest.</b> Seen in photographs by three news organisations. Two outside experts who studied one body for CNN said the man was bound, and probably blindfolded, before death. Israel denies tying bodies before release."
               ],
               [
                 "<b>Tortured or executed</b>",
@@ -2586,20 +2667,25 @@
               [
                 "<b>Crushed by tanks</b>",
                 "Reported by <a href=\"https://euromedmonitor.org/en/article/6889/Clear-evidence-of-brutal-torture:-Condition-of-Palestinian-bodies-released-from-Israeli-prisons-demands-urgent-int%E2%80%99l-investigation\" target=\"_blank\" rel=\"noopener\">Euro-Med Monitor</a> and by Gaza’s health director, Dr Munir al-Bursh: “a body crushed by a tank” (<a href=\"https://en.ara.cat/international/gaza-forensic-experts-accuse-israel-of-stealing-organs-from-dead-palestinians_1_5579037.html\" target=\"_blank\" rel=\"noopener\">Ara</a>).",
-                "<b>Reported by named sources.</b> We found no independent forensic confirmation, or finding on whether the men were alive at the time."
+                "<b>Reported by named sources, partly checked.</b> CNN’s two experts saw track marks on one body. One said the damage was less than a heavy vehicle would normally cause. The other said the marks came after death."
               ],
               [
                 "<b>Organs removed</b>",
                 "Gaza officials describe missing hearts, livers, kidneys and corneas, and long cuts down the torso (<a href=\"https://en.ara.cat/international/gaza-forensic-experts-accuse-israel-of-stealing-organs-from-dead-palestinians_1_5579037.html\" target=\"_blank\" rel=\"noopener\">Ara</a>, <a href=\"https://www.middleeasteye.net/news/palestinian-bodies-returned-israel-signs-torture-incisions\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a>).",
                 "<b>Alleged, unproven.</b> Gaza’s own forensic director says the bodies can only be examined externally."
+              ],
+              [
+                "<b>The 1990s</b>",
+                "Israeli pathologists took corneas, skin, heart valves and bones without consent (<a href=\"https://www.cnn.com/2009/WORLD/meast/12/21/israel.organs/\" target=\"_blank\" rel=\"noopener\">CNN</a>).",
+                "<b>Confirmed</b> by Israeli officials. See Part 2."
               ]
             ]
           }
         },
         {
           "id": "numbers",
-          "heading": "How many, and when",
-          "html": "<p style=\"margin:0.7rem 0\">There were two separate waves. They are often mixed up because the totals happen to be almost identical.</p>",
+          "heading": "Part 1. Recent: how many bodies, and when",
+          "html": "<p style=\"margin:0.7rem 0\">Under the October 2025 ceasefire Israel released about 2,000 living prisoners and detainees, and then the dead. An earlier wave of bodies had already come back in 2023 and 2024. The two are often mixed up because the totals happen to be almost identical.</p>",
           "table": {
             "cols": [
               "When",
@@ -2630,7 +2716,7 @@
               [
                 "4 Feb 2026",
                 "54 more, plus 66 boxes of remains",
-                "No information on who they were or how they died. Total since the ceasefire: 414 (<a href=\"https://www.cbc.ca/news/world/gaza-bodies-handover-israel-9.7074193\" target=\"_blank\" rel=\"noopener\">CBC</a>)."
+                "No information on who they were or how they died (<a href=\"https://www.cbc.ca/news/world/gaza-bodies-handover-israel-9.7074193\" target=\"_blank\" rel=\"noopener\">CBC</a>; <a href=\"https://www.ochaopt.org/content/humanitarian-situation-update-357-gaza-strip\" target=\"_blank\" rel=\"noopener\">UN OCHA</a>, citing Gaza’s health ministry). With the <a href=\"https://www.icrc.org/en/news-release/israel-and-occupied-territories-release-and-transfer-operations-under-ceasefire-agreement-completed\" target=\"_blank\" rel=\"noopener\">360 the Red Cross had already moved</a>, that makes 414."
               ]
             ],
             "note": "Israel was also still withholding at least 776 Palestinian bodies as of January 2026, some since 1967. That includes 88 people who died in Israeli custody after 7 October (<a href=\"https://www.972mag.com/gaza-palestinian-bodies-israel-transfer-chaos/\" target=\"_blank\" rel=\"noopener\">+972</a>)."
@@ -2638,33 +2724,106 @@
         },
         {
           "id": "crushed-by-tanks",
-          "heading": "The bodies crushed by tanks",
-          "html": "<p style=\"margin:0.7rem 0\"><b>Zeitoun, 29 February 2024.</b> Euro-Med Monitor published images of a man’s crushed body on Salah al-Din road. A zip tie was still on his remaining hand. Witnesses told the group he had been detained and interrogated before an armoured vehicle drove over him. <a href=\"https://www.middleeasteye.net/news/war-gaza-israel-palestinian-ran-over-tank-images-suggest\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a> reviewed the images and reported that it was unclear whether he was alive or dead when it happened. The Israeli military said it was “checking”. We have not found a published result.</p><p style=\"margin:0.7rem 0\"><b>The bodies returned in October 2025.</b> Euro-Med’s field team, reporting on the first 120, said <a href=\"https://euromedmonitor.org/en/article/6889/Clear-evidence-of-brutal-torture:-Condition-of-Palestinian-bodies-released-from-Israeli-prisons-demands-urgent-int%E2%80%99l-investigation\" target=\"_blank\" rel=\"noopener\">some had been crushed under tank tracks</a>. Dr al-Bursh separately described “a body crushed by a tank”.</p><p style=\"margin:0.7rem 0\"><b>Mahmoud Shabat, 34, from Beit Hanoun.</b> He performed the call to prayer at a mosque and played for the local football team. His mother told <a href=\"https://www.adn.com/nation-world/2025/10/24/as-israel-returns-bodies-palestinians-face-a-grisly-search-through-corpses-for-lost-loved-ones/\" target=\"_blank\" rel=\"noopener\">AP</a> his body came back naked, hands zip-tied behind his back, ankles scarred, jaw broken. <a href=\"https://www.newarab.com/news/israel-returns-tortured-mutilated-palestinian-bodies-gaza\" target=\"_blank\" rel=\"noopener\">The New Arab</a> reports that his legs were crushed by tank tracks and that his neck bore hanging marks. His mother says he had rushed into Israel on 7 October. She says he was not a fighter.</p>"
+          "heading": "Part 1. Recent: bodies crushed by tanks",
+          "html": "<p style=\"margin:0.7rem 0\"><b>Zeitoun, 29 February 2024.</b> Euro-Med Monitor published images of a man’s crushed body on Salah al-Din road. A zip tie was still on his remaining hand. Witnesses told the group he had been detained and interrogated before an armoured vehicle drove over him. <a href=\"https://www.middleeasteye.net/news/war-gaza-israel-palestinian-ran-over-tank-images-suggest\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a> reviewed the images and reported that it was unclear whether he was alive or dead when it happened. The Israeli military said it was “checking”. We have not found a published result.</p><p style=\"margin:0.7rem 0\"><b>The bodies returned in October 2025.</b> Euro-Med’s field team, reporting on the first 120, said <a href=\"https://euromedmonitor.org/en/article/6889/Clear-evidence-of-brutal-torture:-Condition-of-Palestinian-bodies-released-from-Israeli-prisons-demands-urgent-int%E2%80%99l-investigation\" target=\"_blank\" rel=\"noopener\">some had been crushed under tank tracks</a>. Dr al-Bursh separately described “a body crushed by a tank”.</p><p style=\"margin:0.7rem 0\"><b>Mahmoud Shabat, 34, from Beit Hanoun.</b> He performed the call to prayer at a mosque and played for the local football team. His mother told <a href=\"https://www.adn.com/nation-world/2025/10/24/as-israel-returns-bodies-palestinians-face-a-grisly-search-through-corpses-for-lost-loved-ones/\" target=\"_blank\" rel=\"noopener\">AP</a> his body came back naked, hands zip-tied behind his back, ankles scarred, jaw broken. <a href=\"https://www.newarab.com/news/israel-returns-tortured-mutilated-palestinian-bodies-gaza\" target=\"_blank\" rel=\"noopener\">The New Arab</a> reports that his legs were crushed by tank tracks and that his neck bore hanging marks. His mother says he had rushed into Israel on 7 October. She says he was not a fighter.</p><p style=\"margin:0.7rem 0\"><b>What outside experts saw.</b> A health official told <a href=\"https://kvia.com/news/us-world/cnn-world/2025/10/17/uncertainty-surrounds-identities-of-more-than-100-palestinian-bodies-handed-over-by-israel/\" target=\"_blank\" rel=\"noopener\">CNN</a> that bodies looked “crushed by heavy vehicles”. CNN showed photographs of one body to two experts. Dr Lawrence Owens, a forensic pathologist, saw what appeared to be track marks, but much less damage than a heavy vehicle would normally cause. He said the body may have been buried when it was run over. The second expert thought the marks were made after death.</p>"
         },
         {
           "id": "who-were-they",
-          "heading": "Who were they?",
+          "heading": "Part 1. Recent: who were they?",
           "html": "<p style=\"margin:0.7rem 0\">Mostly, nobody outside Israel knows, and that is a large part of the problem.</p><p style=\"margin:0.7rem 0\">Israel’s military says all the bodies returned in those first weeks were combatants. AP could not verify that. At least 49 of the 162 it saw appeared to be in military clothing, so were likely militants. Several families said their relatives were not fighters. Al-Bursh told <a href=\"https://www.adn.com/nation-world/2025/10/24/as-israel-returns-bodies-palestinians-face-a-grisly-search-through-corpses-for-lost-loved-ones/\" target=\"_blank\" rel=\"noopener\">AP</a> that many appeared to be fighters or others killed on or just after 7 October 2023, and that none was known to have died in detention.</p><p style=\"margin:0.7rem 0\">Other signs point to Israeli custody. More than 150 bodies carried serial numbers beginning “ST”, which Gaza officials think could mean the morgue at Sde Teiman, the military base and detention camp. Israel did not answer AP’s questions about the code. A morgue tag shows where a body was stored. It does not show where the person died.</p><p style=\"margin:0.7rem 0\">None of this changes the law. A fighter who has been captured and tied up is protected. Killing or torturing him is a war crime, whatever he did before.</p>"
         },
         {
           "id": "missing-organs",
-          "heading": "The missing organs: what is claimed, and what is known",
-          "html": "<p style=\"margin:0.7rem 0\"><b>The claim.</b> Al-Bursh told <a href=\"https://en.ara.cat/international/gaza-forensic-experts-accuse-israel-of-stealing-organs-from-dead-palestinians_1_5579037.html\" target=\"_blank\" rel=\"noopener\">Ara</a> that some bodies were cut from neck to pubis, with the breastbone opened and the heart, kidneys or liver missing. The surgeon Ghassan Abu Sittah drew the same conclusion from photographs. One relative told <a href=\"https://today.lorientlejour.com/article/1499266/in-gaza-the-search-for-truth-about-bodies-returned-by-israel.html\" target=\"_blank\" rel=\"noopener\">L’Orient-Le Jour</a> that seven bodies were stuffed with cotton. In February 2026 the director of al-Shifa Hospital made similar allegations.</p><p style=\"margin:0.7rem 0\"><b>What is missing.</b> Proof. Gaza’s head of forensic medicine, Khalil Hamada, told <a href=\"https://www.middleeasteye.net/news/palestinian-bodies-returned-israel-signs-torture-incisions\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a> there is no possibility of internal examination: the bodies arrive frozen, and Gaza has no DNA testing or suitable scanners. L’Orient-Le Jour found no conclusive evidence. <a href=\"https://greatreporter.com/2026/10/06/gazas-returned-dead-organ-removal-allegations-remain-unresolved-as-un-calls-for/\" target=\"_blank\" rel=\"noopener\">A review in October 2026</a> reached the same point.</p><p style=\"margin:0.7rem 0\"><b>What else could explain it.</b> A long stitched cut down the torso is also what an ordinary autopsy leaves. Internal organs decompose, and eyes are among the first things to go. These are possibilities, not findings. Israel could help settle the matter by releasing its records on each body, including any post-mortems.</p><p style=\"margin:0.7rem 0\"><b>The fingers and toes.</b> Hamada says Israeli authorities often remove fingertips, thumbs or toes, in most cases for DNA testing. That is a different thing from organ theft, and the two should not be confused.</p><p style=\"margin:0.7rem 0\"><b>Israel’s answer.</b> A military spokesperson called the claims “completely false” and a “wild baseless blood libel”, but gave <a href=\"https://greatreporter.com/2026/10/06/gazas-returned-dead-organ-removal-allegations-remain-unresolved-as-un-calls-for/\" target=\"_blank\" rel=\"noopener\">no autopsy findings</a> on individual bodies.</p>"
-        },
-        {
-          "id": "precedent",
-          "heading": "The precedent from the 1990s",
-          "html": "<p style=\"margin:0.7rem 0\">In 2009 Israeli television broadcast an interview with Dr Yehuda Hiss, former head of the Abu Kabir forensic institute. “We started to harvest corneas,” he said. “No permission was asked from the family.” The programme said skin, heart valves and bones were taken too. The dead included Israeli soldiers and civilians as well as Palestinians. The military confirmed it and said it had <a href=\"https://abcnews.go.com/International/israel-harvested-organs-permission-families-dead/story?id=9390407\" target=\"_blank\" rel=\"noopener\">ended a decade earlier</a>.</p><p style=\"margin:0.7rem 0\">The report did not support the separate claim that Israel killed Palestinians for their organs. The precedent is a good reason to investigate now. It is not evidence about these bodies.</p>"
+          "heading": "Part 1. Recent: the missing organs",
+          "html": "<p style=\"margin:0.7rem 0\"><b>The claim.</b> Al-Bursh told <a href=\"https://en.ara.cat/international/gaza-forensic-experts-accuse-israel-of-stealing-organs-from-dead-palestinians_1_5579037.html\" target=\"_blank\" rel=\"noopener\">Ara</a> that some bodies were cut from neck to pubis, with the breastbone opened and the heart, kidneys or liver missing. The surgeon Ghassan Abu Sittah drew the same conclusion from photographs. One relative told <a href=\"https://today.lorientlejour.com/article/1499266/in-gaza-the-search-for-truth-about-bodies-returned-by-israel.html\" target=\"_blank\" rel=\"noopener\">L’Orient-Le Jour</a> that seven bodies were stuffed with cotton. In February 2026 the director of al-Shifa Hospital, Mohammed Abu Salmiya, described <a href=\"https://www.alaraby.com/news/خيوط-جراحية-جثامين-أعيدت-إلى-غزة-تكشف-سرقة-الاحتلال-أعضاء-الشهداء\" target=\"_blank\" rel=\"noopener\">abdomens opened and closed with surgical thread</a> (Arabic). A spokesman for Gaza’s forensic evidence department listed corneas, inner ears, livers, kidneys, hearts, skin and bone, and <a href=\"https://www.independentarabia.com/node/642649\" target=\"_blank\" rel=\"noopener\">Independent Arabia</a> also reported 17 bodies without heads (Arabic). That article says the suspicions have not been conclusively verified.</p><p style=\"margin:0.7rem 0\"><b>What is missing.</b> Proof. Gaza’s head of forensic medicine, Khalil Hamada, told <a href=\"https://www.middleeasteye.net/news/palestinian-bodies-returned-israel-signs-torture-incisions\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a> there is no possibility of internal examination: the bodies arrive frozen, and Gaza has no DNA testing or suitable scanners. L’Orient-Le Jour found no conclusive evidence. <a href=\"https://greatreporter.com/2026/10/06/gazas-returned-dead-organ-removal-allegations-remain-unresolved-as-un-calls-for/\" target=\"_blank\" rel=\"noopener\">A review in October 2026</a> reached the same point.</p><p style=\"margin:0.7rem 0\"><b>What else could explain it.</b> In 2023 doctors in Gaza told <a href=\"https://euromedmonitor.org/en/article/5982/\" target=\"_blank\" rel=\"noopener\">Euro-Med Monitor</a> that an examination alone could not prove or disprove organ theft, partly because some of the dead had been operated on before they died. A long stitched cut down the torso is also what an ordinary autopsy leaves. Internal organs decompose, and eyes are among the first things to go. These are possibilities, not findings. Israel could help settle the matter by releasing its records on each body, including any post-mortems.</p><p style=\"margin:0.7rem 0\"><b>The fingers and toes.</b> Hamada says Israeli authorities often remove fingertips, thumbs or toes, in most cases for DNA testing. That is a different thing from organ theft, and the two should not be confused.</p><p style=\"margin:0.7rem 0\"><b>Israel’s answer.</b> The military’s spokesperson called it <a href=\"https://www.idf.il/en/mini-sites/israel-hamas-war-gaza/articles-israel-hamas-war-gaza/february-24-2026-idf-international-spokesperson-ltc-nadav-shoshani-responds-to-claims-of-idf-harvesting-organs-in-gaza/\" target=\"_blank\" rel=\"noopener\">“a wild baseless blood libel”</a> and said its rules prohibit such conduct. The statement gave <a href=\"https://greatreporter.com/2026/10/06/gazas-returned-dead-organ-removal-allegations-remain-unresolved-as-un-calls-for/\" target=\"_blank\" rel=\"noopener\">no autopsy findings</a> on individual bodies.</p>"
         },
         {
           "id": "deaths-in-custody",
-          "heading": "Deaths in Israeli custody",
+          "heading": "Part 1. Recent: deaths in Israeli custody",
           "html": "<p style=\"margin:0.7rem 0\">The strongest evidence of abuse does not depend on the returned bodies at all. By November 2025, Physicians for Human Rights–Israel had documented <a href=\"https://www.nbcnews.com/world/middle-east/israel-prisons-palestinian-prisoner-deaths-surge-physicians-report-rcna244426\" target=\"_blank\" rel=\"noopener\">98 deaths in Israeli custody</a> since October 2023. It used official data, interviews with former detainees and prison medical staff, and reports by doctors who observed autopsies. By July 2026 its count was <a href=\"https://www.972mag.com/gaza-palestinian-bodies-israel-transfer-chaos/\" target=\"_blank\" rel=\"noopener\">104, including 70 people from Gaza</a>. The group believes the true number is higher. Israel’s Prison Service says it operates within the law.</p><p style=\"margin:0.7rem 0\">More on this site: <a href=\"/sde-teiman-dogs/\">torture and sexual violence against detainees</a> and <a href=\"/right-to-rape/\">the Sde Teiman abuse case</a>.</p>"
+        },
+        {
+          "id": "cost-of-a-signal",
+          "heading": "In the fog of war, propaganda spreads. So ask what the evidence cost to make",
+          "html": "<p style=\"margin:0.7rem 0\">Everyone uses propaganda in a war: Israel, Hamas and everyone cheering for either. So start from first principles. How much would it cost to fake this?</p><p style=\"margin:0.7rem 0\">A press release costs nothing. A body does not work like that. These arrived frozen, in numbered bags, from Israeli custody, in refrigerated vehicles, through the Red Cross. Hundreds of them, many photographed soon after arrival. Staging cable ties, blindfolds and gunshot wounds across that chain, well enough to pass outside pathologists, would be extremely difficult.</p><div class=\"satire\"><span class=\"satire-tag\">Propaganda, the better kind</span><div class=\"gallery\"><figure class=\"wide\"><a href=\"/img/organs-missing-war-crimes-trigger-warning-proof-is-in-the-bodies.webp\"><img src=\"/img/organs-missing-war-crimes-trigger-warning-proof-is-in-the-bodies.webp\" alt=\"Poster, “War crimes. Trigger warning.” It asks for an investigation of the bodies returned from detention, listing signs of torture, missing organs and driven over by a tank. “In wartime conditions and under siege, full autopsies were not possible.” “We demand full, independent investigation.” “In the fog of war, propaganda spreads. The proof is in the bodies”, with the word “pudding” crossed out.\" loading=\"lazy\" width=\"1254\" height=\"1254\"></a><figcaption>Ministry of Memes and Better Propaganda. A poster, so shorter than the truth: missing organs are alleged, not proven, and it is not known how many of the dead had been in detention. The newspaper panel is a paraphrase, not a real headline.</figcaption></figure></div></div>",
+          "table": {
+            "cols": [
+              "Evidence",
+              "How hard is it to fake?",
+              "What it still doesn’t tell us"
+            ],
+            "rows": [
+              [
+                "<b>A statement</b>, by anyone",
+                "Easy",
+                "Whether it is true"
+              ],
+              [
+                "<b>Photographs</b> of bound bodies",
+                "Harder. Experts can examine them",
+                "Who did it, where and when"
+              ],
+              [
+                "<b>The bodies themselves</b>",
+                "Hardest",
+                "Cause of death, without an autopsy"
+              ],
+              [
+                "<b>A stitched cut</b> down the torso",
+                "Hard",
+                "Whether it was an autopsy, surgery or organ removal"
+              ],
+              [
+                "<b>“Organs are missing”</b>",
+                "Easy to say, for now",
+                "Everything, until someone independent looks inside"
+              ]
+            ],
+            "note": "Costly evidence is stronger evidence, not proof of every claim attached to it. The Red Cross, for its part, <a href=\"https://www.icrc.org/en/article/how-icrc-supports-return-deceased-part-hamas-israel-ceasefire-agreement\" target=\"_blank\" rel=\"noopener\">“does not open body bags or conduct any examination”</a>."
+          }
+        },
+        {
+          "id": "precedent",
+          "heading": "Part 2. Historical: the 1990s, when it did happen",
+          "html": "<p style=\"margin:0.7rem 0\">Taking organs without consent is not OK, whoever does it and whoever the dead are. In the 1990s it happened at Israel’s state forensic institute, and Israel has acknowledged it.</p><p style=\"margin:0.7rem 0\">In 2009 Israeli television broadcast an interview with Dr Yehuda Hiss, former head of the Abu Kabir institute. “We started to harvest corneas for various hospitals in Israel,” he said. “No permission was asked from the families” (<a href=\"https://www.cnn.com/2009/WORLD/meast/12/21/israel.organs/\" target=\"_blank\" rel=\"noopener\">CNN</a>). Staff glued eyelids shut so that relatives would not notice (<a href=\"https://www.nbcnews.com/id/wbna34503294\" target=\"_blank\" rel=\"noopener\">NBC/AP</a>).</p>",
+          "table": {
+            "cols": [
+              "",
+              "What is on the record"
+            ],
+            "rows": [
+              [
+                "<b>What was taken</b>",
+                "Corneas, skin, heart valves and bones (<a href=\"https://www.nbcnews.com/id/wbna34503294\" target=\"_blank\" rel=\"noopener\">NBC/AP</a>)."
+              ],
+              [
+                "<b>From whom</b>",
+                "Israeli soldiers and civilians, Palestinians and foreign workers. The health ministry said the vast majority were Israelis (<a href=\"https://www.cnn.com/2009/WORLD/meast/12/21/israel.organs/\" target=\"_blank\" rel=\"noopener\">CNN</a>). Some were Palestinians killed in conflict, according to the researcher who recorded the interview (<a href=\"https://www.aljazeera.com/news/2009/12/21/israel-admits-to-organ-thefts\" target=\"_blank\" rel=\"noopener\">Al Jazeera</a>)."
+              ],
+              [
+                "<b>When</b>",
+                "From the early 1990s until 2000, according to Hiss."
+              ],
+              [
+                "<b>What Israel said</b>",
+                "The military confirmed it: “This activity ended a decade ago and does not happen any longer.”"
+              ],
+              [
+                "<b>What followed</b>",
+                "Hiss was dismissed as head of the institute in 2004. The attorney general dropped the criminal charges, and in 2009 he was still its chief pathologist."
+              ],
+              [
+                "<b>What was not shown</b>",
+                "That anyone was killed for their organs. The Swedish journalist who raised it said he had no proof."
+              ]
+            ],
+            "note": "This is a good reason to investigate the recent claims properly. It is not evidence about the recent bodies."
+          }
         },
         {
           "id": "what-would-settle-it",
           "heading": "What would settle it",
-          "html": "<p style=\"margin:0.7rem 0\">The forensic pathologist Michael Pollanen told the BBC that “the only way to know the truth is to do autopsies”. He and Stephen Cordner, who reviewed photographs for AP, both called this an international forensic emergency. Three things would help:</p><ul><li>Independent forensic teams and DNA equipment allowed into Gaza.</li><li>Israel’s records for each body: name, date, place, cause of death and any post-mortem.</li><li>The remaining bodies kept, mapped and numbered, so that they can be examined later.</li></ul><p style=\"margin:0.7rem 0\">The Red Cross moved the bodies, but <a href=\"https://greatreporter.com/2026/10/06/gazas-returned-dead-organ-removal-allegations-remain-unresolved-as-un-calls-for/\" target=\"_blank\" rel=\"noopener\">it does not open body bags or examine them</a>. Its involvement does not confirm or refute any of these claims.</p>"
+          "html": "<p style=\"margin:0.7rem 0\">The forensic pathologist Michael Pollanen told the BBC that “the only way to know the truth is to do autopsies”. He and Stephen Cordner, who reviewed photographs for AP, both called this an international forensic emergency. Three things would help:</p><ul><li>Independent forensic teams and DNA equipment allowed into Gaza.</li><li>Israel’s records for each body: name, date, place, cause of death and any post-mortem.</li><li>The remaining bodies kept, mapped and numbered, so that they can be examined later.</li></ul><p style=\"margin:0.7rem 0\">The Red Cross moved the bodies, but <a href=\"https://greatreporter.com/2026/10/06/gazas-returned-dead-organ-removal-allegations-remain-unresolved-as-un-calls-for/\" target=\"_blank\" rel=\"noopener\">it does not open body bags or examine them</a>. Its involvement does not confirm or refute any of these claims.</p><p style=\"margin:0.7rem 0\">Full autopsies were not possible in wartime Gaza. That is a reason for more scrutiny, not less. And possibly, at the very least, some strongly worded condemnation.</p><div class=\"satire\"><span class=\"satire-tag\">Satire</span><div class=\"gallery\"><figure class=\"wide\"><a href=\"/img/organs-missing-word-order-matters.webp\"><img src=\"/img/organs-missing-word-order-matters.webp\" alt=\"Cartoon, “Word order matters”. Left, “to find organs missing”: two worried ghosts beside a dead body with an open chest. Right, “to find missing organs”: smiling cartoon lungs and kidneys say “Peek-a-boo! Here we are!”\" loading=\"lazy\" width=\"1400\" height=\"720\"></a><figcaption>Ministry of Memes and Better Propaganda. The grammar is correct. The claim it jokes about is unproven.</figcaption></figure></div></div>"
         }
       ]
     },
