@@ -10489,8 +10489,8 @@
     {
       "id": "naza-propaganda",
       "slug": "fake-naza-documentary-and-breaking-ranks",
-      "section": "propaganda",
-      "title": "Fake NAZA, real NAZA, and Breaking Ranks: a counter-film on the Propaganda Desk",
+      "section": "courageous",
+      "title": "Fake NAZA, real NAZA, and Breaking Ranks: a counter-film",
       "date": "Breaking Ranks on ITV 10 Nov 2025 · counter-film online 30 Sep 2026 · real NAZA free online 7 Dec 2026 · checked 21 Dec 2026",
       "summary": "Two 2026 documentaries are called Naza. NAZA, by Yuval Abraham and Rachel Szor and produced by The Guardian, uses anonymised testimony from 24 Israeli military insiders about the systems behind the mass killing of civilians in Gaza. “Naza: The Real Story” is a separate Israeli counter-film, hosted on its own website, whose domain was registered six days after NAZA's Venice premiere; The Guardian reported that the site first presented itself as a promotional page for the real film. Breaking Ranks, a 2025 Zandland film for ITV, records IDF soldiers describing the conduct of the war in Gaza.",
       "bullets": [
@@ -10598,7 +10598,7 @@
         {
           "id": "commentary",
           "heading": "Commentary — Marsita the Ultra (@MarsitaTheUltra)",
-          "html": "<div class=\"letter\">\n<p><b>Commentary, not a finding.</b> The paragraphs below are opinion by Marsita the Ultra.</p>\n<p>Ultimately, everything can be seen as propaganda. That is why we created the Ministry of Memes and Better Propaganda. And that is why testimonies coming from Israeli sources and whistleblowers matter so much: they are harder to dismiss as Hamas propaganda. Breaking Ranks, and the real NAZA, are built on Israeli soldiers and military insiders describing what they saw and did.</p>\n<p>We should have the real NAZA and the fake NAZA side by side, here on the Propaganda Desk. It is amazing that they managed to create a fake movie within days. They are brilliant. They are absolutely brilliant.</p>\n<p>But they said “the most moral army in the world”, which works like a code name. When they said it, it gave the signal that this is satire and parody. Yet there is an inertia of moral inversion: not everyone picks up the signal. It was hilarious all the same.</p>\n<p class=\"sub\">— Marsita the Ultra (<a href=\"https://x.com/MarsitaTheUltra\" target=\"_blank\" rel=\"noopener\">@MarsitaTheUltra</a>)</p>\n</div>"
+          "html": "<div class=\"letter\">\n<p><b>Commentary, not a finding.</b> The paragraphs below are opinion by Marsita the Ultra.</p>\n<p>Ultimately, everything can be seen as propaganda. That is why we created the Ministry of Memes and Better Propaganda. And that is why testimonies coming from Israeli sources and whistleblowers matter so much: they are harder to dismiss as Hamas propaganda. Breaking Ranks, and the real NAZA, are built on Israeli soldiers and military insiders describing what they saw and did.</p>\n<p>We should have the real NAZA and the fake NAZA side by side, here. It is amazing that they managed to create a fake movie within days. They are brilliant. They are absolutely brilliant.</p>\n<p>But they said “the most moral army in the world”, which works like a code name. When they said it, it gave the signal that this is satire and parody. Yet there is an inertia of moral inversion: not everyone picks up the signal. It was hilarious all the same.</p>\n<p class=\"sub\">— Marsita the Ultra (<a href=\"https://x.com/MarsitaTheUltra\" target=\"_blank\" rel=\"noopener\">@MarsitaTheUltra</a>)</p>\n</div>"
         },
         {
           "id": "satire",
@@ -11298,7 +11298,7 @@
     {
       "id": "mintpress-news",
       "slug": "mintpress-news-independent-outlet-paypal-indiegogo-debanking-state-department-records",
-      "section": "propaganda",
+      "section": "courageous",
       "title": "MintPress News: fearless reporting, often very inconvenient — the outlet, its debanking, and the criticisms",
       "date": "Founded January 2012 · PayPal ban 28 Apr 2022 · Indiegogo cancellation Dec 2025 · State Department records reported 21 Dec 2026 · checked 23 Dec 2026",
       "summary": "MintPress News is an independent news site founded in Minnesota in January 2012 by the Palestinian-American journalist Mnar Adley, and now describes itself as 100% reader-funded. It has been cut off by payment and crowdfunding platforms — PayPal banned it in April 2022 without giving a reason, GoFundMe shut two of its campaigns, and in December 2025 MintPress said Indiegogo had cancelled its campaign and withheld $51,411 in pledges — and on 21 December 2026 it published State Department records, released by Senator Rand Paul, in which a contractor labelled it “Russian Gray Propaganda”. This page sets out what is documented about the outlet and its deplatforming, and the criticisms levelled at its reporting.",
@@ -11311,11 +11311,6 @@
       ],
       "verify": "Labels used on this page: <b>verified</b> = we read it in the source cited beside it; <b>reported</b> = stated by a named outlet or party and not independently confirmed; <b>open</b> = nobody has publicly established it. Several deplatforming claims come from MintPress itself and are marked as such. We found no public statement from PayPal, GoFundMe, Indiegogo or Meta explaining any of these actions. Checked 23 December 2026.",
       "dossier": [
-        {
-          "id": "why-here",
-          "heading": "Why a page on an outlet sits on the Propaganda Desk",
-          "html": "<p>The Propaganda Desk describes the organisations that work to make the record on this site look doubtful. This page is not about one of them. It is about an outlet that State Department contractors labelled “Russian Gray Propaganda” and “Friends of Russia” in records released in December 2026, and that payment and crowdfunding platforms have cut off. It sits here so that the labelling can be read next to the organisations that do the labelling. <b>We do not classify MintPress News as a propaganda outlet</b>, and we do not endorse every article it publishes: the criticisms are set out below, with its responses.</p>"
-        },
         {
           "id": "post",
           "heading": "The post that brought this here: MintPress on Instagram, 22 December 2026",
