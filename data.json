@@ -1061,7 +1061,7 @@
         {
           "id": "our-view",
           "heading": "Our view: we call bullshit",
-          "html": "<p style=\"margin:0.7rem 0\"><b>This section is opinion. The rest of the page is sourced fact.</b></p><p style=\"margin:0.7rem 0\">We have documented a second strike that hit the rescuers at <a href=\"/nasser-double-tap/\">Nasser Hospital</a>, three strikes in a row on a marked <a href=\"/wck-strike/\">aid convoy</a>, and <a href=\"/rafah-paramedics/\">15 emergency workers</a> killed in Rafah. This army tells the world how precise it is. Then a shell lands on a UN post that is marked on its own systems, and it is an accident.</p><p style=\"margin:0.7rem 0\">We don’t accept “accident” as the end of the story. An army fired a heavy shell into fog, with no immediate threat, towards a ridge with a UN post behind it. It could not see where the shell would land. That was a decision, and a brigade commander approved it.</p><p style=\"margin:0.7rem 0\"><b>What we are not saying:</b> that we can prove the post was the target. We can’t, and so far nobody has published proof. An unguided artillery shell is also not a guided missile, so precision strikes elsewhere do not settle this case. That is why the investigation must not be left to the army that fired.</p>"
+          "html": "<p style=\"margin:0.7rem 0\"><b>This section is opinion. The rest of the page is sourced fact.</b></p><p style=\"margin:0.7rem 0\">We have documented a second strike that hit the rescuers at <a href=\"/nasser-double-tap/\">Nasser Hospital</a>, three strikes in a row on a marked <a href=\"/wck-strike/\">aid convoy</a>, and <a href=\"/rafah-paramedics/\">15 emergency workers</a> killed in Rafah. This army tells the world how precise it is. Then a shell lands on a UN post that is marked on its own systems, and it is an accident.</p><p style=\"margin:0.7rem 0\">We don’t accept “accident” as the end of the story. An army fired a heavy shell into what it says was fog, with no immediate threat, towards a ridge with a UN post behind it. It could not see where the shell would land. That was a decision, and a brigade commander approved it.</p><p style=\"margin:0.7rem 0\"><b>What we are not saying:</b> that we can prove the post was the target. We can’t, and so far nobody has published proof. An unguided artillery shell is also not a guided missile, so precision strikes elsewhere do not settle this case. That is why the investigation must not be left to the army that fired.</p>"
         },
         {
           "id": "not-a-secret",
@@ -1112,6 +1112,36 @@
           "id": "no-threat",
           "heading": "What were they shooting at?",
           "html": "<p style=\"margin:0.7rem 0\">Not at an attacker. The strike was ordered “not because of an actual threat” but because an area once used for infiltration was hidden by fog, according to <a href=\"https://www.timesofisrael.com/liveblog_entry/idf-probe-artillery-shell-flew-too-fast-overshot-ridge-before-striking-un-base-in-syria/\" target=\"_blank\" rel=\"noopener\">The Times of Israel’s account of the probe</a>. A soldier from the battery told Channel 12 that the unit had asked permission for “routine fire”, <a href=\"https://www.jpost.com/middle-east/article-918731\" target=\"_blank\" rel=\"noopener\">The Media Line reported</a>.</p><p style=\"margin:0.7rem 0\">The Times of Israel says the army regularly shelled the buffer zone to <a href=\"https://www.timesofisrael.com/liveblog_entry/idf-halts-all-artillery-fire-in-north-until-fatal-strike-on-un-base-probed/\" target=\"_blank\" rel=\"noopener\">“show presence”</a>, and that such shelling there, in Lebanon and in Gaza <a href=\"https://www.timesofisrael.com/after-un-site-strike-in-syria-zamir-restricts-artillery-shelling-to-confirmed-enemy-across-all-fronts/\" target=\"_blank\" rel=\"noopener\">at times caused civilian casualties</a>.</p><p style=\"margin:0.7rem 0\"><b>The people in charge knew the post was there:</b></p><ul class=\"why\"><li>UN posts are “clearly marked” on the army’s battle systems, a military official told <a href=\"https://www.jns.org/news/israel-news/idf-official-to-jns-data-error-storm-led-to-shell-hitting-un-post-in-syria\" target=\"_blank\" rel=\"noopener\">JNS</a>.</li><li>Commanders knew a shell could veer towards the post, <a href=\"https://www.haaretz.com/israel-news/israel-security/2026-12-18/ty-article/.premium/after-un-troops-killed-in-syria-idf-chief-revises-artillery-fire-policy/000001a2-8949-de99-a1bb-8ff977ec0000\" target=\"_blank\" rel=\"noopener\">Haaretz</a> reported. (The article is paywalled; we read the headline and summary.)</li><li>The regional brigade commander approved both the fire and the target, <a href=\"https://www.jfeed.com/news-israel/idf-probe-shell-un-post-hermon\" target=\"_blank\" rel=\"noopener\">JFeed</a> reported. On paper it followed the rules: the target was more than the required 1,000 metres from the post.</li><li>Ynet says artillery normally lands within about 100 metres of its target, and that a 200-metre miss <a href=\"https://www.ynetnews.com/article/hkqtlmqzql\" target=\"_blank\" rel=\"noopener\">can already be a significant failure</a>. This one was about 1,400.</li></ul><p style=\"margin:0.7rem 0\">Two days later the chief of staff stopped all artillery and mortar fire <a href=\"https://www.timesofisrael.com/after-un-site-strike-in-syria-zamir-restricts-artillery-shelling-to-confirmed-enemy-across-all-fronts/\" target=\"_blank\" rel=\"noopener\">except against a “confirmed enemy”</a>, on every front. That rule came after four people were dead.</p><p style=\"margin:0.7rem 0\"><b>Israel’s case:</b> its UN ambassador, Danny Danon, says the army is there because of <a href=\"https://transcripts.un.org/en/asset/k18/k18d23cezf\" target=\"_blank\" rel=\"noopener\">“imminent threats”</a>, and that two weeks earlier it stopped six heavily armed men approaching the border.</p>"
+        },
+        {
+          "id": "weather",
+          "heading": "Was there really fog? We checked",
+          "html": "<p style=\"margin:0.7rem 0\"><b>Fog: probably. Storm: we found no sign of one.</b></p><p style=\"margin:0.7rem 0\">The army says the shell was fired at <a href=\"https://www.timesofisrael.com/liveblog_entry/idf-probe-artillery-shell-flew-too-fast-overshot-ridge-before-striking-un-base-in-syria/\" target=\"_blank\" rel=\"noopener\">around 3:20 pm</a>, towards an area hidden by “winter conditions and fog”. An official also blamed <a href=\"https://www.jns.org/news/israel-news/idf-official-to-jns-data-error-storm-led-to-shell-hitting-un-post-in-syria\" target=\"_blank\" rel=\"noopener\">stormy weather</a>. So we looked up the weather. (Ynet prints the time as <a href=\"https://www.ynetnews.com/article/hkqtlmqzql\" target=\"_blank\" rel=\"noopener\">3:20 am</a>. We think that is a slip: The Times of Israel says “afternoon”, and Ynet’s first report came out at 4:36 pm.)</p><div class=\"gallery\"><figure class=\"wide\"><a href=\"/img/mount-hermon-cloud-nasa-aqua-satellite-16-december-2026.webp\"><img src=\"/img/mount-hermon-cloud-nasa-aqua-satellite-16-december-2026.webp\" alt=\"Satellite image of southern Syria and Lebanon. White cloud covers Mount Hermon and the marked UN post, while the land south and east of it is partly clear.\" loading=\"lazy\" width=\"1200\" height=\"1000\"></a><figcaption>Five to ten minutes before the shot: cloud over Mount Hermon and the UN post. Labels added by us. <a href=\"https://worldview.earthdata.nasa.gov/?v=35.35,33.0,36.35,33.7&l=MODIS_Aqua_CorrectedReflectance_TrueColor&t=2026-12-16-T13%3A15%3A00Z\" target=\"_blank\" rel=\"noopener\">NASA Worldview</a></figcaption></figure></div>",
+          "table": {
+            "cols": [
+              "Claim",
+              "What the records show",
+              "Our reading"
+            ],
+            "rows": [
+              [
+                "<b>Fog hid the area</b>",
+                "The satellite shows cloud over the mountain. At 3:50 pm <a href=\"https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=LLIB&data=metar&year1=2026&month1=12&day1=16&year2=2026&month2=12&day2=17&tz=Asia/Jerusalem&format=onlycomma&latlon=no&report_type=3&report_type=4\" target=\"_blank\" rel=\"noopener\">Rosh Pina airport</a>, 49 km away, measured scattered cloud at a height equal to about 1,800 metres above sea level. The post is at about 1,780 metres and the ridge above it is over 2,000. Next day, a reporter saw <a href=\"https://www.jpost.com/middle-east/article-918731\" target=\"_blank\" rel=\"noopener\">fog covering the slope</a>.",
+                "<b>Probably true on the ridge.</b> On a mountain, a low cloud is fog. But a satellite sees cloud from above, not fog on the ground. One weather model shows dense fog only from 6 pm."
+              ],
+              [
+                "<b>Stormy weather</b>",
+                "<a href=\"https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=33.3624&longitude=35.835&start_date=2026-12-16&end_date=2026-12-16&hourly=visibility,weather_code,relative_humidity_2m,wind_gusts_10m,wind_speed_700hPa,wind_speed_600hPa,wind_speed_500hPa&timezone=Asia/Jerusalem\" target=\"_blank\" rel=\"noopener\">Weather models</a> put gusts at about 11 to 23 km/h around 3 pm, with light snow or drizzle. Up to about 5,500 metres, winds were about 26 km/h or less. Rosh Pina had 15 km/h, and <a href=\"https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=OSDI&data=metar&year1=2026&month1=12&day1=16&year2=2026&month2=12&day2=17&tz=Asia/Jerusalem&format=onlycomma&latlon=no&report_type=3&report_type=4\" target=\"_blank\" rel=\"noopener\">Damascus airport</a> reported good visibility and no low cloud.",
+                "<b>Not supported.</b> That is a breeze, not a storm. Models can miss local gusts on a mountain, so the army should publish its own readings."
+              ]
+            ],
+            "note": "Weather models are estimates, not measurements. We found no public readings from the post itself."
+          }
+        },
+        {
+          "id": "fog-of-war",
+          "heading": "The fog of war",
+          "html": "<p style=\"margin:0.7rem 0\">“Fog of war” usually means that nobody in a war can see the whole picture. The idea is credited to the Prussian general Carl von Clausewitz. But in his book <i>On War</i>, when he gives an example using real fog, this is what the fog does:</p><blockquote>“Here the fog prevents the enemy from being discovered in time, a battery from firing at the right moment”<br><a href=\"https://www.gutenberg.org/ebooks/1946\" target=\"_blank\" rel=\"noopener\">Clausewitz, On War, Book I, translated by J. J. Graham</a></blockquote><p style=\"margin:0.7rem 0\">In 1832, fog <b>stopped</b> the guns from firing. On Mount Hermon, by the army’s own account, fog was the reason to fire.</p><p style=\"margin:0.7rem 0\">Ynet reports that the battery fired one shell <a href=\"https://www.ynetnews.com/article/hkqtlmqzql\" target=\"_blank\" rel=\"noopener\">to see where it would land</a>. They saw no impact at the target, so they stopped. By then it had hit the UN post.</p>"
         },
         {
           "id": "who-they-were",
@@ -1226,7 +1256,7 @@
                 "The target had to be at least <a href=\"https://www.jfeed.com/news-israel/idf-probe-shell-un-post-hermon\" target=\"_blank\" rel=\"noopener\">1,000 metres</a> from the post. The shell missed by <a href=\"https://www.timesofisrael.com/liveblog_entry/idf-probe-artillery-shell-flew-too-fast-overshot-ridge-before-striking-un-base-in-syria/\" target=\"_blank\" rel=\"noopener\">1,440 metres</a>."
               ],
               [
-                "<b>1.4</b> Where the operator is unable to see the area, the operator shall refrain from shelling the area.",
+                "<b>1.4</b> Where the operator is unable to see the area, the operator shall refrain from shelling the area. In this manual, “fog” means fog. “Fog of war” means fog, plus a decision to fire into it.",
                 "The strike was ordered because the area was <a href=\"https://www.timesofisrael.com/liveblog_entry/idf-probe-artillery-shell-flew-too-fast-overshot-ridge-before-striking-un-base-in-syria/\" target=\"_blank\" rel=\"noopener\">hidden by fog</a>."
               ],
               [
@@ -1476,6 +1506,35 @@
           "source": "UN Geospatial",
           "headline": "UNDOF deployment map, January 2025",
           "published": "2025-01"
+        },
+        {
+          "url": "https://worldview.earthdata.nasa.gov/?v=35.35,33.0,36.35,33.7&l=MODIS_Aqua_CorrectedReflectance_TrueColor&t=2026-12-16-T13%3A15%3A00Z",
+          "source": "NASA Worldview",
+          "headline": "Aqua satellite image, Mount Hermon, 16 December 2026",
+          "published": "2026-12-16"
+        },
+        {
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=LLIB&data=metar&year1=2026&month1=12&day1=16&year2=2026&month2=12&day2=17&tz=Asia/Jerusalem&format=onlycomma&latlon=no&report_type=3&report_type=4",
+          "source": "Iowa State University",
+          "headline": "Rosh Pina airport weather reports, 16 December 2026",
+          "published": "2026-12-16"
+        },
+        {
+          "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=OSDI&data=metar&year1=2026&month1=12&day1=16&year2=2026&month2=12&day2=17&tz=Asia/Jerusalem&format=onlycomma&latlon=no&report_type=3&report_type=4",
+          "source": "Iowa State University",
+          "headline": "Damascus airport weather reports, 16 December 2026",
+          "published": "2026-12-16"
+        },
+        {
+          "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=33.3624&longitude=35.835&start_date=2026-12-16&end_date=2026-12-16&hourly=visibility,weather_code,relative_humidity_2m,wind_gusts_10m,wind_speed_700hPa,wind_speed_600hPa,wind_speed_500hPa&timezone=Asia/Jerusalem",
+          "source": "Open-Meteo",
+          "headline": "Weather model data for Mount Hermon, 16 December 2026",
+          "published": "2026-12-16"
+        },
+        {
+          "url": "https://www.gutenberg.org/ebooks/1946",
+          "source": "Project Gutenberg",
+          "headline": "On War, by Carl von Clausewitz"
         }
       ],
       "figure": {
