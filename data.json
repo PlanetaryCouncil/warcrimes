@@ -1202,6 +1202,60 @@
           "id": "what-would-settle-it",
           "heading": "What would settle it",
           "html": "<ul class=\"why\"><li>The fire order: who asked, who approved it, and which target was entered.</li><li>The gun’s computer log and the speed that was typed in.</li><li>Radar tracks of the shell, from any army that has them.</li><li>Shell fragments and the crater, examined by the UN.</li><li>UN access to the gun crew and commanders. In 2006 the UN did not get it.</li><li>The full report published, not a summary.</li></ul><div class=\"satire\"><span class=\"satire-tag\">Satire, not a quotation</span><p style=\"margin:0.7rem 0\"><b>The accident has been confirmed.</b><br>An investigation has been launched to establish what happened.</p></div>"
+        },
+        {
+          "id": "health-and-safety",
+          "heading": "Health and safety for artillery: ten rules",
+          "html": "<p style=\"margin:0.7rem 0\">Four people were killed. The joke is on the procedures, not on them. The rules on the left are ours. The facts on the right are reported.</p><div class=\"satire\"><span class=\"satire-tag\">Satire: we made this manual up</span><div class=\"gallery\"><figure class=\"wide\"><a href=\"/img/satire-health-and-safety-for-artillery-manual-cover.webp\"><img src=\"/img/satire-health-and-safety-for-artillery-manual-cover.webp\" alt=\"Satirical safety manual cover in hazard yellow and black: Health and Safety for Artillery, how not to shell United Nations peacekeepers. A cannon’s dotted line of fire over a hill to a UN building is crossed out.\" loading=\"lazy\" width=\"1080\" height=\"1350\"></a><figcaption>Published by the Department of Extremely Obvious Precautions, which does not exist.</figcaption></figure></div></div>",
+          "table": {
+            "cols": [
+              "Rule",
+              "Why it needs writing down"
+            ],
+            "rows": [
+              [
+                "<b>1.</b> Do not shoot near the peacekeepers. “Near” includes too short. It also includes too far.",
+                "The army first said the shell fell <a href=\"https://www.timesofisrael.com/liveblog_entry/idf-halts-all-artillery-fire-in-north-until-fatal-strike-on-un-base-probed/\" target=\"_blank\" rel=\"noopener\">short</a>, then that it flew <a href=\"https://www.timesofisrael.com/liveblog_entry/idf-probe-artillery-shell-flew-too-fast-overshot-ridge-before-striking-un-base-in-syria/\" target=\"_blank\" rel=\"noopener\">too far</a>. Both versions end on the same UN post."
+              ],
+              [
+                "<b>2.</b> Keep a safe distance. It must be longer than your mistakes.",
+                "The target had to be at least <a href=\"https://www.jfeed.com/news-israel/idf-probe-shell-un-post-hermon\" target=\"_blank\" rel=\"noopener\">1,000 metres</a> from the post. The shell missed by <a href=\"https://www.timesofisrael.com/liveblog_entry/idf-probe-artillery-shell-flew-too-fast-overshot-ridge-before-striking-un-base-in-syria/\" target=\"_blank\" rel=\"noopener\">1,440 metres</a>."
+              ],
+              [
+                "<b>3.</b> If you can’t see it, don’t shell it.",
+                "The area was <a href=\"https://www.timesofisrael.com/liveblog_entry/idf-probe-artillery-shell-flew-too-fast-overshot-ridge-before-striking-un-base-in-syria/\" target=\"_blank\" rel=\"noopener\">hidden by fog</a>. That was the reason given for firing."
+              ],
+              [
+                "<b>4.</b> No threat? No shell.",
+                "The strike was ordered <a href=\"https://www.timesofisrael.com/liveblog_entry/idf-probe-artillery-shell-flew-too-fast-overshot-ridge-before-striking-un-base-in-syria/\" target=\"_blank\" rel=\"noopener\">“not because of an actual threat”</a>."
+              ],
+              [
+                "<b>5.</b> Check the number before you fire, not after.",
+                "The shell’s speed was entered <a href=\"https://www.timesofisrael.com/liveblog_entry/idf-probe-artillery-shell-flew-too-fast-overshot-ridge-before-striking-un-base-in-syria/\" target=\"_blank\" rel=\"noopener\">25 metres a second</a> too high, the army’s probe said."
+              ],
+              [
+                "<b>6.</b> Look at your own map.",
+                "UN posts are <a href=\"https://www.jns.org/news/israel-news/idf-official-to-jns-data-error-storm-led-to-shell-hitting-un-post-in-syria\" target=\"_blank\" rel=\"noopener\">“clearly marked”</a> on the army’s battle systems, a military official said."
+              ],
+              [
+                "<b>7.</b> If the roof says UN, it is the UN.",
+                "See the <a href=\"#not-a-secret\">satellite photo</a>. The letters are bigger than the parked vehicles."
+              ],
+              [
+                "<b>8.</b> A shell is not a way to say hello.",
+                "The army regularly shelled the buffer zone to <a href=\"https://www.timesofisrael.com/liveblog_entry/idf-halts-all-artillery-fire-in-north-until-fatal-strike-on-un-base-probed/\" target=\"_blank\" rel=\"noopener\">“show presence”</a>, The Times of Israel says."
+              ],
+              [
+                "<b>9.</b> Learn from the last accident before you have the next one.",
+                "In March 2026 the army’s own shells <a href=\"https://www.yahoo.com/news/articles/israel-military-says-friendly-fire-092156897.html\" target=\"_blank\" rel=\"noopener\">killed an Israeli farmer</a>. Stricter rules were promised."
+              ],
+              [
+                "<b>10.</b> Do not mark your own homework.",
+                "In 2006 an Israeli bomb killed four UN observers. The UN’s inquiry <a href=\"https://news.un.org/en/story/2006/09/194472\" target=\"_blank\" rel=\"noopener\">got no access</a> to the commanders involved."
+              ]
+            ],
+            "note": "The safest distance between an artillery shell and a peacekeeper is an artillery shell that stays in its box."
+          }
         }
       ],
       "links": [
