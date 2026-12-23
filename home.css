@@ -56,3 +56,6 @@ main > .section { max-width: 760px; }
 }
 @keyframes kenburns { from { transform: scale(1.03); } to { transform: scale(1.14) translate(-2%, -1.5%); } }
 @keyframes rise { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+/* text images (img/share-*): shown whole, no zoom */
+.hc .hc-media.hc-share { aspect-ratio: 1200 / 630; }
+.hc:nth-child(n) .hc-media.hc-share img { animation: none; }

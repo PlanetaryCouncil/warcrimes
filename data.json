@@ -10504,6 +10504,11 @@
       "verify": "Labels used on this page: <b>verified</b> = we read it in the primary document or source cited beside it; <b>reported</b> = stated by a named outlet and not independently confirmed by us; <b>open</b> = nobody has publicly established it. Registering under FARA is a disclosure requirement, not a finding of wrongdoing. The Justice Department’s FARA document list for no. 7802 contained only the filings received on 20 November 2026 when we checked on 23 December 2026. We found no public statement about this programme from Bimot Digital, LDRS Group, Stagwell, the named participants or Israel’s Foreign Ministry.",
       "dossier": [
         {
+          "id": "gruba-level-3",
+          "heading": "One sentence, GRUBA level 3",
+          "html": "<div class=\"satire\"><span class=\"satire-tag\">Satirical rating, real quote</span><blockquote>“The project will <b>establish, train, deploy and promote</b> a select team of 4-6 highly skilled Israeli debaters, capable of engaging English-speaking audiences in the United States in <b>authentic, unscripted conversations</b> about Israel.”</blockquote><p>That is one sentence, word for word, from section 1 of the agreement. It starts by establishing, training, deploying and promoting a team, and it ends in authenticity. Two sentences later, the conversations “will be filmed and turned into compelling short-form digital content”. The next section orders a bootcamp in “on-camera performance”.</p><p><b>GRUBA</b> stands for <b>G</b>rotesque, <b>R</b>idiculous, <b>U</b>nhinged, <b>B</b>izarre, <b>A</b>bsurd. We use it when no single word is enough. When all five are not enough either, it comes with a level. This is level 3.</p><p>In fairness, “unscripted” may be literally true: nobody has to hand you a script if they have already picked you, trained you, paid you and kept the edit.</p><p class=\"sign\">The Department of Inadequate Satire</p></div>"
+        },
+        {
           "id": "post",
           "heading": "The post that brought this here",
           "html": "<p>The Instagram post <a href=\"https://www.instagram.com/p/DgyPfqFDVyf/\" target=\"_blank\" rel=\"noopener\">instagram.com/p/DgyPfqFDVyf</a> is a four-slide carousel published by <b>AF Post</b> (@afpostnews) on 10 December 2026. The cover reads: “ISRAEL IS SENDING TRAINED DEBATERS TO U.S. CAMPUSES TO FILM ARGUMENTS WITH AMERICANS AND TURN THEM INTO SOCIAL MEDIA VIDEOS.” The next three slides are pages from the FARA filing: page 1 of the agreement, the Exhibit B form, and the agreement’s signature page with the budget. The caption reads:</p><blockquote>A foreign agent filing with the Justice Department lays out a $250,000 program run on behalf of the State of Israel. It calls for an “intensive professional Bootcamp” for 4 to 6 Israeli debaters, a 10-day US tour, and at least 80 short videos backed by paid promotion with a target of 10 million impressions.<br><br>The contract runs through LDRS Group, which Stagwell bought in 2024. Stagwell is led by former Clinton pollster Mark Penn.</blockquote><p>The same story first appeared on AF Post’s X account on <a href=\"https://x.com/AFpost/status/2129054217008500960\" target=\"_blank\" rel=\"noopener\">5 December 2026</a> (03:24 UTC, 03:24 UK time), and AF Post’s Telegram channel reposted that X post the same night (<a href=\"https://t.me/AFpost/18825\" target=\"_blank\" rel=\"noopener\">t.me/AFpost/18825</a>, 03:29 UTC). The Telegram post carries only the headline and the X link, with no images of its own. The Instagram slides are the highest-resolution copies: the three document pages are 3378 × 4095 pixels, against about 910 × 1287 on X. Every claim in the caption matches the filing, set out below. <span class=\"st\">verified</span></p>"
@@ -10740,7 +10745,7 @@
           "headline": "Inside Israel’s costly US influence operation: big budgets, growing backlash"
         }
       ],
-      "share": "/img/paid-debaters-slide2.webp"
+      "share": "/img/share-paid-debaters-authentic-unscripted-gruba-level-3.jpg"
     },
     {
       "id": "naza-propaganda",
