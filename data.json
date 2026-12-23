@@ -10490,40 +10490,17 @@
       "id": "naza-propaganda",
       "slug": "fake-naza-documentary-and-breaking-ranks",
       "section": "courageous",
-      "title": "Fake NAZA, real NAZA, and Breaking Ranks: a counter-film",
-      "date": "Breaking Ranks on ITV 10 Nov 2025 · counter-film online 30 Sep 2026 · real NAZA free online 7 Dec 2026 · checked 21 Dec 2026",
-      "summary": "Two 2026 documentaries are called Naza. NAZA, by Yuval Abraham and Rachel Szor and produced by The Guardian, uses anonymised testimony from 24 Israeli military insiders about the systems behind the mass killing of civilians in Gaza. “Naza: The Real Story” is a separate Israeli counter-film, hosted on its own website, whose domain was registered six days after NAZA's Venice premiere; The Guardian reported that the site first presented itself as a promotional page for the real film. Breaking Ranks, a 2025 Zandland film for ITV, records IDF soldiers describing the conduct of the war in Gaza.",
+      "title": "NAZA documentary and fake NAZA",
+      "date": "Real NAZA: Venice premiere 10 Sep 2026, free online 7 Dec 2026 · counter-film online 30 Sep 2026 · checked 23 Dec 2026",
+      "summary": "Two 2026 documentaries are called Naza. NAZA, by Yuval Abraham and Rachel Szor and produced by The Guardian, uses anonymised testimony from 24 Israeli military insiders about the systems behind the mass killing of civilians in Gaza. “Naza: The Real Story” is a separate Israeli counter-film, hosted on its own website, whose domain was registered six days after NAZA's Venice premiere; The Guardian reported that the site first presented itself as a promotional page for the real film.",
       "bullets": [
         "<b>The real NAZA:</b> Yuval Abraham and Rachel Szor, produced by The Guardian; Venice special jury prize, September 2026; free online from 7 December 2026.",
-        "<b>The counter-film:</b> “Naza: The Real Story”, released online on 30 September 2026, made by Roi Danino, Ariel Averbuch and Hagay Gutman. Its website address is shown defanged, never as a link.",
-        "<b>Breaking Ranks:</b> Zandland for ITV, broadcast 10 November 2025, with IDF soldiers' first-hand accounts of the war in Gaza.",
-        "<b>“The most moral army in the world”:</b> the phrase is in the counter-film, captioned at about 2:04 to 2:08, after an opening of archive news footage."
+        "<b>The fake NAZA:</b> “Naza: The Real Story”, released online on 30 September 2026, made by Roi Danino, Ariel Averbuch and Hagay Gutman. Its website address is shown defanged, never as a link.",
+        "<b>“The most moral army in the world”:</b> the phrase is in the counter-film, captioned at about 2:04 to 2:08, after an opening of archive news footage.",
+        "<b>Related:</b> <a href=\"/breaking-ranks-inside-israels-war-itv-whistleblowers/\">Breaking Ranks</a> (C3), the 2025 Zandland film for ITV, is built on IDF soldiers' first-hand accounts of the war in Gaza, like the real NAZA."
       ],
-      "verify": "Film details come from the films' own pages and descriptions, ITV, Zandland, The Guardian, Variety and Wikipedia, and are attributed in the text. The timing of the “most moral army” line was checked against the counter-film's published English, English-dub and Hebrew captions and a transcription of its English-dub audio, as hosted on 21 December 2026.",
+      "verify": "Film details come from the films' own pages and descriptions, The Guardian, Variety and Wikipedia, and are attributed in the text. The timing of the “most moral army” line was checked against the counter-film's published English, English-dub and Hebrew captions and a transcription of its English-dub audio, as hosted on 21 December 2026.",
       "links": [
-        {
-          "url": "https://www.youtube.com/watch?v=OZ2hZE6P37E",
-          "source": "Zandland (YouTube)",
-          "published": "2025-11-16",
-          "headline": "Breaking Ranks: The Untold Story of Israel's War in Gaza"
-        },
-        {
-          "url": "https://www.itv.com/presscentre/media-releases/ground-breaking-new-zandland-documentary-itv-reveals-first-hand-accounts-israeli",
-          "source": "ITV Press Centre",
-          "published": "2025-11-07",
-          "headline": "Ground breaking new Zandland documentary for ITV reveals first-hand accounts from Israeli soldiers about the conduct of the war in Gaza"
-        },
-        {
-          "url": "https://www.theguardian.com/world/2025/nov/10/israeli-soldiers-breaking-ranks-gaza-civilians-human-shields",
-          "source": "The Guardian",
-          "published": "2025-11-10",
-          "headline": "Israeli soldiers speak out on killings of Gaza civilians"
-        },
-        {
-          "url": "https://www.zand.land/stories/breaking-ranks-inside-israel-s-war",
-          "source": "Zandland",
-          "headline": "Breaking Ranks: Inside Israel's War"
-        },
         {
           "url": "https://www.youtube.com/watch?v=DZTgLBZ9Zuc",
           "source": "The Guardian (YouTube)",
@@ -10562,13 +10539,13 @@
       "dossier": [
         {
           "id": "three-films",
-          "heading": "Three films, two of them called Naza",
-          "html": "<p>Three documentaries are involved here, and two of them share a name. <b>NAZA</b>, by Yuval Abraham and Rachel Szor and produced by The Guardian, is built on anonymised testimony from Israeli military insiders about how targets were chosen in Gaza. <b>“Naza: The Real Story”</b>, hosted at <span class=\"du\">https:// nazadocumentary .com</span>, is a separate Israeli film made to counter it; it borrows the name and the night-time rooftop setting. <b>Breaking Ranks</b> is an earlier Zandland film for ITV, from November 2025, in which IDF soldiers describe the conduct of the war in Gaza.</p>\n<p>As on <a href=\"/front-lines-of-propaganda-bbc-bias-dossier/\">P8</a>, we do not want to pass search-engine authority (“SEO juice”) to the counter-film's website. Its address, and the addresses of the domains that redirect to it, are written as plain text with spaces added: one after <code>https://</code> and one before the domain ending. None of them is a clickable link. The real films and the journalism about them are linked normally.</p>"
+          "heading": "Two films called Naza",
+          "html": "<p>Two 2026 documentaries are called Naza. <b>NAZA</b>, by Yuval Abraham and Rachel Szor and produced by The Guardian, is built on anonymised testimony from Israeli military insiders about how targets were chosen in Gaza. <b>“Naza: The Real Story”</b>, hosted at <span class=\"du\">https:// nazadocumentary .com</span>, is a separate Israeli film made to counter it; it borrows the name and the night-time rooftop setting. The two are set side by side here: the NAZA documentary and the fake NAZA.</p>\n<p>As on <a href=\"/front-lines-of-propaganda-bbc-bias-dossier/\">P8</a>, we do not want to pass search-engine authority (“SEO juice”) to the counter-film's website. Its address, and the addresses of the domains that redirect to it, are written as plain text with spaces added: one after <code>https://</code> and one before the domain ending. None of them is a clickable link. The real film and the journalism about both films are linked normally.</p>"
         },
         {
-          "id": "breaking-ranks",
-          "heading": "Breaking Ranks: Israeli soldiers on the record",
-          "html": "<figure class=\"poster\" style=\"max-width:640px;margin:0.8rem auto\"><div style=\"position:relative;padding-top:56.25%\"><iframe src=\"https://www.youtube-nocookie.com/embed/OZ2hZE6P37E\" title=\"Breaking Ranks: The Untold Story of Israel's War in Gaza (Zandland)\" style=\"position:absolute;inset:0;width:100%;height:100%;border:0\" loading=\"lazy\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe></div><figcaption><i>Breaking Ranks: The Untold Story of Israel's War in Gaza</i>, on the Zandland YouTube channel. <a href=\"https://www.youtube.com/watch?v=OZ2hZE6P37E\" target=\"_blank\" rel=\"noopener\">Watch on YouTube ↗</a></figcaption></figure>\n<p><b>Breaking Ranks: Inside Israel's War</b> is a one-hour documentary directed by Ben Zand and made by Zandland for ITV. It aired on ITV1 and ITVX on Monday 10 November 2025 at 10:45 pm. On 16 November 2025 Zandland put it on YouTube under the title <b>“Breaking Ranks: The Untold Story of Israel's War in Gaza”</b>, saying it was “being made available here due to the significant public interest and the global debate around the conflict”. The YouTube description now also tells viewers who have “just watched NAZA” that Breaking Ranks is “a separate documentary”.</p>\n<p>ITV's press release says the film presents “the first-hand recollections of IDF soldiers who have broken official silence”, including conscripts, reservists and veterans, “many speaking for the first time”. Their testimonies describe “what they recall as indiscriminate bombardment, instances where Palestinian civilians were used as human shields, and an operational culture that some soldiers characterised as ‘no innocents in Gaza’”. The film also hears from Palestinians in Gaza.</p>\n<ul>\n<li>Capt Yotam Vilk, an armoured corps officer: “There's no such thing as ‘means, intent and ability’ in Gaza.”</li>\n<li>Daniel, a tank unit commander: “If you want to shoot without restraint, you can.”</li>\n<li>Eli, identified only by that name, on a man shot while hanging laundry on a roof because an officer decided he was a spotter.</li>\n<li>Maj Neta Caspin, on a brigade rabbi who spent half an hour explaining “why we must be just like they were on October 7”.</li>\n</ul>\n<p class=\"sub\">Quotes as reported by <a href=\"https://www.theguardian.com/world/2025/nov/10/israeli-soldiers-breaking-ranks-gaza-civilians-human-shields\" target=\"_blank\" rel=\"noopener\">The Guardian, 10 November 2025</a>. In a written statement to the Guardian, the IDF said it “remains committed to the rule of law” and operates “in accordance with its legal and ethical obligations, despite the unprecedented operational complexity posed by Hamas's systematic embedding within civilian infrastructure”.</p>\n<p>Zandland lists five 2026 awards for the film, including the International Emmy for Current Affairs, the Grierson award for Best Current Affairs Documentary and Best Documentary at the Edinburgh TV Awards, and BAFTA and RTS nominations.</p>"
+          "id": "related-breaking-ranks",
+          "heading": "Related: Breaking Ranks (C3)",
+          "html": "<p><a href=\"/breaking-ranks-inside-israels-war-itv-whistleblowers/\"><b>Breaking Ranks: Inside Israel's War</b></a> is a different film: a one-hour Zandland documentary for ITV, directed by Ben Zand and broadcast on 10 November 2025, in which IDF conscripts, reservists and veterans give first-hand accounts of the conduct of the war in Gaza. It now has its own page in Courageous reporting, <a href=\"/breaking-ranks-inside-israels-war-itv-whistleblowers/\">C3 Breaking Ranks</a>.</p>\n<p>Breaking Ranks and the real NAZA have something in common: both are built on testimony from Israeli soldiers and military insiders. That is why they sit together in this section, even though they are two separate films.</p>"
         },
         {
           "id": "real-naza",
@@ -10587,8 +10564,8 @@
         },
         {
           "id": "side-by-side",
-          "heading": "Side by side",
-          "html": "<div class=\"tw\"><table class=\"facts\"><thead><tr><th></th><th>Breaking Ranks</th><th>NAZA (the real film)</th><th>“Naza: The Real Story” (the counter-film)</th></tr></thead><tbody>\n<tr><td><b>Made by</b></td><td>Ben Zand, Zandland, for ITV</td><td>Yuval Abraham and Rachel Szor; produced by The Guardian and JW Films</td><td>Roi Danino, Ariel Averbuch and Hagay Gutman (site also credits director Nick Kloev)</td></tr>\n<tr><td><b>Released</b></td><td>ITV1, 10 November 2025; YouTube, 16 November 2025</td><td>Venice premiere, 10 September 2026; free online from The Guardian, 7 December 2026</td><td>Online, 30 September 2026</td></tr>\n<tr><td><b>Who speaks</b></td><td>IDF conscripts, reservists and veterans, some on the record and some anonymous; also Palestinians in Gaza</td><td>24 Israeli military insiders, anonymised as silhouettes with distorted voices</td><td>IDF commanders and intelligence officers, filmed from behind and identified by role; the makers say the army approved who speaks and what they say</td></tr>\n<tr><td><b>Setting</b></td><td>Interviews</td><td>Night-time interviews on Tel Aviv rooftops</td><td>“Filmed at night on Tel Aviv rooftops”</td></tr>\n<tr><td><b>What it argues</b></td><td>Soldiers describe indiscriminate bombardment, the use of Palestinians as human shields, and a culture some called “no innocents in Gaza”</td><td>Insider testimony on the systems behind the mass killing of civilians in Gaza, including “NAZA” counts of expected civilian deaths</td><td>That Hamas fought from among civilians, and that the IDF weighed decisions “on the scales of law and morality”</td></tr>\n</tbody></table></div>\n<p>The counter-film's site says its interviewees are identified by role, while the real NAZA relies on anonymous testimony “which the IDF says it cannot verify”. The Guardian reported that the counter-film mimics “some of the style of the real documentary, including the use of anonymised interviews shot on rooftops in Tel Aviv”. Yuval Abraham called the counter-film “a bit shady” for mimicking the title and style, and “manipulative” (quoted by Wikipedia).</p>\n<p><b>Promotion and view counts.</b> The Guardian reported on 18 December 2026 that when NAZA went live on its website in early December, adverts funded by the Israeli government mimicked the documentary's branding and clicked through to the counter-film; The Guardian said the ads were removed. It also reported a woman handing out flyers outside a Los Angeles cinema screening, with a QR code leading to the counter-film's site. The counter-film's site carried a view counter that passed 42 million by 8 October, while The Guardian noted its YouTube page had about 30,000 views; an Al Jazeera investigation concluded the promoted viewing figures were fabricated.</p>"
+          "heading": "Side by side: the NAZA documentary and the fake NAZA",
+          "html": "<div class=\"tw\"><table class=\"facts\"><thead><tr><th></th><th>NAZA (the real film)</th><th>“Naza: The Real Story” (the counter-film)</th></tr></thead><tbody>\n<tr><td><b>Made by</b></td><td>Yuval Abraham and Rachel Szor; produced by The Guardian and JW Films</td><td>Roi Danino, Ariel Averbuch and Hagay Gutman (site also credits director Nick Kloev)</td></tr>\n<tr><td><b>Released</b></td><td>Venice premiere, 10 September 2026; free online from The Guardian, 7 December 2026</td><td>Online, 30 September 2026</td></tr>\n<tr><td><b>Who speaks</b></td><td>24 Israeli military insiders, anonymised as silhouettes with distorted voices</td><td>IDF commanders and intelligence officers, filmed from behind and identified by role; the makers say the army approved who speaks and what they say</td></tr>\n<tr><td><b>Setting</b></td><td>Night-time interviews on Tel Aviv rooftops</td><td>“Filmed at night on Tel Aviv rooftops”</td></tr>\n<tr><td><b>What it argues</b></td><td>Insider testimony on the systems behind the mass killing of civilians in Gaza, including “NAZA” counts of expected civilian deaths</td><td>That Hamas fought from among civilians, and that the IDF weighed decisions “on the scales of law and morality”</td></tr>\n</tbody></table></div>\n<p>The counter-film's site says its interviewees are identified by role, while the real NAZA relies on anonymous testimony “which the IDF says it cannot verify”. The Guardian reported that the counter-film mimics “some of the style of the real documentary, including the use of anonymised interviews shot on rooftops in Tel Aviv”. Yuval Abraham called the counter-film “a bit shady” for mimicking the title and style, and “manipulative” (quoted by Wikipedia).</p>\n<p><b>Promotion and view counts.</b> The Guardian reported on 18 December 2026 that when NAZA went live on its website in early December, adverts funded by the Israeli government mimicked the documentary's branding and clicked through to the counter-film; The Guardian said the ads were removed. It also reported a woman handing out flyers outside a Los Angeles cinema screening, with a QR code leading to the counter-film's site. The counter-film's site carried a view counter that passed 42 million by 8 October, while The Guardian noted its YouTube page had about 30,000 views; an Al Jazeera investigation concluded the promoted viewing figures were fabricated.</p>"
         },
         {
           "id": "most-moral",
@@ -11586,6 +11563,103 @@
           "url": "https://en.wikipedia.org/wiki/MintPress_News",
           "source": "Wikipedia",
           "label": "MintPress News"
+        }
+      ]
+    },
+    {
+      "id": "breaking-ranks",
+      "slug": "breaking-ranks-inside-israels-war-itv-whistleblowers",
+      "section": "courageous",
+      "title": "Breaking Ranks: Inside Israel's War — IDF soldiers' first-hand accounts on ITV",
+      "date": "ITV press release 7 Nov 2025 · broadcast on ITV1 10 Nov 2025 · on YouTube 16 Nov 2025 · International Emmy, Nov 2026 · checked 23 Dec 2026",
+      "summary": "Breaking Ranks: Inside Israel's War is a one-hour Zandland documentary for ITV, directed by Ben Zand and broadcast on ITV1 on 10 November 2025, built on first-hand accounts from IDF conscripts, reservists and veterans of the war in Gaza. ITV said their testimonies describe what they recall as indiscriminate bombardment, Palestinian civilians used as human shields, and an operational culture some soldiers called “no innocents in Gaza”; the film won the International Emmy for Current Affairs in November 2026.",
+      "bullets": [
+        "<b>The film:</b> Zandland for ITV, directed by Ben Zand; aired on ITV1 and ITVX on 10 November 2025 at 10:45 pm, and free on Zandland's YouTube channel since 16 November 2025.",
+        "<b>Who speaks:</b> IDF soldiers, reservists and veterans, “many speaking for the first time” (ITV); some on the record, others disguised and under aliases. The film also hears from Palestinians in Gaza.",
+        "<b>What they describe:</b> loosened rules of fire, Palestinians used as human shields (the “mosquito protocol”), fire on civilians at aid sites, and a brigade rabbi urging revenge “including civilians”, as reported by The Guardian and The Times of Israel.",
+        "<b>Recognition:</b> International Emmy for Current Affairs (2026), plus Grierson, Edinburgh TV, Rory Peck and RTS craft awards; one of the BFI's best British TV shows of 2025."
+      ],
+      "verify": "Film details come from ITV's press release, Zandland, the Zandland YouTube description and the International Academy of Television Arts &amp; Sciences, and are attributed in the text. Soldiers' quotes are taken from The Guardian (Julian Borger, 10 November 2025), The Times of Israel (10 November 2025) and the Forward (20 November 2025), which reported them from the film.",
+      "dossier": [
+        {
+          "id": "the-film",
+          "heading": "The film",
+          "html": "<figure class=\"poster\" style=\"max-width:640px;margin:0.8rem auto\"><div style=\"position:relative;padding-top:56.25%\"><iframe src=\"https://www.youtube-nocookie.com/embed/OZ2hZE6P37E\" title=\"Breaking Ranks: The Untold Story of Israel's War in Gaza (Zandland)\" style=\"position:absolute;inset:0;width:100%;height:100%;border:0\" loading=\"lazy\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe></div><figcaption><i>Breaking Ranks: The Untold Story of Israel's War in Gaza</i>, on the Zandland YouTube channel. <a href=\"https://www.youtube.com/watch?v=OZ2hZE6P37E\" target=\"_blank\" rel=\"noopener\">Watch on YouTube ↗</a></figcaption></figure>\n<p><b>Breaking Ranks: Inside Israel's War</b> is a one-hour documentary directed by Ben Zand and made by Zandland, a documentary studio based in Liverpool and London, for ITV. It aired on ITV1 and ITVX on Monday 10 November 2025 at 10:45 pm. ITV's press release of 7 November 2025 names Ben Zand as director, Matan Cohen as producer and Israel interviewer, Maya Rostowska as producer and Josh Reynolds as executive producer; the film was commissioned by Tom Giles, ITV's Controller of Current Affairs.</p>\n<p>On 16 November 2025 Zandland put the film on its YouTube channel under the title <b>“Breaking Ranks: The Untold Story of Israel's War in Gaza”</b>, saying it was “being made available here due to the significant public interest and the global debate around the conflict”. The YouTube description now also tells viewers who have “just watched NAZA” that Breaking Ranks is “a separate documentary”. Deadline reported on 25 November 2025 that Zandland released the film on YouTube itself rather than through a distributor, citing a combination of “buyer nervousness about a film covering such a contentious conflict” and Zandland's wish to build an online audience; Ben Zand told Deadline that several channels later asked to take the finished film.</p>"
+        },
+        {
+          "id": "testimonies",
+          "heading": "What the soldiers describe",
+          "html": "<p>ITV's press release says the film presents “the first-hand recollections of IDF soldiers who have broken official silence”, from IDF soldiers, reservists and veterans, “many speaking for the first time”. Their testimonies describe “what they recall as indiscriminate bombardment, instances where Palestinian civilians were used as human shields, and an operational culture that some soldiers characterised as ‘no innocents in Gaza’”. The film also details the impact on civilians inside Gaza and hears the perspective of Palestinians.</p>\n<p>The Guardian reported that some of the soldiers requested anonymity while others spoke on the record, and that “all pointed to the evaporation of the official code of conduct concerning civilians”. The Forward counted nearly a dozen soldiers in the film, four of them on camera under their real names, the rest disguised and using aliases.</p>\n<ul>\n<li><b>Capt Yotam Vilk</b>, an armoured corps officer, on the official rule that a soldier may fire only if a target has the means, intent and ability to cause harm: “There's no such thing as ‘means, intent and ability’ in Gaza … It's just: a suspicion of walking where it's not allowed. A man aged between 20 and 40.”</li>\n<li><b>Daniel</b>, a tank unit commander: “If you want to shoot without restraint, you can.” On the rhetoric that there were no innocents in Gaza: “You hear that all the time, so you start to believe it.” Later: “I feel like they've destroyed all my pride in being an Israeli – in being an IDF officer … All that's left is shame.”</li>\n<li><b>Eli</b>, identified only by that name: “Life and death isn't determined by procedures or opening fire regulations. It's the conscience of the commander on the ground that decides.” He describes a man shot by a tank while hanging laundry on a roof “because an officer decided he was a spotter. He's not a spotter. He's hanging his laundry”: “The building half collapsed. And the result was many dead and wounded.”</li>\n<li><b>Maj Neta Caspin</b>: “One time, the brigade rabbi sat down next to me and spent half an hour explaining why we must be just like they were on October 7. That we must take revenge on all of them, including civilians.”</li>\n<li><b>Human shields, the “mosquito protocol”.</b> Daniel: “You send the human shield underground. As he walks down the tunnel, he maps it all for you. He has an iPhone in his vest and as he walks it sends back GPS information … After about a week, every company was operating its own mosquito.” The Forward quotes a platoon sergeant, “Yaakov”: “I carried out these things … I hope I can find a way to live without feeling shame with every step I take.”</li>\n<li><b>Aid sites.</b> A contractor identified only as Sam, who worked at Gaza Humanitarian Foundation distribution sites, describes soldiers shooting two young men running for aid: “you could just see … two heads snap backwards and just drop.”</li>\n<li><b>Demolitions.</b> Rabbi Avraham Zarbiv, a reservist, says in the film: “Everything there is one big terrorist infrastructure … We changed the conduct of an entire army.”</li>\n<li><b>The scale.</b> The Forward reports one soldier saying his unit once reported killing 112 people over a deployment, only one of whom was even suspected of holding a weapon.</li>\n</ul>\n<p class=\"sub\">Quotes as reported by <a href=\"https://www.theguardian.com/world/2025/nov/10/israeli-soldiers-breaking-ranks-gaza-civilians-human-shields\" target=\"_blank\" rel=\"noopener\">The Guardian, 10 November 2025</a>, <a href=\"https://www.timesofisrael.com/british-tv-set-to-air-film-interviewing-idf-soldiers-on-alleged-gaza-war-misconduct/\" target=\"_blank\" rel=\"noopener\">The Times of Israel, 10 November 2025</a>, and <a href=\"https://forward.com/culture/784759/breaking-ranks-documentary-idf-soldiers-gaza-war/\" target=\"_blank\" rel=\"noopener\">the Forward, 20 November 2025</a>. The Times of Israel noted that many of the allegations echo earlier reports in Israeli and international media, while the film “introduces several new and specific accounts”.</p>"
+        },
+        {
+          "id": "idf-response",
+          "heading": "The IDF's response",
+          "html": "<p>In a written statement to The Guardian, the IDF said it “remains committed to the rule of law and continues to operate in accordance with its legal and ethical obligations, despite the unprecedented operational complexity posed by Hamas's systematic embedding within civilian infrastructure and its use of civilian sites for military purposes.”</p>\n<p>On human shields, the IDF said it “prohibits the use of civilians as human shields or coercing them in any way to participate in military operations”, that “allegations of misconduct are thoroughly examined”, and that Military Police investigations into suspicions involving Palestinians in military missions “remain ongoing”. The IDF has also denied targeting civilians seeking food at aid distribution sites.</p>"
+        },
+        {
+          "id": "reception",
+          "heading": "Reception and awards",
+          "html": "<p>The Forward (20 November 2025) wrote that, taken together, the testimonies “are a scathing indictment of what Israeli Prime Minister Benjamin Netanyahu has called the ‘world's most moral army’”, and that the soldiers “are describing war crimes as the rule in Gaza, not the exception”, while noting that the film also shows footage of the atrocities of 7 October and notes that Hamas leaders have been charged with war crimes.</p>\n<p>On 10 December 2025 the British Film Institute named the film one of the best British TV shows of 2025; its curator Patrick Russell wrote that it shares claims by IDF soldiers “of having witnessed multiple unprovoked war crimes committed with impunity”.</p>\n<p>Zandland lists five 2026 wins for the film: the International Emmy for Current Affairs, the Grierson award for Best Current Affairs Documentary, Best Documentary at the Edinburgh TV Awards, the Sony Impact Award for Current Affairs at the Rory Peck Awards, and Editing, Non-scripted, at the RTS Craft &amp; Design Awards; it was also nominated for Best Current Affairs Documentary at the BAFTA and RTS awards. The International Academy of Television Arts &amp; Sciences announced the Emmy winners on 23 November 2026, listing “EXPOSURE: BREAKING RANKS: INSIDE ISRAEL'S WAR” (Zandland / ITV) as the Current Affairs winner.</p>"
+        },
+        {
+          "id": "related-naza",
+          "heading": "Related: the NAZA documentary (C1)",
+          "html": "<p>A later film, <a href=\"/fake-naza-documentary-and-breaking-ranks/\"><b>NAZA</b></a>, by Yuval Abraham and Rachel Szor and produced by The Guardian, premiered at Venice in September 2026 and uses anonymised testimony from 24 Israeli military insiders about the systems behind the mass killing of civilians in Gaza. It is covered, alongside the fake NAZA counter-film that borrowed its name, on <a href=\"/fake-naza-documentary-and-breaking-ranks/\">C1 NAZA documentary and fake NAZA</a>.</p>\n<p>Breaking Ranks and the real NAZA are two different films, but both are built on testimony from Israeli soldiers and military insiders, which is why both sit in Courageous reporting.</p>"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=OZ2hZE6P37E",
+          "source": "Zandland (YouTube)",
+          "published": "2025-11-16",
+          "headline": "Breaking Ranks: The Untold Story of Israel's War in Gaza"
+        },
+        {
+          "url": "https://www.itv.com/presscentre/media-releases/ground-breaking-new-zandland-documentary-itv-reveals-first-hand-accounts-israeli",
+          "source": "ITV Press Centre",
+          "published": "2025-11-07",
+          "headline": "Ground breaking new Zandland documentary for ITV reveals first-hand accounts from Israeli soldiers about the conduct of the war in Gaza"
+        },
+        {
+          "url": "https://www.theguardian.com/world/2025/nov/10/israeli-soldiers-breaking-ranks-gaza-civilians-human-shields",
+          "source": "The Guardian",
+          "published": "2025-11-10",
+          "headline": "Israeli soldiers speak out on killings of Gaza civilians"
+        },
+        {
+          "url": "https://www.zand.land/stories/breaking-ranks-inside-israel-s-war",
+          "source": "Zandland",
+          "headline": "Breaking Ranks: Inside Israel's War"
+        },
+        {
+          "url": "https://www.timesofisrael.com/british-tv-set-to-air-film-interviewing-idf-soldiers-on-alleged-gaza-war-misconduct/",
+          "source": "The Times of Israel",
+          "published": "2025-11-10",
+          "headline": "British TV set to air film interviewing IDF soldiers on alleged Gaza war misconduct"
+        },
+        {
+          "url": "https://forward.com/culture/784759/breaking-ranks-documentary-idf-soldiers-gaza-war/",
+          "source": "The Forward",
+          "published": "2025-11-20",
+          "headline": "A new documentary humanizes Israeli soldiers. It also alleges war crimes."
+        },
+        {
+          "url": "https://deadline.com/2025/11/itv-doc-breaking-ranks-inside-israels-war-youtube-zandland-1236627080/",
+          "source": "Deadline",
+          "published": "2025-11-25",
+          "headline": "ITV Documentary ‘Breaking Ranks: Inside Israel’s War’ Swerves Traditional Distribution & Drops On YouTube"
+        },
+        {
+          "url": "https://www.bfi.org.uk/lists/best-british-tv-2025",
+          "source": "BFI",
+          "published": "2025-12-10",
+          "headline": "The best British TV of 2025"
+        },
+        {
+          "url": "https://www.iemmys.tv/2026-international-emmy-winners-announced/",
+          "source": "International Emmys",
+          "published": "2026-11-23",
+          "headline": "2026 International Emmy Winners Announced"
         }
       ]
     }
