@@ -1064,6 +1064,11 @@
           "html": "<p style=\"margin:0.7rem 0\"><b>This section is opinion. The rest of the page is sourced fact.</b></p><p style=\"margin:0.7rem 0\">We have documented a second strike that hit the rescuers at <a href=\"/nasser-double-tap/\">Nasser Hospital</a>, three strikes in a row on a marked <a href=\"/wck-strike/\">aid convoy</a>, and <a href=\"/rafah-paramedics/\">15 emergency workers</a> killed in Rafah. This army tells the world how precise it is. Then a shell lands on a UN post that is marked on its own systems, and it is an accident.</p><p style=\"margin:0.7rem 0\">We don’t accept “accident” as the end of the story. An army fired a heavy shell into fog, with no immediate threat, towards a ridge with a UN post behind it. It could not see where the shell would land. That was a decision, and a brigade commander approved it.</p><p style=\"margin:0.7rem 0\"><b>What we are not saying:</b> that we can prove the post was the target. We can’t, and so far nobody has published proof. An unguided artillery shell is also not a guided missile, so precision strikes elsewhere do not settle this case. That is why the investigation must not be left to the army that fired.</p>"
         },
         {
+          "id": "not-a-secret",
+          "heading": "Not a secret base",
+          "html": "<p style=\"margin:0.7rem 0\">Anyone with a phone can find this post. It is on <a href=\"https://www.google.com/maps/@33.3624,35.835,300m/data=!3m1!1e3\" target=\"_blank\" rel=\"noopener\">Google Maps</a>, and on the <a href=\"https://digitallibrary.un.org/record/4072802/files/2916_R135.pdf\" target=\"_blank\" rel=\"noopener\">UN’s own published map</a> of its positions.</p><p style=\"margin:0.7rem 0\"><b>How we identified it:</b></p><ul class=\"why\"><li>The UN map shows two Nepali posts side by side west of Arnah: 12A to the south-west and 12 to the north-east. The satellite photo shows two compounds in the same layout.</li><li>UN sources told Reuters that 12A lies <a href=\"https://www.jpost.com/middle-east/article-918480\" target=\"_blank\" rel=\"noopener\">directly on the 1974 disengagement line</a>. Google’s dashed line runs through this compound.</li><li><a href=\"https://www.ynetnews.com/article/hkqtlmqzql\" target=\"_blank\" rel=\"noopener\">Ynet</a> used a satellite photo of the same compound in its report on the strike.</li></ul><p style=\"margin:0.7rem 0\">Letters on a roof cannot stop a shell fired into fog. They do show that this was an openly marked UN post, in a place anyone could look up. The UN has another post about 6 km away, near the summit, and that one has its own Google listing, with 40 reviews.</p>"
+        },
+        {
           "id": "story-changed",
           "heading": "Short, then long: how the explanation changed",
           "html": "<p style=\"margin:0.7rem 0\">These are Israeli accounts, as reported mostly by Israeli media. The army’s morning and evening accounts of 17 December cannot both be true.</p>",
@@ -1411,8 +1416,24 @@
           "source": "Times of Israel",
           "headline": "IDF probe finds ‘no negligence’ by troops in accidental killing of farmer in north last week",
           "published": "2026-03-29"
+        },
+        {
+          "url": "https://digitallibrary.un.org/record/4072802/files/2916_R135.pdf",
+          "source": "UN Geospatial",
+          "headline": "UNDOF deployment map, January 2025",
+          "published": "2025-01"
         }
-      ]
+      ],
+      "figure": {
+        "title": "This is what “well marked” looks like",
+        "src": "/img/undof-position-12a-mount-hermon-un-painted-on-roofs-google-maps-satellite.webp",
+        "alt": "Google Maps satellite view of a walled compound beside a mountain road. The letters UN are painted in huge capitals across the roofs of three large buildings. A smaller blue-roofed compound stands across the road.",
+        "caption": "The UN compound on Mount Hermon that we identify as position 12A, with “UN” painted across three roofs. The dashed line is Google’s boundary line. The photo is undated. Imagery ©2026 Airbus, CNES / Airbus, Maxar Technologies, Map data ©2026 Google.",
+        "credit": {
+          "url": "https://www.google.com/maps/@33.3624,35.835,300m/data=!3m1!1e3",
+          "label": "See it on Google Maps"
+        }
+      }
     },
     {
       "id": "hind-rajab",
