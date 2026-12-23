@@ -11947,6 +11947,36 @@
           "html": "<p style=\"margin:0.7rem 0\"><b>Deny, Attack, Reverse Victim and Offender.</b> The psychologist Jennifer Freyd introduced the term <a href=\"https://dynamic.uoregon.edu/jjf/articles/freyd97r.pdf\" target=\"_blank\" rel=\"noopener\">in 1997</a> for a reaction she had observed when someone was confronted about abuse. They deny it. They attack the person raising it. Then they swap the roles, so the accused becomes the victim. In playground form: “You are lying.” “No, <i>you</i> are lying.”</p><p style=\"margin:0.7rem 0\">Freyd added the caveat that matters most here: “denial is not evidence of guilt.” Innocent people deny things too. The Independent Tribunal has <a href=\"https://independenttribunal.org/research/darvo/\" target=\"_blank\" rel=\"noopener\">the short definition</a>.</p><div class=\"satire\"><span class=\"satire-tag\">Satire</span><div class=\"gallery\"><figure class=\"wide\"><a href=\"/img/darvo-welcome-to-the-age-of-moral-inversion-flamingo.webp\"><img src=\"/img/darvo-welcome-to-the-age-of-moral-inversion-flamingo.webp\" alt=\"Satirical graphic, “Welcome to the age of moral inversion”. A flamingo in an admiral’s uniform stands beside a cracked television: “You are lying” is answered “No, you are lying”, “You are spinning propaganda” by “No, you are spinning propaganda”, and “You are waging war” by “No, you are waging war”. The speech bubble reads: “This is not a satire. This is a well-documented phenomenon. DARVO: Deny, Attack, Reverse Victim and Offender.”\" loading=\"lazy\" width=\"1400\" height=\"1399\"></a><figcaption>Professor General Admiral F.L. Amingo, Battalion of Militarized Satire. The flamingo is invented. The Rubio quotation is real, lightly shortened: he said “statutes and compacts and the force of”.</figcaption></figure></div></div>"
         },
         {
+          "id": "self-defence",
+          "heading": "The same word on both sides: “self-defence”",
+          "html": "<p style=\"margin:0.7rem 0\">Both sides describe what they did as defending themselves, and each says the other’s claim is false.</p>",
+          "table": {
+            "cols": [
+              "",
+              "Hamas",
+              "Israel"
+            ],
+            "rows": [
+              [
+                "<b>“We are defending ourselves”</b>",
+                "7 October was “a defensive act” (<a href=\"https://www.lbcgroup.tv/uploadImages/ExtImages/Images2/Our%20Narrative-Operation%20Al-Aqsa%20Flood-Web_compressed%20(1).pdf\" target=\"_blank\" rel=\"noopener\">“Our Narrative”, 2024</a>). Sinwar on the 2021 rockets: “We are forced to defend our people with what we have”.",
+                "Netanyahu, 26 January 2024: “Like every country, Israel has an inherent right to defend itself” (<a href=\"https://www.jpost.com/israel-hamas-war/article-783877\" target=\"_blank\" rel=\"noopener\">Jerusalem Post</a>)."
+              ],
+              [
+                "<b>“They are not”</b>",
+                "Israel’s “self-defense” is a “pretext” and “a process of lie, deception and turning the facts” (same document).",
+                "Hamas is “a genocidal terror organization” (same statement)."
+              ],
+              [
+                "<b>What it is used to answer</b>",
+                "Civilians killed and taken hostage on 7 October",
+                "Tens of thousands of Palestinians killed in Gaza"
+              ]
+            ],
+            "note": "<b>What to notice.</b> Who has a right to self-defence here is a real legal argument, and the two claims are not the same in law. But no such right covers attacks aimed at civilians, or attacks that make no distinction between civilians and fighters. “Self-defence” answers “why did you fight?” It does not answer “why did you kill these people?”"
+          }
+        },
+        {
           "id": "ten-examples",
           "heading": "Ten examples, all sides",
           "html": "<p style=\"margin:0.7rem 0\">✔ means we can point to that step in the quoted reply. “Part” means it is there only in a weaker form. The ticks are our reading, not a finding.</p>",
