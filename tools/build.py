@@ -53,7 +53,7 @@ def labels():
     for d in top:
         if d.get('number'): out[d['id']] = f"{d['number']:02d}"
         else: n += 1; out[d['id']] = f'{n:02d}'
-    for sec, p in (('developing', 'L'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P'), ('courageous', 'C'), ('politics', 'IP'), ('outrage', 'O')):
+    for sec, p in (('developing', 'L'), ('beyond', 'BG'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P'), ('courageous', 'C'), ('politics', 'IP'), ('outrage', 'O')):
         for i, d in enumerate([d for d in incidents if d['section'] == sec]): out[d['id']] = f'{p}{i + 1}'
     for d in incidents:  # standalone category entries carry their own short `label` (e.g. "Framing") instead of a number
         if d['id'] not in out and d.get('label'): out[d['id']] = d['label']
@@ -72,13 +72,13 @@ def labels():
     return out
 LABEL = labels()
 def _order_key(d):
-    sec = ['developing', 'main', 'closers', 'docket', 'hamas', 'propaganda', 'courageous', 'politics', 'outrage', 'framing'].index(d['section'])  # standalone category pages come last in the pager chain
+    sec = ['developing', 'main', 'closers', 'beyond', 'docket', 'hamas', 'propaganda', 'courageous', 'politics', 'outrage', 'framing'].index(d['section'])  # standalone category pages come last in the pager chain
     if d['section'] in ('main', 'closers'):  # numbered entries: walk them by their stable number (07, 07B, 08 …), whichever list they sit in
         return (1, LABEL[d['id']], 0)
     return (sec, '', incidents.index(d))
 ORDER = sorted(incidents, key=_order_key)
-SECTION_NAME = {'framing': 'Framing and coverage', 'developing': 'Developing situation', 'main': 'Incidents', 'closers': 'Closers', 'docket': 'The Docket', 'hamas': 'Hamas', 'propaganda': 'Propaganda desk', 'courageous': 'Courageous reporting', 'politics': 'Israeli Politics', 'outrage': 'Things that should cause outrage'}
-SECTION_ANCHOR = {'framing': '#sec-framing', 'developing': '#sec-developing', 'main': '#top', 'closers': '#sec-closers', 'docket': '#sec-docket', 'hamas': '#sec-hamas', 'propaganda': '#sec-propaganda', 'courageous': '#sec-courageous', 'politics': '#sec-israeli-politics', 'outrage': '#sec-outrage'}
+SECTION_NAME = {'beyond': 'Beyond Gaza', 'framing': 'Framing and coverage', 'developing': 'Developing situation', 'main': 'Incidents', 'closers': 'Closers', 'docket': 'The Docket', 'hamas': 'Hamas', 'propaganda': 'Propaganda desk', 'courageous': 'Courageous reporting', 'politics': 'Israeli Politics', 'outrage': 'Things that should cause outrage'}
+SECTION_ANCHOR = {'beyond': '#sec-beyond', 'framing': '#sec-framing', 'developing': '#sec-developing', 'main': '#top', 'closers': '#sec-closers', 'docket': '#sec-docket', 'hamas': '#sec-hamas', 'propaganda': '#sec-propaganda', 'courageous': '#sec-courageous', 'politics': '#sec-israeli-politics', 'outrage': '#sec-outrage'}
 
 def plain(s): return re.sub(r'<[^>]+>', '', s)
 def first_sentence(s):
@@ -277,6 +277,7 @@ def page(d, prev, nxt):
   <a class="brand" href="/" style="opacity:1">War Crimes Safari</a>
   <a href="/#top20">Top 20</a>
   <a href="/#sec-developing">Developing</a>
+  <a href="/#sec-beyond">Beyond Gaza</a>
   <a href="/#sec-closers">Closers</a>
   <a href="/#sec-docket">Docket</a>
   <a href="/#sec-hamas">Hamas</a>
