@@ -241,6 +241,11 @@
    "short": "Four Nepali peacekeepers, one Israeli shell",
    "line": "An Israeli shell killed four UN peacekeepers at a marked post in Syria. The army first said it fell short, then that it flew too far. It says there was no immediate threat.",
    "image": "/img/undof-position-12a-mount-hermon-google-maps-satellite-card.webp"
+  },
+  "gaza-airdrops": {
+   "short": "Airdrops over Gaza: food from the sky, and a photo opportunity",
+   "line": "Planes dropped food into Gaza while lorries waited at the crossings. All 11 RAF drops carried about as much as five or six lorries. Twelve people were reported drowned trying to reach one US drop, and by August 2025 Gaza’s media office counted 23 killed. Israel’s army said its own measures were meant partly to “refute the false claims of deliberate starvation”.",
+   "image": "https://assets.publishing.service.gov.uk/media/6601ba19a6c0f7bb15ef9289/s960_ACSSU-20240324-0045-Humanitarian_aid-0170.jpg"
   }
  },
  "israel": {
