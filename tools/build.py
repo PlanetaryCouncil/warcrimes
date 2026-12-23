@@ -199,7 +199,10 @@ def page(d, prev, nxt):
           'citation': [l['url'] for l in ordered] + ([d['wikipedia']] if d.get('wikipedia') else [])}
     fig = d.get('figure')
     # share (optional) is a social-preview image only; otherwise the poster doubles as the preview
-    og_src = d.get('share') or (fig and fig['src'])
+    # img/share/<id>.jpg (tools/share_cards.py) exists only where the page has no landscape picture of its own
+    auto = f'/img/share/{d["id"]}.jpg'
+    og_src = auto if (ROOT / auto[1:]).exists() else d.get('share') or (fig and fig['src'])
+    if not og_src: print(f'warning: no preview image for {d["id"]}: run /usr/bin/python3 tools/share_cards.py')
     og_image = (f'<meta property="og:image" content="{SITE}{og_src}">\n<meta name="twitter:card" content="summary_large_image">'
                 if og_src else '<meta name="twitter:card" content="summary">')
     # figure is the poster and social preview; figures (optional) adds more posters below it
@@ -325,7 +328,9 @@ def main():
         if path(d) != d['id']:  # keep the short URL working: redirect to the keyword URL
             old = ROOT / d['id']; old.mkdir(exist_ok=True)
             target = f'/{path(d)}/'
-            (old / 'index.html').write_text(f'<!doctype html><meta charset="utf-8"><title>War Crimes Safari — moved</title>'
+            # link previews are read from the short URL itself, so copy the page's og:/twitter: tags onto the redirect
+            og = ''.join(re.findall(r'<meta (?:property="og:|name="twitter:)[^>]*>', (out / 'index.html').read_text()))
+            (old / 'index.html').write_text(f'<!doctype html><meta charset="utf-8"><title>War Crimes Safari — moved</title>{og}'
                 f'<link rel="canonical" href="{SITE}{target}"><meta name="robots" content="noindex">'
                 f'<meta http-equiv="refresh" content="0; url={target}"><script>location.replace("{target}"+location.hash)</script>'
                 f'<a href="{target}">{e(plain(d["title"]))}</a>\n')

@@ -42,7 +42,7 @@ def card(d, eager=False):
     url = f'/{path(d)}/'
     media = f'<img src="{e(src)}" alt="" loading="{"eager" if eager else "lazy"}" decoding="async">' if src else ''
     return (f'<article class="hc{"" if src else " noimg"}" id="{e(d["id"])}">'
-            f'<div class="hc-media" data-n="{LABEL[d["id"]]}">{media}</div>'
+            f'<div class="hc-media{" hc-share" if (src or "").startswith("/img/share-") else ""}" data-n="{LABEL[d["id"]]}">{media}</div>'
             f'<h3><span class="num">{LABEL[d["id"]]}</span><a href="{url}">{e(c["short"])}</a></h3>'
             f'<p>{e(c["line"])}</p></article>')
 
