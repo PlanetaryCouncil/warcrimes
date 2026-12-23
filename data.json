@@ -3982,6 +3982,12 @@
           "source": "Washington Post",
           "headline": "Analysis | Gaza’s spiraling, unprecedented humanitarian catastrophe",
           "published": "2024-03-01"
+        },
+        {
+          "url": "https://www.theguardian.com/world/2024/feb/29/more-than-a-hundred-dead-after-israeli-troops-opened-fire-near-aid-trucks-say-gaza-officials",
+          "source": "The Guardian",
+          "headline": "112 dead in chaotic scenes as Israeli troops open fire near aid trucks, say Gaza officials",
+          "published": "2024-02-29"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/Flour_Massacre",
@@ -3998,7 +4004,8 @@
       "bullets": [
         "Over 100 killed and some 750 wounded around a flour convoy — people starving in line.",
         "CNN's forensic review found gunfire began before the army's own timeline says the crossing started.",
-        "Israel said victims were trampled; the hospitals counted gunshot wounds."
+        "Israel said victims were trampled; the hospitals counted gunshot wounds.",
+        "<b>Two days later</b> the US began dropping food from planes instead: <a href=\"/gaza-airdrops-photo-opportunity-humanitarian-theatre/\">airdrops over Gaza</a>."
       ],
       "figure": {
         "src": "/img/flour-massacre-it-wasnt-us-it-was-the-stampede.webp",
@@ -11754,6 +11761,359 @@
         }
       ],
       "share": "/img/share-paid-debaters-authentic-unscripted-gruba-level-3.jpg"
+    },
+    {
+      "id": "gaza-airdrops",
+      "slug": "gaza-airdrops-photo-opportunity-humanitarian-theatre",
+      "section": "propaganda",
+      "title": "Airdrops over Gaza: food from the sky, and a photo opportunity",
+      "date": "US drops from 2 Mar 2024 · RAF drops 25 Mar to 9 May 2024 · resumed 26 Jul 2025 · checked 23 Dec 2026",
+      "summary": "Countries including the US, UK and Jordan have parachuted food into Gaza while trucks waited at the land crossings. The food was real, but so were the deaths: twelve people were reported drowned trying to reach one US drop in March 2024, and by August 2025 Gaza’s media office counted 23 killed in airdrops. Aid agencies called the drops theatre. When Israel resumed them in July 2025, its army said its measures were meant partly to “refute the false claims of deliberate starvation”.",
+      "bullets": [
+        "<b>People died:</b> crushed by pallets when parachutes failed, or drowned swimming out to food that fell in the sea.",
+        "<b>It was tiny:</b> all 11 RAF drops together carried 110 tonnes, about as much as five or six lorries.",
+        "<b>Everyone knew:</b> the UK government told Parliament that the most effective way was “for Israel to open more land crossings”.",
+        "<b>It looked good:</b> the Israeli army itself linked its airdrops to answering the charge of starvation."
+      ],
+      "dossier": [
+        {
+          "id": "our-view",
+          "heading": "Our view",
+          "html": "<p style=\"margin:0.7rem 0\">People should not need airdrops. And nobody should die trying to reach one.</p><p style=\"margin:0.7rem 0\">We do not blame the hungry people who ran for the food, or the crews who dropped it. Some of it was eaten by people who had nothing else. Our question is about the governments: why drop food from a plane, next to a border with a road?</p>"
+        },
+        {
+          "id": "who-died",
+          "heading": "Killed by aid",
+          "html": "<p style=\"margin:0.7rem 0\">These are the cases we could source. The list is not complete.</p>",
+          "table": {
+            "cols": [
+              "When and where",
+              "What happened",
+              "Who says so"
+            ],
+            "rows": [
+              [
+                "8 March 2024<br>al-Shati camp",
+                "Five people killed when a parachute failed to open properly and a parcel fell on them.",
+                "Gaza’s Hamas-run health ministry and an eyewitness, to <a href=\"https://cbsnews.com/miami/news/gaza-airdrop-aid-israel-hamas-war-mishap-kills-palestinians\" target=\"_blank\" rel=\"noopener\">CBS News</a>. The US military said it was not a US drop. Several countries dropped aid that day."
+              ],
+              [
+                "25 March 2024<br>Beit Lahiya beach",
+                "Twelve people reported drowned while trying to reach food that fell in the sea. Local authorities said six more were trampled.",
+                "Palestinian health authorities, via <a href=\"https://www.theguardian.com/world/2024/mar/26/people-reported-drowned-off-a-gaza-beach-trying-to-reach-aid-drop\" target=\"_blank\" rel=\"noopener\">Reuters in the Guardian</a>; the six: <a href=\"https://ca.news.yahoo.com/palestinians-drown-trying-reach-gaza-055918272.html\" target=\"_blank\" rel=\"noopener\">Yahoo News</a>. The Pentagon said 3 of its 18 bundles had parachute failures and fell in the water, but could not confirm any deaths."
+              ],
+              [
+                "4 August 2025<br>al-Zawayda",
+                "A nurse, named as Adi Nahid Qaran, killed by a falling crate. The nurse had called the drops “humiliation disguised as aid”.",
+                "<a href=\"https://theintercept.com/2025/08/22/gaza-aid-airdrops/\" target=\"_blank\" rel=\"noopener\">The Intercept</a>"
+              ],
+              [
+                "9 August 2025<br>central Gaza",
+                "Muhannad Zakaria Eid, a boy of 14 or 15, crushed by a falling pallet.",
+                "His brother; footage verified by <a href=\"https://www.aljazeera.com/news/2025/8/9/israeli-forces-kill-aid-seekers-as-gaza-starvation-death-toll-rises\" target=\"_blank\" rel=\"noopener\">Al Jazeera</a> (15); <a href=\"https://www.nbcnews.com/world/middle-east/gaza-aid-drops-starvation-israel-hamas-war-invasion-rcna224029\" target=\"_blank\" rel=\"noopener\">NBC News</a> (14)."
+              ]
+            ],
+            "note": "Gaza’s Government Media Office, which is Hamas-run, said on 9 August 2025 that 23 people had been killed and 124 injured since October 2023. <a href=\"https://www.aa.com.tr/en/middle-east/palestinian-boy-killed-by-air-dropped-aid-box-in-central-gaza/3655145\" target=\"_blank\" rel=\"noopener\">Anadolu</a> describes these as people hit by falling boxes, so the drownings may not be included. We found no newer total and no independent count."
+          }
+        },
+        {
+          "id": "why-they-drowned",
+          "heading": "Why did twelve people drown trying to reach food?",
+          "html": "<p style=\"margin:0.7rem 0\">Three things came together on the beach at Beit Lahiya:</p><ul class=\"why\"><li><b>Hunger.</b> Aid agencies said only about a fifth of the supplies needed were getting into Gaza. People were eating weeds, and bread made from animal feed.</li><li><b>A target next to the sea.</b> The bundles were aimed at the shore. Three of the 18 had parachute failures and landed in the water.</li><li><b>No one on the ground.</b> A lorry comes with staff and a queue. A pallet comes with neither, so the fastest and strongest get there first.</li></ul><p style=\"margin:0.7rem 0\">“He swam to get food for his children and he was martyred,” a man on the beach said. (<a href=\"https://www.theguardian.com/world/2024/mar/26/people-reported-drowned-off-a-gaza-beach-trying-to-reach-aid-drop\" target=\"_blank\" rel=\"noopener\">The Guardian</a>)</p>"
+        },
+        {
+          "id": "two-days-later",
+          "heading": "Two days after the flour massacre",
+          "html": "<p style=\"margin:0.7rem 0\">On 29 February 2024 more than 100 people were killed around an aid convoy in Gaza City, where Israeli troops opened fire. (<a href=\"/flour-massacre/\" target=\"_blank\" rel=\"noopener\">Our page on the flour massacre</a>)</p><p style=\"margin:0.7rem 0\">President Biden announced US airdrops the next day. The first US planes dropped about 38,000 meals the day after that, for a population of more than two million. (<a href=\"https://www.pbs.org/newshour/world/about-38000-meals-airdropped-into-gaza-by-u-s-military-in-humanitarian-aid-operation\" target=\"_blank\" rel=\"noopener\">AP, via PBS NewsHour</a>)</p><p style=\"margin:0.7rem 0\">The road had become deadly, so the planes flew over it. The White House said the drops were “a supplement to, not a replacement for” lorries, and that is the point: the lorries were still the answer.</p>"
+        },
+        {
+          "id": "the-maths",
+          "heading": "How much food is that?",
+          "html": "<p style=\"margin:0.7rem 0\">The British figures are the easiest to check:</p>",
+          "table": {
+            "cols": [
+              "Measure",
+              "Figure",
+              "Source"
+            ],
+            "rows": [
+              [
+                "All 11 RAF drops, March to May 2024",
+                "110 tonnes",
+                "<a href=\"https://www.gov.uk/government/news/uk-forces-airdrop-100-tonnes-of-aid-for-gaza-civilians\" target=\"_blank\" rel=\"noopener\">UK government</a>"
+              ],
+              [
+                "Five lorries",
+                "about 100 tonnes",
+                "<a href=\"https://www.amnesty.org/en/latest/news/2024/03/gaza-airdrops-and-sea-routes-are-no-alternative-to-aid-delivery-by-land/\" target=\"_blank\" rel=\"noopener\">Joint NGO statement, via Amnesty</a>"
+              ],
+              [
+                "So the whole RAF operation was",
+                "five or six lorries",
+                "Our arithmetic"
+              ],
+              [
+                "Lorries a day the UN and partners brought in during the early 2025 ceasefire",
+                "500 to 600",
+                "<a href=\"https://www.unrwa.org/news-reports/official-statements/unrwa-commissioner-general-gaza-airdrops-are-least-100-times-more\" target=\"_blank\" rel=\"noopener\">UNRWA</a>"
+              ],
+              [
+                "So the whole RAF operation was",
+                "about 1% of one day",
+                "Our arithmetic"
+              ],
+              [
+                "Cost compared with lorries",
+                "“at least 100 times more”",
+                "<a href=\"https://www.unrwa.org/news-reports/official-statements/unrwa-commissioner-general-gaza-airdrops-are-least-100-times-more\" target=\"_blank\" rel=\"noopener\">UNRWA</a>"
+              ]
+            ],
+            "note": "UNRWA is a party to this argument: it wants its own lorries let in, and Israel accuses it of complicity with Hamas, which it denies. Lorry loads vary, so our totals are rough."
+          }
+        },
+        {
+          "id": "photo-opportunity",
+          "heading": "The photo opportunity",
+          "html": "<p style=\"margin:0.7rem 0\">A lorry at a checkpoint is a dull picture. A parachute over the sea is a beautiful one. These are the British government’s own photographs, from its own press releases:</p><div class=\"gallery\"><figure class=\"wide\"><img src=\"https://assets.publishing.service.gov.uk/media/663cf349ae748c43d379388a/s960_83EAG-20240509-045-0045.jpg\" alt=\"Four crew members in camouflage and helmets kneel on the open rear ramp of a military aircraft high above the Gaza coastline; one has an arm raised.\" loading=\"lazy\" width=\"960\" height=\"640\"><figcaption>The rear ramp of an RAF aircraft above Gaza’s coast. Published 9 May 2024 with the <a href=\"https://www.gov.uk/government/news/uk-forces-airdrop-100-tonnes-of-aid-for-gaza-civilians\" target=\"_blank\" rel=\"noopener\">“100 tonnes” announcement</a>. Crown copyright.</figcaption></figure><figure class=\"wide\"><img src=\"https://assets.publishing.service.gov.uk/media/6601ba19a6c0f7bb15ef9289/s960_ACSSU-20240324-0045-Humanitarian_aid-0170.jpg\" alt=\"A soldier in camouflage fixes a large sign with the Union Jack and the words ‘UK aid from the British people’ to a netted aid pallet inside an aircraft; another soldier looks on.\" loading=\"lazy\" width=\"960\" height=\"640\"><figcaption>The label goes on. Published with the <a href=\"https://www.gov.uk/government/news/uk-forces-airdrop-over-10-tonnes-of-food-supplies-to-civilians-in-gaza\" target=\"_blank\" rel=\"noopener\">first RAF drop</a>, March 2024. Crown copyright.</figcaption></figure></div><p style=\"margin:0.7rem 0\">The BBC’s Jeremy Bowen wrote that airdrops “look good on television”. (<a href=\"https://www.bbc.co.uk/news/articles/ckg4242pnjko\" target=\"_blank\" rel=\"noopener\">BBC News</a>) </p><p style=\"margin:0.7rem 0\">And one picture was not wanted. When reporters were first allowed on the flights in July 2025, they were told Israel did not want them to film out of the windows. Below was Gaza. At least one reporter on a later flight filmed without that restriction. (<a href=\"https://reutersinstitute.politics.ox.ac.uk/news/osint-aid-flights-and-trusted-contacts-how-journalists-are-covering-gazas-story-afar\" target=\"_blank\" rel=\"noopener\">Reuters Institute</a>)</p>"
+        },
+        {
+          "id": "whose-propaganda",
+          "heading": "Whose propaganda?",
+          "html": "<p style=\"margin:0.7rem 0\">In July 2025, as reports of starvation in Gaza grew, Israel allowed airdrops again and carried out its own. The army said its measures were:</p><blockquote>“aimed at improving the humanitarian response” and to “refute the false claims of deliberate starvation in the Gaza Strip”.<br><a href=\"https://www.cbsnews.com/news/israel-gaza-hamas-food-distribution-shooting-strikes\" target=\"_blank\" rel=\"noopener\">Israeli army statement, 26 July 2025, via CBS News</a></blockquote><p style=\"margin:0.7rem 0\">The army’s first drop was seven pallets.</p><p style=\"margin:0.7rem 0\">So we are not guessing about the purpose. Answering an accusation was part of the plan, and the army said so.</p><p style=\"margin:0.7rem 0\"><b>Israel’s side.</b> Israel says it does not limit aid and blames the UN for failing to distribute it. An Israeli official said “nothing replaces trucks”, but that airdrops can reach areas cut off by fighting. (<a href=\"https://www.jpost.com/israel-news/article-862787\" target=\"_blank\" rel=\"noopener\">The Jerusalem Post</a>)</p><p style=\"margin:0.7rem 0\"><b>What aid workers said:</b></p><ul class=\"why\"><li>“Theatre”: Save the Children (<a href=\"https://www.abc.net.au/news/2024-05-04/gaza-airdrop-the-wests-quagmire-parachuting-food-to-palestinians/103784820\" target=\"_blank\" rel=\"noopener\">ABC News, Australia</a>)</li><li>“Grotesque distraction”: aid agency leaders (<a href=\"https://www.bbc.co.uk/news/articles/cy08n8x6788o\" target=\"_blank\" rel=\"noopener\">BBC News</a>)</li><li>“A futile initiative that smacks of cynicism”: Doctors Without Borders (<a href=\"https://theintercept.com/2025/08/22/gaza-aid-airdrops/\" target=\"_blank\" rel=\"noopener\">The Intercept</a>)</li><li>A way for states to “create the illusion that they are doing enough”: joint NGO statement, March 2024 (<a href=\"https://www.amnesty.org/en/latest/news/2024/03/gaza-airdrops-and-sea-routes-are-no-alternative-to-aid-delivery-by-land/\" target=\"_blank\" rel=\"noopener\">Amnesty</a>)</li></ul><p style=\"margin:0.7rem 0\"><b>In fairness.</b> The drops were requested by Jordan, and were not an Israeli invention. Britain’s aid watchdog reported that they were seen as “an important signal of support” to people in Gaza, but also as a last resort, dangerous, and far too small. (<a href=\"https://icai.independent.gov.uk/html-version/uk-humanitarian-aid-to-gaza/\" target=\"_blank\" rel=\"noopener\">ICAI</a>) Something can feed a few people and still help a government look better than it is.</p>"
+        },
+        {
+          "id": "they-knew",
+          "heading": "The UK government knew",
+          "html": "<p style=\"margin:0.7rem 0\">These are answers to Parliament, on the record:</p>",
+          "table": {
+            "cols": [
+              "Answered",
+              "What the government said"
+            ],
+            "rows": [
+              [
+                "19 March 2024<br>before the first RAF drop",
+                "“The most effective way for aid to reach the people of Gaza is for Israel to open more land crossings.” (<a href=\"https://questions-statements.parliament.uk/written-questions/detail/2024-03-13/18371\" target=\"_blank\" rel=\"noopener\">18371</a>)"
+              ],
+              [
+                "2 May 2024",
+                "“Land routes remain the best way to get aid into Gaza at the scale needed.” (<a href=\"https://questions-statements.parliament.uk/written-questions/detail/2024-04-29/24081\" target=\"_blank\" rel=\"noopener\">24081</a>)"
+              ],
+              [
+                "21 May 2025",
+                "“Humanitarian aid should never be contingent on a ceasefire or used as a political tool.” (<a href=\"https://questions-statements.parliament.uk/written-questions/detail/2025-05-13/52088\" target=\"_blank\" rel=\"noopener\">52088</a>)"
+              ],
+              [
+                "4 June 2025",
+                "“All routes to deliver humanitarian aid into Gaza must be approved by the Government of Israel.” (<a href=\"https://questions-statements.parliament.uk/written-questions/detail/2025-05-21/54171\" target=\"_blank\" rel=\"noopener\">54171</a>)"
+              ],
+              [
+                "20 October 2025",
+                "Land routes are “the only viable and sustainable means of providing aid at scale”. (<a href=\"https://questions-statements.parliament.uk/written-questions/detail/2025-10-10/80959\" target=\"_blank\" rel=\"noopener\">80959</a>)"
+              ]
+            ],
+            "note": "The numbers are the official question numbers. In 2025 the UK bought up to £500,000 of aid, which was dropped by Jordan’s air force, not the RAF."
+          }
+        },
+        {
+          "id": "which-planes",
+          "heading": "Which planes dropped the aid?",
+          "html": "<p style=\"margin:0.7rem 0\">On 1 December 2026, at the Defence Investment Summit, Defence Secretary Wes Streeting said:</p><blockquote>“As for the so-called activists who damage the RAF planes that drop aid into Gaza, or vandalise the homes of defence staff whose companies are arming the fight for freedom and democracy in Ukraine, they are not on the side of peace and justice. They are Putin’s useful idiots.”<br><a href=\"https://www.middleeasteye.net/news/uks-wes-streeting-falsely-says-raf-planes-damaged-activists-dropped-aid-gaza\" target=\"_blank\" rel=\"noopener\">As reported by Middle East Eye</a></blockquote><p style=\"margin:0.7rem 0\">Here is the public record on the planes:</p>",
+          "table": {
+            "cols": [
+              "Question",
+              "What the record says",
+              "Source"
+            ],
+            "rows": [
+              [
+                "Which RAF planes dropped aid into Gaza?",
+                "The A400M",
+                "<a href=\"https://www.gov.uk/government/news/uk-forces-airdrop-100-tonnes-of-aid-for-gaza-civilians\" target=\"_blank\" rel=\"noopener\">UK government, 9 May 2024</a>"
+              ],
+              [
+                "Which planes were damaged at RAF Brize Norton in June 2025?",
+                "Two Voyagers, used for refuelling and transport",
+                "<a href=\"https://www.aljazeera.com/news/2026/1/16/five-pro-palestinian-activists-plead-not-guilty-over-uk-air-base-break-in\" target=\"_blank\" rel=\"noopener\">Al Jazeera</a>"
+              ],
+              [
+                "Are Voyagers known to have dropped aid into Gaza?",
+                "No. Other planes based there did, but not these two.",
+                "<a href=\"https://www.middleeasteye.net/news/uks-wes-streeting-falsely-says-raf-planes-damaged-activists-dropped-aid-gaza\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a>"
+              ],
+              [
+                "What did the ministry say when asked for evidence?",
+                "That the RAF “has dropped aid into Gaza”. It did not say these planes had.",
+                "<a href=\"https://www.middleeasteye.net/opinion/uk-defence-secretary-must-urgently-retract-dubious-statements-palestine-activists\" target=\"_blank\" rel=\"noopener\">Middle East Eye, opinion</a>"
+              ]
+            ],
+            "note": "So, on the published record, the minister’s statement does not match the planes. We cannot say whether the minister knew that. If the ministry has evidence that these Voyagers dropped aid, we will publish it here. Five people charged over the damage have pleaded not guilty, and their trial is due to begin in January 2027. This page takes no view on that case."
+          }
+        },
+        {
+          "id": "ministers-and-trials",
+          "heading": "Ministers talking about people who are awaiting trial",
+          "html": "<p style=\"margin:0.7rem 0\">It was the second time in 16 months. On 17 August 2025 Yvette Cooper, then Home Secretary, wrote a newspaper column about Palestine Action while six people were awaiting trial in a different case. Prosecutors had warned that it could prejudice the trial. The judge, Mr Justice Johnson, said it was to be taken that she had been told so, “and that she went ahead anyway”. He also ruled that a fair trial was still possible, and that the government’s decision to ban the group needed public justification. (<a href=\"https://www.theguardian.com/uk-news/2026/may/17/yvette-cooper-palestine-action-article-despite-cps-warning-trial\" target=\"_blank\" rel=\"noopener\">The Guardian</a>)</p><p style=\"margin:0.7rem 0\">A second <a href=\"https://www.whatdotheyknow.com/request/vetting_of_ministers_articles_an\" target=\"_blank\" rel=\"noopener\">Freedom of Information request</a>, sent to the Cabinet Office on 5 December 2026, asks what rules apply when ministers speak or write about active criminal cases, who checks the facts, and what happens when a minister is warned and goes ahead. A reply is normally due by 7 January 2027. It does not ask the Cabinet Office to decide whether any minister broke the law or the Ministerial Code.</p>"
+        },
+        {
+          "id": "foi",
+          "heading": "“Useful idiots”: the question to the Ministry of Defence",
+          "html": "<p style=\"margin:0.7rem 0\">The ministry defended the “useful idiots” speech by pointing to the airdrops: the RAF “has dropped aid into Gaza to alleviate the suffering of the Palestinian people”. (<a href=\"https://www.middleeasteye.net/opinion/uk-defence-secretary-must-urgently-retract-dubious-statements-palestine-activists\" target=\"_blank\" rel=\"noopener\">Middle East Eye, opinion</a>)</p><p style=\"margin:0.7rem 0\">A useful idiot is someone who serves another government’s propaganda without meaning to. So here is a fair question: did anyone at the ministry check whether the airdrops did that for Israel?</p><p style=\"margin:0.7rem 0\">A <a href=\"https://www.whatdotheyknow.com/request/humanitarian_airdrops_in_gaza_co\" target=\"_blank\" rel=\"noopener\">Freedom of Information request</a> sent on 10 December 2026 asks for the records on:</p><ul class=\"why\"><li>whether the airdrops worked, and what they cost;</li><li>whether anyone considered that they could be seen as “humanitarian theatre”, or could ease the pressure on Israel to open the roads;</li><li>what ministers and press officers were told to say about them.</li></ul><p style=\"margin:0.7rem 0\"><b>Status on 23 December 2026:</b> waiting. A reply is normally due by 13 January 2027. The request does not claim that anyone meant to help Israeli propaganda, and nor do we.</p>"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.theguardian.com/world/2024/mar/26/people-reported-drowned-off-a-gaza-beach-trying-to-reach-aid-drop",
+          "source": "The Guardian (Reuters)",
+          "headline": "Twelve people reported drowned off a Gaza beach trying to reach aid drop",
+          "published": "2024-03-26"
+        },
+        {
+          "url": "https://cbsnews.com/miami/news/gaza-airdrop-aid-israel-hamas-war-mishap-kills-palestinians",
+          "source": "CBS News",
+          "headline": "5 people killed in Gaza as aid package parachute fails to deploy, officials and witness say",
+          "published": "2024-03-08"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/world/about-38000-meals-airdropped-into-gaza-by-u-s-military-in-humanitarian-aid-operation",
+          "source": "PBS NewsHour (AP)",
+          "headline": "About 38,000 meals airdropped into Gaza by U.S. military in humanitarian aid operation",
+          "published": "2024-03-02"
+        },
+        {
+          "url": "https://www.amnesty.org/en/latest/news/2024/03/gaza-airdrops-and-sea-routes-are-no-alternative-to-aid-delivery-by-land/",
+          "source": "Amnesty International (joint statement)",
+          "headline": "Gaza: Airdrops and sea routes are no alternative to aid delivery by land",
+          "published": "2024-03-13"
+        },
+        {
+          "url": "https://ca.news.yahoo.com/palestinians-drown-trying-reach-gaza-055918272.html",
+          "source": "Yahoo News",
+          "headline": "Palestinians drown trying to reach Gaza aid air-dropped by US into sea",
+          "published": ""
+        },
+        {
+          "url": "https://www.gov.uk/government/news/uk-forces-airdrop-over-10-tonnes-of-food-supplies-to-civilians-in-gaza",
+          "source": "UK government",
+          "headline": "UK Forces airdrop over 10 tonnes of food supplies to civilians in Gaza",
+          "published": "2024-03-26"
+        },
+        {
+          "url": "https://www.abc.net.au/news/2024-05-04/gaza-airdrop-the-wests-quagmire-parachuting-food-to-palestinians/103784820",
+          "source": "ABC News (Australia)",
+          "headline": "A tin of sardines falls from the sky",
+          "published": "2024-05-04"
+        },
+        {
+          "url": "https://www.gov.uk/government/news/uk-forces-airdrop-100-tonnes-of-aid-for-gaza-civilians",
+          "source": "UK government",
+          "headline": "UK forces airdrop 100 tonnes of aid for Gaza civilians",
+          "published": "2024-05-09"
+        },
+        {
+          "url": "https://icai.independent.gov.uk/html-version/uk-humanitarian-aid-to-gaza/",
+          "source": "Independent Commission for Aid Impact",
+          "headline": "UK humanitarian aid to Gaza",
+          "published": "2024-05-21"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/ckg4242pnjko",
+          "source": "BBC News",
+          "headline": "Air dropping Gaza aid is an act of desperation that won’t end hunger",
+          "published": "2025-07-26"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/israel-gaza-hamas-food-distribution-shooting-strikes",
+          "source": "CBS News",
+          "headline": "Israeli military says it has begun airdrops of aid into Gaza amid increased starvation deaths",
+          "published": "2025-07-26"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cy08n8x6788o",
+          "source": "BBC News",
+          "headline": "Gaza air drops 'a grotesque distraction', aid agencies warn",
+          "published": "2025-07-27"
+        },
+        {
+          "url": "https://www.jpost.com/israel-news/article-862787",
+          "source": "The Jerusalem Post",
+          "headline": "Israeli official details Gaza humanitarian operation",
+          "published": "2025-07-31"
+        },
+        {
+          "url": "https://www.unrwa.org/news-reports/official-statements/unrwa-commissioner-general-gaza-airdrops-are-least-100-times-more",
+          "source": "UNRWA",
+          "headline": "UNRWA Commissioner-General on Gaza: Airdrops are at least 100 times more costly than trucks",
+          "published": "2025-08-01"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2025/8/9/israeli-forces-kill-aid-seekers-as-gaza-starvation-death-toll-rises",
+          "source": "Al Jazeera",
+          "headline": "Palestinian boy killed in Gaza aid drop as starvation toll rises to 217",
+          "published": "2025-08-09"
+        },
+        {
+          "url": "https://www.aa.com.tr/en/middle-east/palestinian-boy-killed-by-air-dropped-aid-box-in-central-gaza/3655145",
+          "source": "Anadolu Agency",
+          "headline": "Palestinian boy killed by air-dropped aid box in central Gaza",
+          "published": "2025-08-09"
+        },
+        {
+          "url": "https://www.nbcnews.com/world/middle-east/gaza-aid-drops-starvation-israel-hamas-war-invasion-rcna224029",
+          "source": "NBC News",
+          "headline": "Countries turn to aid drops over Gaza, criticized as dangerous, as starvation mounts under Israel offensive",
+          "published": "2025-08-09"
+        },
+        {
+          "url": "https://reutersinstitute.politics.ox.ac.uk/news/osint-aid-flights-and-trusted-contacts-how-journalists-are-covering-gazas-story-afar",
+          "source": "Reuters Institute",
+          "headline": "OSINT, aid flights and trusted contacts: how journalists are covering Gaza’s story from afar",
+          "published": ""
+        },
+        {
+          "url": "https://theintercept.com/2025/08/22/gaza-aid-airdrops/",
+          "source": "The Intercept",
+          "headline": "Airdropped Aid Is Crushing Starving People in Gaza",
+          "published": "2025-08-22"
+        },
+        {
+          "url": "https://www.middleeasteye.net/opinion/uk-defence-secretary-must-urgently-retract-dubious-statements-palestine-activists",
+          "source": "Middle East Eye (opinion)",
+          "headline": "UK defence secretary must urgently retract dubious statements on Palestine activists",
+          "published": "2026-12-04"
+        },
+        {
+          "url": "https://www.middleeasteye.net/news/uks-wes-streeting-falsely-says-raf-planes-damaged-activists-dropped-aid-gaza",
+          "source": "Middle East Eye",
+          "headline": "UK: Wes Streeting falsely says planes damaged by Palestine activists dropped aid into Gaza",
+          "published": ""
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/1/16/five-pro-palestinian-activists-plead-not-guilty-over-uk-air-base-break-in",
+          "source": "Al Jazeera",
+          "headline": "Five pro-Palestinian activists plead not guilty over UK air base break-in",
+          "published": "2026-01-16"
+        },
+        {
+          "url": "https://www.theguardian.com/uk-news/2026/may/17/yvette-cooper-palestine-action-article-despite-cps-warning-trial",
+          "source": "The Guardian",
+          "headline": "Yvette Cooper wrote Palestine Action article despite CPS warning it could affect trial",
+          "published": "2026-05-17"
+        },
+        {
+          "url": "https://www.whatdotheyknow.com/request/vetting_of_ministers_articles_an",
+          "source": "WhatDoTheyKnow",
+          "headline": "Vetting of ministers' articles and speeches that refer to active criminal trials",
+          "published": "2026-12-05"
+        },
+        {
+          "url": "https://www.whatdotheyknow.com/request/humanitarian_airdrops_in_gaza_co",
+          "source": "WhatDoTheyKnow",
+          "headline": "Humanitarian airdrops in Gaza: cost-benefit analysis and risks of being perceived as \"useful idiots\"",
+          "published": "2026-12-10"
+        }
+      ],
+      "verify": "Death tolls come from Gaza’s authorities, relatives and witnesses and are attributed in the text; the US military disputed responsibility for the 8 March 2024 deaths and could not confirm those of 25 March. The UK’s parliamentary answers were read on Parliament’s own database."
     },
     {
       "id": "naza-propaganda",
