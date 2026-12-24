@@ -1554,7 +1554,7 @@
       "number": 1,
       "title": "Killing of Hind Rajab, her family, and two paramedics in Gaza City",
       "date": "29 Jan 2024 (bodies recovered 10 Feb 2024)",
-      "summary": "Six-year-old Hind Rajab was killed on 29 January 2024 along with six family members when, according to the Palestine Red Crescent Society and subsequent investigations, Israeli tank fire struck the car in which they were fleeing Gaza City's Tal al-Hawa neighborhood; two Red Crescent paramedics dispatched to rescue her after she spent hours on the phone with emergency dispatchers were also killed when their ambulance was struck. Investigations by Forensic Architecture, The Washington Post, and Sky News concluded that Israeli tanks were present at the scene and that one likely fired 335 rounds into the car from close range, contradicting the Israeli military's initial claim that its forces were not in the area.",
+      "summary": "Six-year-old Hind Rajab was killed on 29 January 2024 along with six family members when, according to the Palestine Red Crescent Society and subsequent investigations, Israeli tank fire struck the car in which they were fleeing Gaza City's Tal al-Hawa neighborhood; two Red Crescent paramedics dispatched to rescue her after she spent hours on the phone with emergency dispatchers were also killed when their ambulance was struck. Investigations by Forensic Architecture, The Washington Post, and Sky News concluded that Israeli tanks were present at the scene and that one likely fired 335 rounds into the car from close range, contradicting the Israeli military's initial claim that its forces were not in the area. On 19 August 2026 the Israeli military admitted for the first time that its troops had fired at the car and ordered a Military Police criminal investigation, citing alleged failures in coordinating the ambulance’s movement.",
       "links": [
         {
           "url": "https://forensic-architecture.org/investigation/the-killing-of-hind-rajab",
@@ -1564,7 +1564,9 @@
         },
         {
           "url": "https://www.washingtonpost.com/world/interactive/2024/hind-rajab-israel-gaza-killing-timeline/",
-          "source": "The Washington Post"
+          "source": "The Washington Post",
+          "headline": "Palestinian paramedics said Israel gave them safe passage to save a 6-year-old girl in Gaza. They were all killed.",
+          "published": "2024-04-16"
         },
         {
           "url": "https://www.aljazeera.com/news/2024/6/23/israeli-tank-fired-at-hind-rajab-family-car-from-metres-away-investigation",
@@ -1619,6 +1621,89 @@
           "source": "The Guardian",
           "headline": "Cousin of Hind Rajab, 5, haunted by her last call after family car shot at in Gaza",
           "published": "2024-02-11"
+        },
+        {
+          "url": "https://www.earshot.ngo/investigations/the-killing-of-layan-hamada-and-hind-rajab",
+          "source": "Earshot",
+          "headline": "The killing of Layan Hamada and Hind Rajab"
+        },
+        {
+          "url": "https://news.sky.com/story/im-so-scared-please-come-heartbreaking-final-moments-of-girl-5-killed-in-gaza-13229813",
+          "source": "Sky News",
+          "headline": "'I'm so scared, please come': Heartbreaking final moments of girl, 5, killed in Gaza",
+          "published": "2024-10-08"
+        },
+        {
+          "url": "https://docs.un.org/en/A/79/232",
+          "source": "UN Commission of Inquiry",
+          "headline": "Report of the Independent International Commission of Inquiry on the Occupied Palestinian Territory, including East Jerusalem, and Israel (A/79/232)",
+          "published": "2024-09-11"
+        },
+        {
+          "url": "https://www.ohchr.org/en/press-releases/2024/10/un-commission-finds-war-crimes-and-crimes-against-humanity-israeli-attacks",
+          "source": "UN OHCHR",
+          "headline": "UN Commission finds war crimes and crimes against humanity in Israeli attacks on Gaza health facilities and treatment of detainees, hostages",
+          "published": "2024-10-10"
+        },
+        {
+          "url": "https://www.hindrajabfoundation.org/posts/her-name-was-hind-her-foundation-takes-24-israeli-soldiers-and-commanders-to-the-icc-for-her-murder",
+          "source": "Hind Rajab Foundation",
+          "headline": "Her Name Was Hind: Her Foundation Takes 24 Israeli Soldiers and Commanders to the ICC for Her Murder",
+          "published": "2025-10-21"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2025/10/21/new-al-jazeera-documentary-reveals-evidence-in-hind-rajab-familys-killing",
+          "source": "Al Jazeera",
+          "headline": "Al Jazeera documentary reveals new evidence in Hind Rajab family’s killing",
+          "published": "2025-10-21"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/3/23/substantial-evidence-of-double-tap-strike-in-killing-of-gazas-hind-rajab",
+          "source": "Al Jazeera",
+          "headline": "‘Substantial evidence’ of double-tap strike in killing of Gaza’s Hind Rajab",
+          "published": "2026-03-23"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/crl7yjlpx2po",
+          "source": "BBC",
+          "headline": "Israel confirms soldiers fired at car in which Hind Rajab was killed and opens criminal investigation",
+          "published": "2026-08-19"
+        },
+        {
+          "url": "https://www.cnn.com/2026/08/19/middleeast/israel-military-idf-hind-rajab-firing-intl",
+          "source": "CNN",
+          "headline": "Israeli military admits for first time to firing on car carrying 5-year-old Hind Rajab as it opens criminal probe",
+          "published": "2026-08-19"
+        },
+        {
+          "url": "https://apnews.com/article/israel-military-hind-rajab-gaza-parademics-investigations-c0a733a3ac78660b474e5bdb47154f8b",
+          "source": "AP",
+          "headline": "Israeli military launches criminal probes into killings of Hind Rajab and Palestinian paramedics",
+          "published": "2026-08-19"
+        },
+        {
+          "url": "https://www.timesofisrael.com/idf-closes-gaza-probe-of-world-central-kitchen-deaths-inquiry-into-killing-of-hind-rajab-ongoing/",
+          "source": "The Times of Israel",
+          "headline": "IDF to open criminal inquiry into Gaza’s Hind Rajab case, closes probe of World Central Kitchen deaths",
+          "published": "2026-08-19"
+        },
+        {
+          "url": "https://www.thenationalnews.com/news/mena/2026/08/20/hind-rajab-first-responder-says-investigations-must-encompass-all-violations-by-israel/",
+          "source": "The National",
+          "headline": "Israeli investigation into Hind Rajab's killing is two years too late, says mother",
+          "published": "2026-08-20"
+        },
+        {
+          "url": "https://www.aa.com.tr/en/middle-east/hind-rajab-s-grandmother-rejects-israeli-military-investigation-into-her-killing/4032254",
+          "source": "Anadolu Agency",
+          "headline": "Hind Rajab’s grandmother rejects Israeli military investigation into her killing",
+          "published": "2026-08-20"
+        },
+        {
+          "url": "https://www.nbcnews.com/world/israel/hind-rajab-killing-gaza-israel-military-investigation-mother-justice-rcna593554",
+          "source": "NBC News",
+          "headline": "Hind Rajab’s mother dismisses Israeli ‘whitewash’ with criminal probe of her 5-year-old’s killing",
+          "published": "2026-08-21"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/Killing_of_Hind_Rajab",
@@ -1636,6 +1721,13 @@
         "335 bullets fired into a car carrying children, from metres away — Forensic Architecture's count.",
         "Six years old, hours on the phone with rescuers: “Come take me. I'm so scared.”",
         "The two paramedics sent to save her were killed too — their ambulance struck on arrival."
+      ],
+      "dossier": [
+        {
+          "heading": "Going deeper: forensic, UN, legal and investigative sources",
+          "id": "going-deeper",
+          "html": "<p>The record below lists every source. This section sets out what the main forensic, UN, legal and investigative sources found: Forensic Architecture and Earshot (June 2024), The Washington Post (April 2024), Sky News (October 2024), the UN experts and the UN Commission of Inquiry (2024), the Hind Rajab Foundation’s ICC filing (October 2025), Avaaz’s “double-tap” analysis (March 2026), and the Israeli army’s change of position in August 2026.</p>\n\n<h3>Forensic Architecture, with Earshot and Al Jazeera’s Fault Lines (21 June 2024)</h3>\n<ul>\n<li><a href=\"https://forensic-architecture.org/investigation/the-killing-of-hind-rajab\" target=\"_blank\" rel=\"noopener\">Forensic Architecture</a> mapped <b>335 bullet holes</b> on the body of the family’s Kia Picanto in a 3D model; “most entries were located on the right side of the vehicle”. Satellite images from Planet Labs from 3:31pm on 29 January 2024 show “many Israeli military vehicles — their shape and size consistent with that of Israeli Merkava tanks” at the intersection north of the family home.</li>\n<li>On the ambulance, Forensic Architecture recorded an exit hole of about 23 × 26 cm in the left rear door and a sabot from a 120mm M830A1 tank round found near the vehicle. It concluded the ambulance “was likely hit by ammunition from an Israeli tank”, fired from a direction consistent with where Israeli tanks appear in satellite imagery from 29 January to 8 February.</li>\n<li>It also found signs the Kia had been pushed from the right-side front bumper and that the windshield’s depression suggested it “was run over by a vehicle such as a bulldozer”.</li>\n</ul>\n\n<h3>Earshot: the audio of Layan Hamada’s last call</h3>\n<ul>\n<li><a href=\"https://www.earshot.ngo/investigations/the-killing-of-layan-hamada-and-hind-rajab\" target=\"_blank\" rel=\"noopener\">Earshot</a> analysed the Palestine Red Crescent recording of the call from Hind’s 15-year-old cousin Layan Hamada. In her final moments, “a total of 64 gunshots can be heard, fired in just 6 seconds”, at 750–900 rounds per minute. Earshot says this exceeds what an AK-type rifle can fire and is consistent with Israeli army weapons such as the M4 or the FN MAG machine gun on a Merkava tank.</li>\n<li>The gap between the supersonic crack of each bullet and the later muzzle blast could be separated for 12 of the 64 shots, ranging from 24 to 40 milliseconds. Earshot puts the shooter at <b>13–23 metres</b> from the car, and concludes it is “highly likely” Layan was shot by the Israeli army at close range.</li>\n<li>Combining that distance with the alignment of entry and exit holes, Forensic Architecture concluded that from the most likely tank position “the shooter would have had a clear view of the car and its passengers”, including the two children.</li>\n</ul>\n\n<h3>The Washington Post visual forensics investigation (16 April 2024)</h3>\n<ul>\n<li><a href=\"https://www.washingtonpost.com/world/interactive/2024/hind-rajab-israel-gaza-killing-timeline/\" target=\"_blank\" rel=\"noopener\">The Washington Post</a> found that “Israeli armored vehicles were present in the area that afternoon”. A Planet Labs image at 3:31pm shows at least four Israeli armored vehicles about 300 metres up the road from the car, and more than a dozen others within a quarter-mile.</li>\n<li>An acoustic analyst consulted by the Post found the rate of fire faster than an AK-pattern rifle and “more akin to weapons commonly issued to Israeli forces”. Six munitions experts said the ambulance’s destruction was “consistent with the use of a round fired by Israeli tanks”, though some cautioned that a tank round was “just one possibility”.</li>\n<li>The Post reviewed the route map the ambulance crew was given: permission arrived at 5:40pm as a route map from COGAT, the Israeli defence ministry body that coordinates passage for medical vehicles. COGAT’s Elad Goren told the Post the agency “coordinated everything … including the ambulance that wanted to go and find Hind”. The IDF denied that any coordination had taken place.</li>\n</ul>\n\n<h3>Sky News (8 October 2024)</h3>\n<ul>\n<li><a href=\"https://news.sky.com/story/im-so-scared-please-come-heartbreaking-final-moments-of-girl-5-killed-in-gaza-13229813\" target=\"_blank\" rel=\"noopener\">Sky News</a> examined satellite imagery from 29 January showing “at least 15 military vehicles in the Tel al Hawa neighbourhood”, the closest “just 300m away”. One image was taken at 4:31pm, just over an hour before the Red Crescent says it received approval to send an ambulance.</li>\n<li>Amael Kotlarski of the defence intelligence firm Janes said the ambulance damage showed it was hit with a “large calibre weapon”.</li>\n<li>On 10 February 2024, the day the bodies were found, the IDF published a press release saying that “over the last two weeks” it had conducted raids with forces operating in the Shati and Tel al-Hawa neighbourhoods; the release was later deleted from the IDF website. Sky geolocated videos embedded in it showing the 401st Brigade, Shayetet 13 and the 52nd Battalion operating less than 650m from the car, though it noted the footage’s filming date was unclear.</li>\n</ul>\n\n<h3>United Nations: experts’ statement and Commission of Inquiry</h3>\n<ul>\n<li><a href=\"https://www.ohchr.org/en/press-releases/2024/07/gaza-killing-hind-rajab-and-her-family-war-crime-too-many-warn-experts\" target=\"_blank\" rel=\"noopener\">UN independent experts</a>, 19 July 2024: the killings “may amount to a war crime”. They denounced “Israeli claims that its troops were not in the area at the time as ‘unacceptable’”, and said the absence of proper investigation “may in itself amount to a violation of the right to life”.</li>\n<li>The UN Independent International Commission of Inquiry’s report to the General Assembly, <b><a href=\"https://docs.un.org/en/A/79/232\" target=\"_blank\" rel=\"noopener\">A/79/232</a></b> (dated 11 September 2024, presented in October 2024), paragraph 95: the Commission “concludes on reasonable grounds that the 162 Division of the Israeli security forces was operating in the area and is responsible for killing the family of seven, as well as for shelling the ambulance, killing the two paramedics who were inside. Those actions constitute the war crimes of wilful killing and an attack against civilian objects.” The <a href=\"https://www.ohchr.org/en/press-releases/2024/10/un-commission-finds-war-crimes-and-crimes-against-humanity-israeli-attacks\" target=\"_blank\" rel=\"noopener\">Commission’s press release of 10 October 2024</a> and the <a href=\"https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/coiopt/statements/COI-OPTEJI-Statement-GA79.pdf\" target=\"_blank\" rel=\"noopener\">Chair’s statement to the General Assembly of 30 October 2024</a> repeat the finding.</li>\n</ul>\n\n<h3>Hind Rajab Foundation and Al Jazeera: “Tip of the Iceberg” and the ICC filing (October 2025)</h3>\n<ul>\n<li>Al Jazeera Arabic’s documentary <i>Tip of the Iceberg</i>, made with the Hind Rajab Foundation (HRF), aired on 20 October 2025. <a href=\"https://www.aljazeera.com/news/2025/10/21/new-al-jazeera-documentary-reveals-evidence-in-hind-rajab-familys-killing\" target=\"_blank\" rel=\"noopener\">Al Jazeera English reported on 21 October 2025</a> that it identified the “Vampire Empire” company, under Major Sean Glass, within the 52nd Armoured Battalion of the 401st Armoured Brigade, as the unit HRF says was directly responsible.</li>\n<li>On 21 October 2025, <a href=\"https://www.hindrajabfoundation.org/posts/her-name-was-hind-her-foundation-takes-24-israeli-soldiers-and-commanders-to-the-icc-for-her-murder\" target=\"_blank\" rel=\"noopener\">HRF said</a> it had submitted a 120-page Article 15 filing to the International Criminal Court naming <b>24 Israeli soldiers and commanders</b>: Colonel Beni Aharon (401st Armoured Brigade), Lieutenant Colonel Daniel Ella (52nd Armoured Battalion), Major Sean Glass (Vampire Empire company) and tank crew members of that company. HRF said the documentary had publicly named the commanders and crew member Itay Cukierkopf, and that the other names were submitted confidentially and would be made public as national complaints were filed. <a href=\"https://www.middleeasteye.net/news/dozens-israeli-soldiers-identified-icc-complaint-killing-hind-rajab\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a> reported the same day that HRF already had a case pending in Argentina against Cukierkopf.</li>\n<li>These identifications are HRF’s allegations, supported by Al Jazeera’s reporting; they have not been tested in court. They sit alongside, and name a different level of command from, the UN Commission’s attribution to the 162nd Division.</li>\n</ul>\n\n<h3>Avaaz: “substantial evidence” of a double-tap strike (23 March 2026)</h3>\n<ul>\n<li><a href=\"https://www.aljazeera.com/news/2026/3/23/substantial-evidence-of-double-tap-strike-in-killing-of-gazas-hind-rajab\" target=\"_blank\" rel=\"noopener\">Al Jazeera</a> reported a brief by the campaign group Avaaz, shared exclusively with it, which reconstructs the coordination and timing of the approved ambulance mission and finds “substantial evidence of a deliberate ‘double-tap’ tactic”. Avaaz notes that about three hours passed between the shooting of the family car and the attack on the ambulance, and says it documented over 40 human rights violations. It urged the ICC to act.</li>\n<li>A caveat in the same article: Professor James Sweeney of Lancaster University said the second strike in a double-tap is usually within minutes, and that this “could” be seen “as a form of double-tap, but it is not my normal understanding of it”, while adding that this did not change his view that these were war crimes. The Israeli military did not respond to Al Jazeera’s request for comment.</li>\n</ul>\n\n<h3>The Israeli army’s account: from denial to admission</h3>\n<div class=\"tw\"><table class=\"facts\"><thead><tr><th>Date</th><th>What the Israeli army said</th></tr></thead><tbody>\n<tr><td>February 2024</td><td>After a “preliminary investigation”, troops “were not present near the vehicle or within firing range” of the car, and so there was “no need for individual coordination of the movement of the ambulance” (<a href=\"https://www.timesofisrael.com/idf-says-probe-indicates-no-troops-were-in-area-where-6-year-old-gazan-girl-was-killed/\" target=\"_blank\" rel=\"noopener\">Times of Israel, 25 February 2024</a>; <a href=\"https://news.sky.com/story/im-so-scared-please-come-heartbreaking-final-moments-of-girl-5-killed-in-gaza-13229813\" target=\"_blank\" rel=\"noopener\">Sky News</a>).</td></tr>\n<tr><td>19 August 2026</td><td>The IDF said its findings “indicate that IDF troops fired at a vehicle” that was “travelling contrary to the advanced notice” published to residents (<a href=\"https://www.bbc.com/news/articles/crl7yjlpx2po\" target=\"_blank\" rel=\"noopener\">BBC</a>); the Times of Israel renders this as “traveling in the opposite direction to an evacuation route” (<a href=\"https://www.timesofisrael.com/idf-closes-gaza-probe-of-world-central-kitchen-deaths-inquiry-into-killing-of-hind-rajab-ongoing/\" target=\"_blank\" rel=\"noopener\">Times of Israel</a>). It ordered a criminal investigation by the Military Police Criminal Investigation Division “due to alleged failures in the co-ordination of the movement of the Palestine Red Crescent ambulance” (<a href=\"https://www.bbc.com/news/articles/crl7yjlpx2po\" target=\"_blank\" rel=\"noopener\">BBC</a>). <a href=\"https://apnews.com/article/israel-military-hind-rajab-gaza-parademics-investigations-c0a733a3ac78660b474e5bdb47154f8b\" target=\"_blank\" rel=\"noopener\">AP</a> reported that the military also admitted troops had fired toward the ambulance, killing the two medics.</td></tr>\n</tbody></table></div>\n<p>Reactions to the August 2026 announcement:</p>\n<ul>\n<li><b>Hind’s mother, Wissam Hamada</b>, called the investigation a “long-overdue step” but said “justice has not yet begun”, and asked for “an independent, transparent investigation and genuine accountability” (<a href=\"https://www.cnn.com/2026/08/19/middleeast/israel-military-idf-hind-rajab-firing-intl\" target=\"_blank\" rel=\"noopener\">CNN</a>). She told <a href=\"https://www.thenationalnews.com/news/mena/2026/08/20/hind-rajab-first-responder-says-investigations-must-encompass-all-violations-by-israel/\" target=\"_blank\" rel=\"noopener\">The National</a> that “opening an investigation is not justice” and called it a farce, and told <a href=\"https://www.nbcnews.com/world/israel/hind-rajab-killing-gaza-israel-military-investigation-mother-justice-rcna593554\" target=\"_blank\" rel=\"noopener\">NBC News</a> she saw it as an attempt at a “whitewash”.</li>\n<li><b>Hind’s grandmother</b> said the family has no confidence in Israeli investigations and demanded an independent international investigation (<a href=\"https://www.aa.com.tr/en/middle-east/hind-rajab-s-grandmother-rejects-israeli-military-investigation-into-her-killing/4032254\" target=\"_blank\" rel=\"noopener\">Anadolu Agency</a>; <a href=\"https://apnews.com/article/israel-military-hind-rajab-gaza-parademics-investigations-c0a733a3ac78660b474e5bdb47154f8b\" target=\"_blank\" rel=\"noopener\">AP</a>).</li>\n<li><b>Palestine Red Crescent Society:</b> spokesman Raed al-Nims told AP that the society “insists on an international investigation” and that “Israeli measures are not enough” (<a href=\"https://apnews.com/article/israel-military-hind-rajab-gaza-parademics-investigations-c0a733a3ac78660b474e5bdb47154f8b\" target=\"_blank\" rel=\"noopener\">AP</a>). Dispatcher Rana Faqih told The National that the society “continues to demand, an independent investigation by a neutral and transparent committee” (<a href=\"https://www.thenationalnews.com/news/mena/2026/08/20/hind-rajab-first-responder-says-investigations-must-encompass-all-violations-by-israel/\" target=\"_blank\" rel=\"noopener\">The National</a>).</li>\n<li><b>Hind Rajab Foundation</b> said it had “no confidence” in the investigation and that Israel’s internal investigations are “fundamentally flawed and cannot be regarded as credible mechanisms of accountability” (<a href=\"https://www.bbc.com/news/articles/crl7yjlpx2po\" target=\"_blank\" rel=\"noopener\">BBC</a>).</li>\n</ul>"
+        }
       ]
     },
     {
