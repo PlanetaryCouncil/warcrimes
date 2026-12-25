@@ -2076,11 +2076,35 @@
       "number": 4,
       "title": "Killings of Palestinians seeking food at GHF aid distribution sites",
       "date": "27 May – October 2025 (recurring incidents)",
-      "summary": "From late May 2025, Palestinians seeking food at distribution sites run by the US- and Israeli-backed Gaza Humanitarian Foundation were repeatedly fired upon; the UN human rights office reported that by mid-August 2025, 994 of the 1,760 Palestinians killed while seeking food since 27 May had died in the vicinity of GHF sites, with witnesses, Gaza health officials, and UN bodies attributing most of the killings to Israeli forces. In June 2025, Haaretz quoted Israeli soldiers who said commanders ordered them to fire on unarmed crowds near the sites — one called the area a \"killing field\" — allegations the Israeli military and government denied, with Netanyahu calling the report a \"blood libel.\"",
+      "summary": "From late May 2025, Palestinians seeking food at distribution sites run by the US- and Israeli-backed Gaza Humanitarian Foundation (GHF) were repeatedly fired upon. The UN human rights office recorded 2,435 Palestinians, mostly young men and boys, killed by the Israeli military while trying to get food between 27 May and 8 October 2025: 1,298 near GHF sites and 1,137 along the routes of aid and supply convoys. In June 2025, Haaretz quoted Israeli soldiers who said commanders ordered them to fire on unarmed crowds near the sites — one called the area a \"killing field\" — allegations the Israeli military and government denied, with Netanyahu calling the report a \"blood libel.\"",
       "links": [
         {
+          "url": "https://forensic-architecture.org/investigation/aid-in-gaza",
+          "source": "Forensic Architecture",
+          "headline": "The Architecture of Genocidal Starvation",
+          "published": "2025-08-22"
+        },
+        {
+          "url": "https://www.ohchr.org/en/documents/country-reports/ahrc6126-human-rights-situation-occupied-palestinian-territory-including",
+          "source": "UN OHCHR (A/HRC/61/26)",
+          "headline": "Human rights situation in the Occupied Palestinian Territory, including East Jerusalem, and the obligation to ensure accountability and justice",
+          "published": "2026-02-19"
+        },
+        {
+          "url": "https://www.theguardian.com/world/2024/mar/26/people-reported-drowned-off-a-gaza-beach-trying-to-reach-aid-drop",
+          "source": "The Guardian (Reuters)",
+          "headline": "Twelve people reported drowned off a Gaza beach trying to reach aid drop",
+          "published": "2024-03-26"
+        },
+        {
+          "url": "https://www.jpost.com/israel-news/defense-news/article-859245",
+          "source": "The Jerusalem Post",
+          "headline": "IDF strongly rejects damning report claiming military targets civilians",
+          "published": "2025-06-27"
+        },
+        {
           "url": "https://forensic-architecture.org/investigation/humanitarian-violence-in-gaza",
-          "source": "Forensic Architecture (humanitarian violence)",
+          "source": "Forensic Architecture",
           "headline": "Humanitarian Violence in Gaza",
           "published": "2024-03-14"
         },
@@ -2192,10 +2216,65 @@
       },
       "bullets": [
         "“It's a killing field” — an Israeli soldier describing his own orders, to Haaretz.",
-        "994 people killed near GHF sites in eleven weeks, by UN count — shot waiting for food.",
+        "<b>2,435 people killed trying to get food</b> in 19 weeks, by UN count: 1,298 near GHF sites, 1,137 along convoy routes.",
         "Soldiers said commanders ordered live fire at unarmed crowds — one compared it to “red light, green light.”"
       ],
       "dossier": [
+        {
+          "id": "deaths-while-getting-food",
+          "heading": "Deaths while getting food",
+          "html": "<p style=\"margin:0.7rem 0\">The GHF sites were one way to die while looking for food. People were also killed waiting for lorries, crushed in crowds, hit by falling crates and drowned swimming out to them. These are examples, not a full list.</p>",
+          "table": {
+            "cols": [
+              "When and where",
+              "What happened",
+              "Who says so"
+            ],
+            "rows": [
+              [
+                "29 February 2024<br>al-Rashid Street, Gaza City",
+                "At least 112 people killed around a convoy carrying flour.",
+                "Gaza health officials and witnesses blame Israeli fire; the Israeli military said most were trampled or run over. <a href=\"/flour-massacre/\">Our page weighs both.</a>"
+              ],
+              [
+                "25 March 2024<br>Beit Lahiya beach",
+                "Twelve people reported drowned trying to reach airdropped food that fell in the sea. A man on the beach said of one: “He swam to get food for his children”.",
+                "Palestinian health authorities, in <a href=\"https://www.theguardian.com/world/2024/mar/26/people-reported-drowned-off-a-gaza-beach-trying-to-reach-aid-drop\" target=\"_blank\" rel=\"noopener\">the Guardian</a>. The Pentagon said three of its 18 bundles fell in the water, but could not confirm any deaths."
+              ],
+              [
+                "17 June 2025<br>al-Tahlia junction, Khan Younis",
+                "37 people killed when the Israeli military shelled a crowd waiting for UN food lorries.",
+                "Verified by the <a href=\"https://www.ohchr.org/en/documents/country-reports/ahrc6126-human-rights-situation-occupied-palestinian-territory-including\" target=\"_blank\" rel=\"noopener\">UN human rights office</a> (paragraph 18), which found nothing to suggest they were fighting or posed an imminent threat."
+              ],
+              [
+                "16 July 2025<br>GHF site, Khan Younis",
+                "20 people killed in a crush.",
+                "GHF said 19 were trampled and one stabbed, and blamed armed agitators linked to Hamas. Health officials said at least 20 <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/us-backed-gaza-humanitarian-foundation-says-20-people-killed\" target=\"_blank\" rel=\"noopener\">died of suffocation</a>."
+              ],
+              [
+                "1 August 2025<br>near the al-Shakoush GHF site",
+                "Mahmoud Jamal Al-Attar, 15, shot in the chest while trying to get food.",
+                "<a href=\"https://www.doctorswithoutborders.org/latest/us-backed-aid-distribution-points-gaza-are-sites-orchestrated-killing\" target=\"_blank\" rel=\"noopener\">Médecins Sans Frontières</a>, whose clinic received him."
+              ],
+              [
+                "9 August 2025<br>central Gaza",
+                "Muhannad Zakaria Eid, a boy of 14 or 15, crushed by a falling pallet.",
+                "His brother, and footage verified by Al Jazeera. <a href=\"/gaza-airdrops-photo-opportunity-humanitarian-theatre/#who-died\">More airdrop deaths</a>"
+              ]
+            ],
+            "note": "The UN total of 2,435 starts on 27 May 2025. It does not include the deaths from 2024."
+          }
+        },
+        {
+          "id": "forensic-architecture",
+          "heading": "How the system worked: Forensic Architecture",
+          "html": "<p style=\"margin:0.7rem 0\"><a href=\"https://forensic-architecture.org/investigation/aid-in-gaza\" target=\"_blank\" rel=\"noopener\">Forensic Architecture</a>, with the World Peace Foundation, mapped how food was handed out between 18 March and 1 August 2025. It says a network of civilian aid groups was replaced by a “military model”: four GHF sites, plus airdrops.</p><ul class=\"why\"><li><b>Far away.</b> The average walk to a GHF site was 6 km. Before, UNRWA alone had about 400 distribution points across Gaza.</li><li><b>Open for minutes.</b> Sites opened for an average of 23 minutes at a time, and 10 minutes after 19 June.</li><li><b>Almost no notice.</b> Of 160 opening and closing announcements on Facebook, 60% came less than an hour before opening. In 23% of cases, the site was declared closed before its announced opening time.</li><li><b>Attacked on the way in.</b> It verified 25 attacks around GHF sites. In 20 of them, people were on the routes GHF had told them to use.</li></ul><p style=\"margin:0.7rem 0\">Its conclusion is that this was starvation by design, and genocidal. That is the researchers’ analysis, not a court ruling.</p><p class=\"sub\">Forensic Architecture’s web page counts 58 verified attacks on people seeking aid; its <a href=\"https://content.forensic-architecture.org/wp-content/uploads/2025/08/2025.08.22_The-Architecture-of-Genocidal-Starvation-in-Gaza_FA.pdf\" target=\"_blank\" rel=\"noopener\">150-page report</a> says at least 64. Both give 25 around GHF sites. The opening times cover 29 May to 4 July 2025.</p>"
+        },
+        {
+          "id": "the-replies",
+          "heading": "What the Israeli military and GHF say",
+          "html": "<ul class=\"why\"><li><b>The Israeli military</b> “strongly” rejected the Haaretz report and said it “did not instruct the forces to deliberately shoot at civilians, including those approaching the distribution centers”. (<a href=\"https://www.jpost.com/israel-news/defense-news/article-859245\" target=\"_blank\" rel=\"noopener\">Jerusalem Post</a>)</li><li><b>GHF</b> said in June 2025 that there had been “no incidents or fatalities at or in the immediate vicinity” of its sites. It also called the allegations “too grave to ignore” and asked Israel to investigate and publish the results. (<a href=\"https://www.jpost.com/israel-news/defense-news/article-859245\" target=\"_blank\" rel=\"noopener\">Jerusalem Post</a>) In July it said 20 people had died at one of its sites.</li><li><b>The contractors.</b> GHF and its two security companies denied that their staff used force against civilians. (<a href=\"https://www.hrw.org/news/2025/08/01/gaza-israeli-killings-of-palestinians-seeking-food-are-war-crimes\" target=\"_blank\" rel=\"noopener\">Human Rights Watch</a>)</li></ul><p style=\"margin:0.7rem 0\">Haaretz reported in June 2025 that Israel’s Military Advocate General had ordered a review of possible war crimes near the sites. We have not found a published result. GHF announced its closure on 24 November 2025.</p>"
+        },
         {
           "id": "mcintosh",
           "heading": "David McIntosh — Declassified UK, 22:47",
@@ -6986,6 +7065,11 @@
           "id": "pink-flamingo",
           "heading": "The Pink Flamingo of Gaza",
           "html": "<div class=\"satire\"><span class=\"satire-tag\">Satire</span><p>Posted by <a href=\"https://x.com/MarsitaTheUltra\" target=\"_blank\" rel=\"noopener\">@MarsitaTheUltra</a> on <a href=\"https://x.com/MarsitaTheUltra/status/2133738827923796344\" target=\"_blank\" rel=\"noopener\">X, 18 December 2026, 01:39 GMT</a>:</p><blockquote>Fun raising fundrasing project<br><br>The Pink Flamingo of Gaza<br><br>🦩</blockquote><div class=\"gallery\"><figure class=\"wide\"><a href=\"/img/suffering-to-watch-it-from-a-distance-pink-flamingo-of-gaza-inadequate-satire.webp\"><img src=\"/img/suffering-to-watch-it-from-a-distance-pink-flamingo-of-gaza-inadequate-satire.webp\" alt=\"Poster titled “The Pink Flamingo of Gaza”: a giant pink flamingo-shaped slide and spiral staircase stands in the sea off a beach lined with ruined buildings, with people on its platform and slide; three people stand waist-deep in the water in the foreground, holding up phones to photograph it. A label reads “FUN RAISING FUNRAISING PROJECT”, and a crest card reads “Project supported by the Department of Public Information and Inadequate Satire”. Bottom: “A monument documenting the suffering of those who watched it live on TV and were powerless enough to do nothing.”\" loading=\"lazy\" width=\"1086\" height=\"1448\"></a><figcaption>Image attached to the post. Title: “The Pink Flamingo of Gaza”. Label: “FUN RAISING FUNRAISING PROJECT”. Signature: “Project supported by the Department of Public Information and Inadequate Satire”. Bottom: “A monument documenting the suffering of those who watched it live on TV and were powerless enough to do nothing.” <a href=\"https://x.com/MarsitaTheUltra/status/2133738827923796344\" target=\"_blank\" rel=\"noopener\">Post on X</a></figcaption></figure></div></div>"
+        },
+        {
+          "id": "two-and-a-half-months",
+          "heading": "2.5 months’ wait",
+          "html": "<div class=\"satire\"><span class=\"satire-tag\">Satire</span><div class=\"gallery\"><figure class=\"wide\"><a href=\"/img/suffering-to-watch-it-from-a-distance-gaza-tents-versus-mac-studio-wait-satire.webp\"><img src=\"/img/suffering-to-watch-it-from-a-distance-gaza-tents-versus-mac-studio-wait-satire.webp\" alt=\"Two-panel satirical image. Top, under the word “GAZA”: a woman in a keffiyeh and a small child, seen from behind, wade hand in hand through a flooded tent camp in the rain, with ruined buildings behind. Bottom: a silver desktop computer on white, with the words “Mac Studio Pro Max Ultra” and “2.5 months’ wait”. A pink flamingo and the word “SATIRE” are in the corner.\" loading=\"lazy\" width=\"1122\" height=\"1402\"></a><figcaption>Two kinds of suffering. Top: Gaza, tents in the winter rain. Bottom: “Mac Studio Pro Max Ultra. 2.5 months’ wait”. An illustration, not a news photo. The product name is made up, and this is not an Apple advert.</figcaption></figure></div></div>"
         },
         {
           "id": "x-post",
