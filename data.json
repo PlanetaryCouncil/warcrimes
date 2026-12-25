@@ -4345,6 +4345,48 @@
           "source": "Zandland (YouTube)",
           "headline": "Breaking Ranks: The Untold Story of Israel's War in Gaza",
           "published": "2025-11-16"
+        },
+        {
+          "url": "https://deadline.com/2026/05/gaza-doctors-under-attack-team-attack-bbc-bafta-1236889644/",
+          "source": "Deadline",
+          "headline": "'Gaza: Doctors Under Attack' Team Attack BBC After Winning BAFTA",
+          "published": "2026-05-10"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/5/11/gaza-filmmakers-slam-bbc-after-shelved-documentary-wins-bafta",
+          "source": "Al Jazeera",
+          "headline": "Gaza filmmakers slam BBC after shelved documentary wins Bafta",
+          "published": "2026-05-11"
+        },
+        {
+          "url": "https://www.middleeasteye.net/news/bbc-drops-film-about-gaza-doctors-after-delaying-its-broadcast-months",
+          "source": "Middle East Eye",
+          "headline": "BBC drops film about Gaza doctors after delaying its broadcast for months",
+          "published": "2025-06-20"
+        },
+        {
+          "url": "https://www.irishnews.com/news/uk/bbc-will-not-broadcast-gaza-documentary-over-perception-of-partiality-risk-CDWLAY7YOFJMTEF5EYVTV75QDM/",
+          "source": "The Irish News",
+          "headline": "BBC will not broadcast Gaza documentary over ‘perception of partiality’ risk",
+          "published": "2025-06-20"
+        },
+        {
+          "url": "https://www.channel4.com/press/news/channel-4-broadcast-gaza-doctors-under-attack",
+          "source": "Channel 4",
+          "headline": "Channel 4 to broadcast Gaza: Doctors Under Attack",
+          "published": "2025-06-28"
+        },
+        {
+          "url": "https://www.jns.org/british-film-on-gaza-aired-despite-co-producers-praise-for-hamas/",
+          "source": "JNS",
+          "headline": "British film on Gaza aired despite co-producer’s praise for Hamas",
+          "stance": "pro-israel"
+        },
+        {
+          "url": "https://independenttribunal.org/research/bbc-is-complicit/",
+          "source": "Independent Tribunal (opinion)",
+          "headline": "BBC is complicit",
+          "stance": "pro-palestinian"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/Killing_of_health_workers_in_the_Gaza_war",
@@ -4361,13 +4403,63 @@
       "bullets": [
         "Around 250 Gaza health workers taken into detention; at least six died there.",
         "Al-Shifa's chief orthopedic surgeon, Dr. Adnan al-Bursh, died in an Israeli prison.",
-        "The BBC commissioned the film about it — then dropped it. Channel 4 aired it."
+        "<b>The BBC paid for the film about it, then refused to show it.</b> Channel 4 did, and it won a BAFTA."
       ],
       "dossier": [
         {
           "id": "poor-night-visibility",
           "heading": "The ambulances had their lights on. The excuse: “poor night visibility”",
-          "html": "<figure class=\"poster\" style=\"max-width:720px;margin:0.8rem auto\"><video controls muted playsinline preload=\"none\" poster=\"/video/rafah-ambulances-flashing-lights-poor-night-visibility-breaking-ranks.webp\" src=\"/video/rafah-ambulances-flashing-lights-poor-night-visibility-breaking-ranks.mp4\" style=\"display:block;width:100%;height:auto;aspect-ratio:16 / 9\" aria-label=\"Silent 16-second clip. An ambulance with its emergency lights flashing drives down a dark road, filmed from the vehicle behind. Then text: An Israeli military review found that the IDF did not recognise the ambulances “due to poor night visibility.” A deputy commander was dismissed and a commanding officer reprimanded. No-one has been arrested or charged. The IDF said it “regrets the harm caused to uninvolved civilians.”\"></video><figcaption>Rafah, 23 March 2025: phone video recovered from the paramedic Rifaat Radwan, who was killed. Then the Israeli military’s explanation. 16 seconds, no sound, from <a href=\"https://www.youtube.com/watch?v=OZ2hZE6P37E&t=2976s\" target=\"_blank\" rel=\"noopener\">Breaking Ranks (Zandland), at 49:36</a>; we put the ambulance first and enlarged the text. The film is from 2025: a criminal investigation was ordered in August 2026. The 15 killed were eight Red Crescent medics, six Civil Defence workers and a UN staff member.</figcaption></figure><p style=\"margin:0.7rem 0\">This is one attack out of many on Gaza’s health workers. The full record is on <a href=\"/rafah-paramedics/\">22, the killing of 15 emergency workers in Rafah</a>. More soldiers’ accounts are on <a href=\"/breaking-ranks-inside-israels-war-itv-whistleblowers/\">C3, Breaking Ranks</a>.</p>"
+          "html": "<figure class=\"poster\" style=\"max-width:720px;margin:0.8rem auto\"><video controls muted playsinline preload=\"none\" poster=\"/video/rafah-ambulances-flashing-lights-poor-night-visibility-breaking-ranks.webp\" src=\"/video/rafah-ambulances-flashing-lights-poor-night-visibility-breaking-ranks.mp4\" style=\"display:block;width:100%;height:auto;aspect-ratio:16 / 9\" aria-label=\"Silent 15-second clip. An ambulance with its emergency lights flashing drives down a dark road, filmed from the vehicle behind. Then text: An Israeli military review found that the IDF did not recognise the ambulances “due to poor night visibility.” A deputy commander was dismissed and a commanding officer reprimanded. No-one has been arrested or charged. The IDF said it “regrets the harm caused to uninvolved civilians.”\"></video><figcaption>Rafah, 23 March 2025: phone video recovered from the paramedic Rifaat Radwan, who was killed. Then the Israeli military’s explanation. 15 seconds, no sound, from <a href=\"https://www.youtube.com/watch?v=OZ2hZE6P37E&t=2976s\" target=\"_blank\" rel=\"noopener\">Breaking Ranks (Zandland), at 49:36</a>; we put the ambulance first and enlarged the text. The film is from 2025: a criminal investigation was ordered in August 2026. The 15 killed were eight Red Crescent medics, six Civil Defence workers and a UN staff member.</figcaption></figure><p style=\"margin:0.7rem 0\">This is one attack out of many on Gaza’s health workers. The full record is on <a href=\"/rafah-paramedics/\">22, the killing of 15 emergency workers in Rafah</a>. More soldiers’ accounts are on <a href=\"/breaking-ranks-inside-israels-war-itv-whistleblowers/\">C3, Breaking Ranks</a>.</p>"
+        },
+        {
+          "id": "bbc-dropped-the-film",
+          "heading": "The film the BBC paid for and refused to show",
+          "html": "<p style=\"margin:0.7rem 0\">The BBC commissioned a film about Gaza’s doctors. Then it delayed it, dropped it, and watched it win a BAFTA for someone else.</p>",
+          "table": {
+            "cols": [
+              "When",
+              "What happened",
+              "Source"
+            ],
+            "rows": [
+              [
+                "February 2025",
+                "The film, then called <i>Gaza: Medics Under Fire</i>, was ready to broadcast. The BBC held it back after a scandal over a different Gaza film, whose 13-year-old narrator turned out to be the son of a Hamas official.",
+                "<a href=\"https://www.middleeasteye.net/news/bbc-drops-film-about-gaza-doctors-after-delaying-its-broadcast-months\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a>, <a href=\"https://www.irishnews.com/news/uk/bbc-will-not-broadcast-gaza-documentary-over-perception-of-partiality-risk-CDWLAY7YOFJMTEF5EYVTV75QDM/\" target=\"_blank\" rel=\"noopener\">Irish News</a>"
+              ],
+              [
+                "May 2025",
+                "More than 600 people from the arts and media accused the BBC of “political censorship”.",
+                "<a href=\"https://www.middleeasteye.net/news/bbc-drops-film-about-gaza-doctors-after-delaying-its-broadcast-months\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a>"
+              ],
+              [
+                "20 June 2025",
+                "The BBC dropped the film. It said showing it “risked creating a perception of partiality”.",
+                "<a href=\"https://www.irishnews.com/news/uk/bbc-will-not-broadcast-gaza-documentary-over-perception-of-partiality-risk-CDWLAY7YOFJMTEF5EYVTV75QDM/\" target=\"_blank\" rel=\"noopener\">Irish News</a>"
+              ],
+              [
+                "The same day",
+                "The makers, Basement Films, said the BBC had told them several times that the film was approved, and had given them six release dates. The BBC said it had never had final sign-off.",
+                "<a href=\"https://www.middleeasteye.net/news/bbc-drops-film-about-gaza-doctors-after-delaying-its-broadcast-months\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a>, <a href=\"https://www.irishnews.com/news/uk/bbc-will-not-broadcast-gaza-documentary-over-perception-of-partiality-risk-CDWLAY7YOFJMTEF5EYVTV75QDM/\" target=\"_blank\" rel=\"noopener\">Irish News</a>"
+              ],
+              [
+                "2 July 2025",
+                "Channel 4 showed it as <i>Gaza: Doctors Under Attack</i>, after its own fact-check.",
+                "<a href=\"https://www.channel4.com/press/news/channel-4-broadcast-gaza-doctors-under-attack\" target=\"_blank\" rel=\"noopener\">Channel 4</a>"
+              ],
+              [
+                "10 May 2026",
+                "It won the BAFTA TV award for current affairs. Presenter Ramita Navai called it the film “that the BBC paid for and refused to show”. Producer Ben de Pear asked the BBC: “Given you dropped our film, will you drop us from the Bafta screening later tonight?”",
+                "<a href=\"https://deadline.com/2026/05/gaza-doctors-under-attack-team-attack-bbc-bafta-1236889644/\" target=\"_blank\" rel=\"noopener\">Deadline</a>, <a href=\"https://www.aljazeera.com/news/2026/5/11/gaza-filmmakers-slam-bbc-after-shelved-documentary-wins-bafta\" target=\"_blank\" rel=\"noopener\">Al Jazeera</a>"
+              ]
+            ],
+            "note": "The BBC showed the BAFTAs on a two-hour delay. Deadline reported that it aired both speeches. Al Jazeera, citing British media, reported that parts of Navai’s were cut."
+          }
+        },
+        {
+          "id": "bbc-both-sides",
+          "heading": "The BBC’s side, the critics, and our view",
+          "html": "<ul class=\"why\"><li><b>The BBC</b> said “impartiality is a core principle of BBC News”. To the doctors it said: “we are sorry we could not tell their stories”. (<a href=\"https://www.irishnews.com/news/uk/bbc-will-not-broadcast-gaza-documentary-over-perception-of-partiality-risk-CDWLAY7YOFJMTEF5EYVTV75QDM/\" target=\"_blank\" rel=\"noopener\">Irish News</a>)</li><li><b>Critics of the film</b> point to one of its co-producers in Gaza, who praised the 7 October attack on social media, according to the pro-Israel group <a href=\"/camera-committee-accuracy-middle-east-reporting-analysis-propaganda/\">CAMERA</a>. <a href=\"https://www.jns.org/british-film-on-gaza-aired-despite-co-producers-praise-for-hamas/\" target=\"_blank\" rel=\"noopener\">JNS</a>, citing The Telegraph, says the BBC dropped the film over one journalist’s posts. The BBC’s public statement gave no such reason. Channel 4 stood by its fact-check.</li></ul><blockquote style=\"margin:1rem 0\"><b>Our view, not a court’s finding:</b> the BBC is complicit. It commissioned this film, paid for it, and left another channel to show it. “Their complicity is sickening to the core.” The BBC rejects claims that it is biased. The full case, with its replies: <a href=\"https://independenttribunal.org/research/bbc-is-complicit/\" target=\"_blank\" rel=\"noopener\"><b>BBC is complicit</b>, Independent Tribunal ↗</a></blockquote>"
         }
       ]
     },
@@ -6973,7 +7065,7 @@
         {
           "id": "the-official-excuse",
           "heading": "The official excuse, step by step",
-          "html": "<figure class=\"poster\" style=\"max-width:720px;margin:0.8rem auto\"><video controls muted playsinline preload=\"none\" poster=\"/video/rafah-ambulances-flashing-lights-poor-night-visibility-breaking-ranks.webp\" src=\"/video/rafah-ambulances-flashing-lights-poor-night-visibility-breaking-ranks.mp4\" style=\"display:block;width:100%;height:auto;aspect-ratio:16 / 9\" aria-label=\"Silent 16-second clip. An ambulance with its emergency lights flashing drives down a dark road, filmed from the vehicle behind. Then text: An Israeli military review found that the IDF did not recognise the ambulances “due to poor night visibility.” A deputy commander was dismissed and a commanding officer reprimanded. No-one has been arrested or charged. The IDF said it “regrets the harm caused to uninvolved civilians.”\"></video><figcaption>Rafah, 23 March 2025: phone video recovered from the paramedic Rifaat Radwan, who was killed. Then the Israeli military’s explanation. 16 seconds, no sound, from <a href=\"https://www.youtube.com/watch?v=OZ2hZE6P37E&t=2976s\" target=\"_blank\" rel=\"noopener\">Breaking Ranks (Zandland), at 49:36</a>; we put the ambulance first and enlarged the text. The film is from 2025: a criminal investigation was ordered in August 2026. The 15 killed were eight Red Crescent medics, six Civil Defence workers and a UN staff member.</figcaption></figure>",
+          "html": "<figure class=\"poster\" style=\"max-width:720px;margin:0.8rem auto\"><video controls muted playsinline preload=\"none\" poster=\"/video/rafah-ambulances-flashing-lights-poor-night-visibility-breaking-ranks.webp\" src=\"/video/rafah-ambulances-flashing-lights-poor-night-visibility-breaking-ranks.mp4\" style=\"display:block;width:100%;height:auto;aspect-ratio:16 / 9\" aria-label=\"Silent 15-second clip. An ambulance with its emergency lights flashing drives down a dark road, filmed from the vehicle behind. Then text: An Israeli military review found that the IDF did not recognise the ambulances “due to poor night visibility.” A deputy commander was dismissed and a commanding officer reprimanded. No-one has been arrested or charged. The IDF said it “regrets the harm caused to uninvolved civilians.”\"></video><figcaption>Rafah, 23 March 2025: phone video recovered from the paramedic Rifaat Radwan, who was killed. Then the Israeli military’s explanation. 15 seconds, no sound, from <a href=\"https://www.youtube.com/watch?v=OZ2hZE6P37E&t=2976s\" target=\"_blank\" rel=\"noopener\">Breaking Ranks (Zandland), at 49:36</a>; we put the ambulance first and enlarged the text. The film is from 2025: a criminal investigation was ordered in August 2026. The 15 killed were eight Red Crescent medics, six Civil Defence workers and a UN staff member.</figcaption></figure>",
           "table": {
             "cols": [
               "When",
