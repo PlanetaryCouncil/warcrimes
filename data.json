@@ -4547,6 +4547,37 @@
           "source": "Euronews",
           "headline": "More than 10,000 Palestinians killed since 7 October, officials say",
           "published": "2023-11-06"
+        },
+        {
+          "url": "https://www.un.org/unispal/document/israel-has-committed-genocide-in-the-gaza-strip-un-commission-finds-16sep25/",
+          "source": "UN (Commission of Inquiry)",
+          "headline": "Israel has committed genocide in the Gaza Strip, UN Commission finds",
+          "published": "2025-09-16"
+        },
+        {
+          "url": "https://www.icj-cij.org/node/203454",
+          "source": "International Court of Justice (order summary)",
+          "headline": "Summary of the Order of 26 January 2024",
+          "published": "2024-01-26"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Om3KRrL_6vM",
+          "source": "i24NEWS English",
+          "headline": "President Herzog holds press conference on day 6 of Israel-Hamas war",
+          "published": "2023-10-12",
+          "stance": "pro-israel"
+        },
+        {
+          "url": "https://www.middleeasteye.net/news/israel-palestine-war-fighting-human-animals-defence-minister",
+          "source": "Middle East Eye (Gallant)",
+          "headline": "Israel-Palestine war: 'We are fighting human animals', Israeli defence minister says"
+        },
+        {
+          "url": "https://www.middleeastmonitor.com/20231226-israeli-president-visits-soldiers-near-gaza/",
+          "source": "Middle East Monitor",
+          "headline": "Israeli president visits soldiers near Gaza",
+          "published": "2023-12-26",
+          "stance": "pro-palestinian"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/List_of_statements_by_Israeli_officials_cited_as_genocidal",
@@ -4561,9 +4592,52 @@
         "license": "CC BY-SA 3.0"
       },
       "bullets": [
+        "“An entire nation out there that is responsible”: Israel’s president, on camera, day six.",
         "A sitting minister called a nuclear bomb on Gaza “an option” — on the radio.",
         "“Flatten,” “erase,” “no non-combatants”: the quotes came from officials, not the fringe.",
         "The World Court ordered Israel to prevent and punish incitement to genocide."
+      ],
+      "video": {
+        "title": "“It’s an entire nation out there that is responsible”",
+        "poster": "/video/isaac-herzog-entire-nation-responsible-12-october-2023.jpg",
+        "src": "/video/isaac-herzog-entire-nation-responsible-12-october-2023.mp4",
+        "caption": "Israel’s president, Isaac Herzog, on 12 October 2023. ITV’s Rageh Omaar asked what Israel could do to ease the impact on two million civilians. The full question and answer, uncut, 2 minutes 20 seconds.",
+        "credit": {
+          "label": "Source: i24NEWS English on YouTube, day 6 press conference. Subtitles added by us",
+          "url": "https://www.youtube.com/watch?v=Om3KRrL_6vM"
+        }
+      },
+      "dossier": [
+        {
+          "id": "genocidal-intent",
+          "heading": "Genocidal intent: two quotes, two of the most senior men in Israel",
+          "html": "<p style=\"margin:0.7rem 0\">Genocide needs more than killing. It needs the intent to destroy a group, in whole or in part. That is why the words matter. Nobody had to leak these: both men said them on camera.</p>",
+          "table": {
+            "cols": [
+              "Who and when",
+              "What he said",
+              "What the UN commission found in 2025"
+            ],
+            "rows": [
+              [
+                "<b>Yoav Gallant</b>, defence minister<br>9 October 2023, day 3",
+                "“There will be no electricity, no food, no fuel, everything is closed. We are fighting human animals and we are acting accordingly.” (<a href=\"https://www.middleeasteye.net/news/israel-palestine-war-fighting-human-animals-defence-minister\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a>, <a href=\"https://www.youtube.com/shorts/ZbPdR3E4hCk\" target=\"_blank\" rel=\"noopener\">video</a>)",
+                "Directed at the entire population of Gaza. The next day he used “human animals” for Hamas fighters, and told soldiers: “We will eliminate everything.” (paras 226, 230)"
+              ],
+              [
+                "<b>Isaac Herzog</b>, president<br>12 October 2023, day 6",
+                "“It’s an entire nation out there that is responsible. It’s not true this rhetoric about civilians were not aware, not involved, it’s absolutely not true.” (<a href=\"https://jewishindependent.yourcreativeagency.com.au/wp-content/uploads/2026/02/Herzog-transrcipt.pdf\" target=\"_blank\" rel=\"noopener\">Transcript</a>, <a href=\"https://www.youtube.com/watch?v=Om3KRrL_6vM\" target=\"_blank\" rel=\"noopener\">video</a>)",
+                "He “did not expressly call for” genocide, but his words “may reasonably be interpreted as incitement” to target Palestinians in Gaza as a group. (para 231)"
+              ]
+            ],
+            "note": "The commission dates Herzog’s words to 13 October. The broadcast was on 12 October, the date the World Court uses."
+          }
+        },
+        {
+          "id": "heat-of-the-moment",
+          "heading": "Was it just the heat of the moment?",
+          "html": "<p style=\"margin:0.7rem 0\">A fair question. Herzog spoke five days after the 7 October attack.</p><ul class=\"why\"><li><b>In his favour:</b> minutes later a reporter asked if this made civilians legitimate targets. He answered: “No, I didn’t say that.” He also said there are “many, many innocent Palestinians who don’t agree to this”, and that Israel follows international law. (<a href=\"https://jewishindependent.yourcreativeagency.com.au/wp-content/uploads/2026/02/Herzog-transrcipt.pdf\" target=\"_blank\" rel=\"noopener\">Transcript</a>)</li><li><b>He calls it a distortion:</b> Herzog said the World Court “twisted my words”. <a href=\"../docket-herzog/\">His page is here</a>.</li><li><b>The UN commission did not accept it:</b> it took the timing into account, and considered that the clarification “was provided to deflect responsibility for the initial statement”. (<a href=\"https://www.un.org/unispal/en/document/commission-of-inquiry-report-genocide-in-gaza-a-hrc-60-crp-3\" target=\"_blank\" rel=\"noopener\">Report</a>, paras 229 and 231)</li><li><b>Ten weeks later:</b> on 25 December 2023 he visited troops by the Gaza border and wrote “We trust you” on an artillery shell. He posted the photo himself. Gaza’s Health Ministry had by then counted more than 20,000 dead. (<a href=\"https://www.middleeastmonitor.com/20231226-israeli-president-visits-soldiers-near-gaza/\" target=\"_blank\" rel=\"noopener\">Middle East Monitor, citing Anadolu</a>)</li></ul><p style=\"margin:0.7rem 0\"><b>Where the law stands:</b> the <a href=\"https://www.icj-cij.org/node/203454\" target=\"_blank\" rel=\"noopener\">World Court</a> noted both men’s statements in January 2024. It has not yet ruled on whether there was genocide. The <a href=\"https://www.un.org/unispal/document/israel-has-committed-genocide-in-the-gaza-strip-un-commission-finds-16sep25/\" target=\"_blank\" rel=\"noopener\">UN commission</a> concluded in September 2025 that Herzog, Gallant and Prime Minister Netanyahu incited genocide. It is an inquiry, not a court. Israel “categorically rejects” its report.</p><p style=\"margin:0.7rem 0\"><b>Our view:</b> anger explains a sentence. It does not excuse a head of state for saying it to the world, on camera, while the bombs were falling.</p>"
+        }
       ]
     },
     {
@@ -7752,6 +7826,13 @@
         "“No electricity, no food, no fuel… we are fighting human animals.”",
         "Ordered a total siege of 2.2 million people on day two.",
         "ICC warrant: co-perpetrator — starvation, murder, persecution."
+      ],
+      "dossier": [
+        {
+          "id": "genocidal-intent",
+          "heading": "“Human animals”: what the UN commission found",
+          "html": "<p style=\"margin:0.7rem 0\">In September 2025 a UN commission of inquiry concluded that he incited genocide. Israel rejects the report. The words, the video and both sides are on <a href=\"../genocidal-rhetoric/#genocidal-intent\">Genocidal intent</a>.</p>"
+        }
       ]
     },
     {
@@ -8271,6 +8352,13 @@
         "“It is an entire nation out there that is responsible” — the head of state, on camera.",
         "Quoted back at the World Court as evidence of intent at the top.",
         "His defense: taken out of context."
+      ],
+      "dossier": [
+        {
+          "id": "genocidal-intent",
+          "heading": "“An entire nation out there that is responsible”: watch the full answer",
+          "html": "<p style=\"margin:0.7rem 0\">In September 2025 a UN commission of inquiry concluded that he incited genocide. Israel rejects the report. The words, the video and both sides are on <a href=\"../genocidal-rhetoric/#genocidal-intent\">Genocidal intent</a>.</p>"
+        }
       ]
     },
     {
