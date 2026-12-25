@@ -12794,7 +12794,7 @@
     {
       "id": "stopantisemitism",
       "slug": "stopantisemitism-nbc-ad-nazi-propaganda-identified-and-terminated-name-and-shame",
-      "section": "propaganda",
+      "section": "weaponized",
       "title": "StopAntisemitism: “Modern day Nazi propaganda”, and a list of people to fire",
       "date": "Ad aired 25 Nov 2026 · post 26 Nov 2026 · NBC pulls the ad 27 Nov 2026 · checked 25 Dec 2026",
       "summary": "StopAntisemitism, an American pro-Israel group that says it has profiled more than 1,000 people and got over 400 of them fired, called a 30-second ad about US military aid to Israel “modern day Nazi propaganda” on 26 November 2026, and demanded that everyone who approved it be “identified and terminated”. The ad showed a nine-year-old who lost her leg in an Israeli strike and said nothing about Jews. NBC stopped airing it the next day, according to FCC Chairman Brendan Carr; the group's own post, carrying the full ad and its web address, passed 1.2 million views.",
@@ -12941,6 +12941,127 @@
         }
       ],
       "verify": "Carr's words are as The Hill quotes them; his post itself is not yet archived here. The “400 fired” figure is the group's own claim, not independently checked. View counts come from our two screenshots of the post; NBC's broadcast audience for the ad is not known."
+    },
+    {
+      "id": "deauville-gaza-football-photo",
+      "slug": "deauville-sport-images-gaza-football-photo-removed-jehad-alshrafi-nouvelles-douleurs",
+      "section": "weaponized",
+      "title": "Deauville: a photo of football in Gaza's ruins, taken down so as not to “offend anyone”",
+      "date": "Photo 14 Feb 2026 · removed c. 20 Aug 2026 · checked 25 Dec 2026",
+      "summary": "A photo by Jehad Alshrafi for AP, of Gaza Sports Club playing Al-Ahly on a pitch surrounded by gutted buildings, hung in the outdoor exhibition of the Deauville Sport Images festival in Normandy until around 20 August 2026, when the town quietly replaced it with a picture of cyclists, according to Le Pays d'Auge as cited by The New Arab. The town hall said it acted “in the sole concern for appeasement”, did not want to “offend anyone”, and, in a reply on Instagram, that the photo was “creating new pain”, which Le Mague reports as pain within part of Deauville's Jewish community.",
+      "bullets": [
+        "<b>The photo:</b> a football match in Gaza. Behind it, the buildings the war left.",
+        "<b>The reason:</b> “this photo is precisely creating new pain”, so “we are removing this photo from the exhibition.”",
+        "<b>The replacement:</b> cyclists.",
+        "<b>The backfire:</b> “They want to hide this photo? Then let's show it everywhere.” Manon Aubry, MEP. So we are."
+      ],
+      "comment": "A sports festival took down a photo of people playing sport, to avoid causing pain. The pain was in the background: the buildings. The photographer didn't knock them down.",
+      "figure": {
+        "src": "/img/deauville-gaza-football-photo-jehad-alshrafi-ap-removed-nouvelles-douleurs.webp",
+        "title": "The photo Deauville took down",
+        "alt": "Aerial view of a green artificial football pitch in Gaza, with players in white and red shirts mid-match and spectators along the fence. Behind the pitch, a multi-storey building is torn open floor by floor, with rubble heaped against the stadium wall and more damaged buildings under a hazy sky.",
+        "caption": "Gaza Sports Club v Al-Ahly, Gaza, 14 February 2026. Photo: Jehad Alshrafi / Associated Press. Removed from the Deauville Sport Images exhibition around 20 August 2026 and replaced with a photo of cyclists.",
+        "credit": {
+          "url": "https://lemague.net/spip.php?id_article=12550&page=article",
+          "label": "Image via Le Mague ↗"
+        }
+      },
+      "dossier": [
+        {
+          "id": "what-the-town-said",
+          "heading": "What the town said",
+          "html": "<p style=\"margin:0.7rem 0\">Deauville's town hall gave several reasons. They don't all agree with each other.</p>",
+          "table": {
+            "cols": [
+              "What it said",
+              "In English",
+              "Where"
+            ],
+            "rows": [
+              [
+                "« Nous ne voulons pas entrer dans la polémique, ni heurter qui que ce soit. »",
+                "“We don't want to enter into the controversy, or offend anyone.”",
+                "To Le Pays d'Auge, quoted by <a href=\"https://www.newarab.com/news/french-sports-fest-scraps-gaza-football-picture-after-pressure\" target=\"_blank\" rel=\"noopener\">The New Arab</a> and <a href=\"https://lemague.net/spip.php?id_article=12550&page=article\" target=\"_blank\" rel=\"noopener\">Le Mague</a>"
+              ],
+              [
+                "« Puisque cette photo crée précisément de nouvelles douleurs, et pour faire taire cette polémique disproportionnée, nous retirons cette photo de l'exposition. »",
+                "“Since this photo is precisely creating new pain, and to silence this disproportionate controversy, we are removing this photo from the exhibition.”",
+                "Instagram reply, quoted by <a href=\"https://dialectik-football.info/photo-de-gaza-a-deauville-la-censure-reprise-de-volee/\" target=\"_blank\" rel=\"noopener\">Dialectik Football</a> from Libération"
+              ],
+              [
+                "« Aucune pression n'a été exercée (…) dans un seul souci d'apaisement (…) ni un jugement sur son contenu, ni une remise en cause de sa valeur artistique ou documentaire, ni une atteinte à la liberté de création. »",
+                "“No pressure was exerted… solely out of concern for appeasement… neither a judgement on its content, nor a challenge to its artistic or documentary value, nor an infringement of creative freedom.”",
+                "Mayor's office statement, <a href=\"https://www.lecourrierdelatlas.com/deauville-censure-photo-gaza/\" target=\"_blank\" rel=\"noopener\">Le Courrier de l’Atlas</a>"
+              ],
+              [
+                "Not “pro-Hamas”",
+                "The town accepted the photo was not pro-Hamas, but cited “new pain” in part of Deauville's Jewish community",
+                "Its reply to local councillor Sylvain Larcher, as reported by <a href=\"https://lemague.net/spip.php?id_article=12550&page=article\" target=\"_blank\" rel=\"noopener\">Le Mague</a> (paraphrase)"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "who-wanted-it-gone",
+          "heading": "Who wanted it gone",
+          "html": "<p style=\"margin:0.7rem 0\">The town names nobody. On 11 August Mike Krief, a pro-Israel activist with about 77,000 Instagram followers, wrote to the town hall about the photo, and mocked “les pauvres fakestiniens” (“the poor fakestinians”). Nine days later he celebrated its removal (<a href=\"https://dialectik-football.info/photo-de-gaza-a-deauville-la-censure-reprise-de-volee/\" target=\"_blank\" rel=\"noopener\">Dialectik Football</a>). The town's “new pain” reply was posted under his post, and, according to Libération as cited by Dialectik, it was addressed to Deauville's Jewish community and spoke of “the suffering created by Palestinian terrorism.” Le Mague's caution: Krief's satisfaction “is not enough, on its own, to establish that he was directly behind the decision.”</p>"
+        },
+        {
+          "id": "why-it-is-here",
+          "heading": "Why it is in this section",
+          "html": "<p style=\"margin:0.7rem 0\">Nobody, in any source we read, called the photo antisemitic in so many words. That is why this case is quieter than W1, and why it belongs here anyway. A photo of a football match in Gaza was treated as an injury to the Jews of a Normandy seaside town, who had nothing to do with the buildings behind the pitch. That is the last step of <a href=\"/talking-about-war-crimes-is-not-antisemitic/\">the playbook</a>: fold “Israel” and “Jews” into one word, and a picture of what Israel's army did becomes an offence against Jews. The town said it wasn't judging the content. It took down the content.</p>"
+        },
+        {
+          "id": "what-happened-next",
+          "heading": "What happened next",
+          "html": "<ul><li><b>Sylvain Larcher</b>, the local Socialist Party secretary, noticed the swap on the evening of 20 August: “Why was this photograph removed?” (<a href=\"https://www.lecourrierdelatlas.com/deauville-censure-photo-gaza/\" target=\"_blank\" rel=\"noopener\">Le Courrier de l’Atlas</a>)</li><li><b>Arthur Delaporte</b>, Socialist MP for Calvados: the wish not to “offend” “cannot become a principle of cultural deprogramming”; he asked the town to publish its reasons and apologise (<a href=\"https://www.lecourrierdelatlas.com/deauville-censure-photo-gaza/\" target=\"_blank\" rel=\"noopener\">Le Courrier de l’Atlas</a>).</li><li><b>Reporters Without Borders</b> (Martin Roux, on France Inter): “Appeasement is not removing this photo. Appeasement is explaining the context of this photo.” (<a href=\"https://dialectik-football.info/photo-de-gaza-a-deauville-la-censure-reprise-de-volee/\" target=\"_blank\" rel=\"noopener\">Dialectik Football</a>)</li><li><b>Agnès Callamard</b>, Amnesty International's secretary general: “Showing it everywhere is an act of resistance, against censorship, against the attempt to erase the reality of the genocide in Gaza.” (<a href=\"https://www.lecourrierdelatlas.com/deauville-censure-photo-gaza/\" target=\"_blank\" rel=\"noopener\">Le Courrier de l’Atlas</a>)</li><li><b>Manon Aubry</b>, MEP: “Ils veulent cacher cette photo? Alors montrons-la partout.” Her post passed 155,000 views in three days, per <a href=\"https://dialectik-football.info/photo-de-gaza-a-deauville-la-censure-reprise-de-volee/\" target=\"_blank\" rel=\"noopener\">Dialectik Football</a>.</li></ul><p style=\"margin:0.7rem 0\"><b>The court (unconfirmed).</b> A note posted under Dialectik Football's article on 2 September says the administrative court in Caen suspended the town's decision on Monday 31 August, after the Observatoire de la liberté de création asked for an urgent ruling. We have not found the ruling or a second source, and no source we read reports the photo going back up.</p>"
+        },
+        {
+          "id": "the-backfire",
+          "heading": "The backfire",
+          "html": "<p style=\"margin:0.7rem 0\">One photo on a harbour in Normandy, seen by people walking past, became a story in the French national press, Amnesty's secretary general's call to show it everywhere, an MEP's post with 155,000 views, and now this page. The cyclists are doing fine.</p>"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.newarab.com/news/french-sports-fest-scraps-gaza-football-picture-after-pressure",
+          "source": "The New Arab",
+          "headline": "French sports festival removes image of football in Gaza ruins after 'outside pressure'",
+          "published": "2026-08-25"
+        },
+        {
+          "url": "https://lemague.net/spip.php?id_article=12550&page=article",
+          "source": "Le Mague",
+          "headline": "Deauville retire une photo de Gaza : la censure au nom de ceux qu'elle pourrait « heurter »",
+          "published": "2026-08-26"
+        },
+        {
+          "url": "https://www.lecourrierdelatlas.com/deauville-censure-photo-gaza/",
+          "source": "Le Courrier de l'Atlas",
+          "headline": "Deauville : censure d'une photo de Gaza, la polémique enfle",
+          "published": "2026-08-28"
+        },
+        {
+          "url": "https://dialectik-football.info/photo-de-gaza-a-deauville-la-censure-reprise-de-volee/",
+          "source": "Dialectik Football",
+          "headline": "Photo de Gaza à Deauville: la censure reprise de volée!",
+          "published": "2026-08-30"
+        },
+        {
+          "url": "https://lasentinelle.dz/index.php/2026/08/29/une-photo-de-ghaza-censuree-a-deauville-quand-on-tente-deffacer-la-memoire-palestinienne-en-silence/",
+          "source": "La Sentinelle",
+          "headline": "Une photo de Ghaza censurée à Deauville : Quand on tente d'effacer la mémoire palestinienne en silence",
+          "published": "2026-08-29"
+        },
+        {
+          "url": "https://www.thecanary.co/skwawkbox/2026/08/25/gaza-photojournalist/",
+          "source": "The Canary (Skwawkbox)",
+          "headline": "Gaza photographer dropped as French festival bows to Israel lobby",
+          "published": "2026-08-25",
+          "stance": "pro-palestinian"
+        }
+      ],
+      "verify": "No source we read reports anyone calling the photo antisemitic; it is here for the “new pain” framing, explained below. The town's Instagram reply is quoted from Dialectik Football citing Libération, not from the post itself. The Caen court ruling rests on one unconfirmed note. The photo is AP's; we show it, credited, under the site's image principle, and will take it down if the photographer objects."
     },
     {
       "id": "naza-propaganda",
