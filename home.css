@@ -14,6 +14,9 @@ main > .section { max-width: 760px; }
 .hc:hover { transform: translateY(-3px); border-color: var(--accent); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08); }
 .hc-media { aspect-ratio: 16 / 9; overflow: hidden; background: var(--line); }
 .hc-media img { width: 100%; height: 100%; object-fit: cover; display: block; transform-origin: 50% 40%; }
+.hc-media video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hc-media video + .still { display: none; }
+@media (prefers-reduced-motion: reduce) { .hc-media video { display: none; } .hc-media video + .still { display: block; } }
 .hc.noimg .hc-media { aspect-ratio: 16 / 5; position: relative; background: linear-gradient(135deg, #ece9e2, #f6f5f2 55%, #efe6e2); }
 .hc.noimg:nth-child(3n+1) .hc-media { background: linear-gradient(135deg, #ece9e2, #f6f5f2 55%, #efe6e2); }
 .hc.noimg:nth-child(3n+2) .hc-media { background: linear-gradient(200deg, #e8ecef, #f6f5f2 60%, #ece9e2); }

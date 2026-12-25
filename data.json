@@ -4236,7 +4236,7 @@
       "id": "doctors-under-fire",
       "section": "main",
       "number": 13,
-      "title": "Attacks on Gaza health workers and the documentary \"Gaza: Doctors Under Attack\"",
+      "title": "Doctors under fire: attacks on Gaza health workers, and the documentary “Gaza: Doctors Under Attack”",
       "date": "Documented events Oct 2023–2025; film broadcast July 2025",
       "summary": "The 2025 documentary \"Gaza: Doctors Under Attack\" — originally commissioned by the BBC under the title \"Gaza: Medics Under Fire\" and broadcast by Channel 4 in July 2025 after the BBC dropped it — presents testimony from Palestinian health workers about Israeli military attacks on Gaza's hospitals and the killing, detention, and alleged torture of medical staff. According to Physicians for Human Rights–Israel, around 250 health workers have been taken from Gaza into Israeli detention since October 2023 and at least six have died in custody, including Al-Shifa surgeon Dr. Adnan al-Bursh, who died in Ofer prison in April 2024, while Kamal Adwan Hospital director Dr. Hussam Abu Safiya remains held without charge.",
       "links": [
@@ -4339,6 +4339,12 @@
           "source": "Euronews",
           "headline": "Israeli army detains dozens of workers at hospital in northern Gaza",
           "published": "2024-12-28"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=OZ2hZE6P37E",
+          "source": "Zandland (YouTube)",
+          "headline": "Breaking Ranks: The Untold Story of Israel's War in Gaza",
+          "published": "2025-11-16"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/Killing_of_health_workers_in_the_Gaza_war",
@@ -4356,6 +4362,13 @@
         "Around 250 Gaza health workers taken into detention; at least six died there.",
         "Al-Shifa's chief orthopedic surgeon, Dr. Adnan al-Bursh, died in an Israeli prison.",
         "The BBC commissioned the film about it — then dropped it. Channel 4 aired it."
+      ],
+      "dossier": [
+        {
+          "id": "poor-night-visibility",
+          "heading": "The ambulances had their lights on. The excuse: “poor night visibility”",
+          "html": "<figure class=\"poster\" style=\"max-width:720px;margin:0.8rem auto\"><video controls muted playsinline preload=\"none\" poster=\"/video/rafah-ambulances-flashing-lights-poor-night-visibility-breaking-ranks.webp\" src=\"/video/rafah-ambulances-flashing-lights-poor-night-visibility-breaking-ranks.mp4\" style=\"display:block;width:100%;height:auto;aspect-ratio:16 / 9\" aria-label=\"Silent 16-second clip. An ambulance with its emergency lights flashing drives down a dark road, filmed from the vehicle behind. Then text: An Israeli military review found that the IDF did not recognise the ambulances “due to poor night visibility.” A deputy commander was dismissed and a commanding officer reprimanded. No-one has been arrested or charged. The IDF said it “regrets the harm caused to uninvolved civilians.”\"></video><figcaption>Rafah, 23 March 2025: phone video recovered from the paramedic Rifaat Radwan, who was killed. Then the Israeli military’s explanation. 16 seconds, no sound, from <a href=\"https://www.youtube.com/watch?v=OZ2hZE6P37E&t=2976s\" target=\"_blank\" rel=\"noopener\">Breaking Ranks (Zandland), at 49:36</a>; we put the ambulance first and enlarged the text. The film is from 2025: a criminal investigation was ordered in August 2026. The 15 killed were eight Red Crescent medics, six Civil Defence workers and a UN staff member.</figcaption></figure><p style=\"margin:0.7rem 0\">This is one attack out of many on Gaza’s health workers. The full record is on <a href=\"/rafah-paramedics/\">22, the killing of 15 emergency workers in Rafah</a>. More soldiers’ accounts are on <a href=\"/breaking-ranks-inside-israels-war-itv-whistleblowers/\">C3, Breaking Ranks</a>.</p>"
+        }
       ]
     },
     {
@@ -6836,7 +6849,7 @@
       "number": 22,
       "title": "Killing of 15 emergency workers in Rafah",
       "date": "23 March 2025 (bodies recovered 30 March 2025)",
-      "summary": "On 23 March 2025, Israeli forces in Tel al-Sultan, Rafah, killed 15 emergency workers — eight Palestine Red Crescent paramedics, six Civil Defence members and a UN staffer — whose bodies were recovered a week later from a shallow mass grave alongside their crushed ambulances, with UN OCHA official Jonathan Whittall saying they were struck \"one by one\". Mobile-phone video recovered from paramedic Rifaat Radwan, verified and published by the New York Times and shown by the Red Crescent at the UN, showed the ambulances' emergency lights flashing — contradicting the IDF's initial claim that the vehicles advanced suspiciously without lights — and an IDF inquiry released on 20 April 2025 acknowledged \"professional failures\", dismissing the deputy battalion commander involved.",
+      "summary": "On 23 March 2025, Israeli forces in Tel al-Sultan, Rafah, killed 15 emergency workers — eight Palestine Red Crescent paramedics, six Civil Defence members and a UN staffer — whose bodies were recovered a week later from a shallow mass grave alongside their crushed ambulances, with UN OCHA official Jonathan Whittall saying they were struck \"one by one\". Mobile-phone video recovered from paramedic Rifaat Radwan, verified and published by the New York Times and shown by the Red Crescent at the UN, showed the ambulances' emergency lights flashing — contradicting the IDF's initial claim that the vehicles advanced suspiciously without lights — and an IDF inquiry released on 20 April 2025 acknowledged \"professional failures\", dismissing the deputy battalion commander involved. On 19 August 2026 the Israeli military ordered a criminal investigation into the killings.",
       "links": [
         {
           "url": "https://forensic-architecture.org/investigation/the-massacre-of-aid-workers-in-tel-al-sultan",
@@ -6915,6 +6928,30 @@
           "headline": "Two hours of terror: Sky News investigation reveals how Israel deadly attack on aid workers unfolded",
           "published": "2025-04-18",
           "headline_via": "gdelt"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=OZ2hZE6P37E",
+          "source": "Zandland (YouTube)",
+          "headline": "Breaking Ranks: The Untold Story of Israel's War in Gaza",
+          "published": "2025-11-16"
+        },
+        {
+          "url": "https://www.npr.org/2026/08/20/nx-s1-5939310/israeli-military-criminal-probes",
+          "source": "NPR (AP)",
+          "headline": "Israeli military launches criminal probes into killings of 5-year-old and paramedics",
+          "published": "2026-08-20"
+        },
+        {
+          "url": "https://www.npr.org/2025/04/20/nx-s1-5370617/israeli-probe-killings-15-palestinian-medics-gaza-finds-professional-failures",
+          "source": "NPR",
+          "headline": "Israeli probe into killing of 15 Palestinian medics finds 'professional failures'",
+          "published": "2025-04-20"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2025/4/20/israeli-army-only-finds-professional-failures-in-gaza-aid-worker-killings",
+          "source": "Al Jazeera",
+          "headline": "Israeli army only finds ‘professional failures’ in Gaza aid worker killings",
+          "published": "2025-04-20"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/Rafah_paramedic_massacre",
@@ -6929,7 +6966,50 @@
       "bullets": [
         "Fifteen rescue workers killed “one by one,” then buried with their crushed ambulances.",
         "The recovered phone video showed flashing emergency lights — the army's story said there were none.",
-        "A week in a shallow mass grave before anyone was allowed to reach them."
+        "A week in a shallow mass grave before anyone was allowed to reach them.",
+        "<b>The excuse:</b> the army’s review blamed “poor night visibility”. In the video, the lights are flashing."
+      ],
+      "dossier": [
+        {
+          "id": "the-official-excuse",
+          "heading": "The official excuse, step by step",
+          "html": "<figure class=\"poster\" style=\"max-width:720px;margin:0.8rem auto\"><video controls muted playsinline preload=\"none\" poster=\"/video/rafah-ambulances-flashing-lights-poor-night-visibility-breaking-ranks.webp\" src=\"/video/rafah-ambulances-flashing-lights-poor-night-visibility-breaking-ranks.mp4\" style=\"display:block;width:100%;height:auto;aspect-ratio:16 / 9\" aria-label=\"Silent 16-second clip. An ambulance with its emergency lights flashing drives down a dark road, filmed from the vehicle behind. Then text: An Israeli military review found that the IDF did not recognise the ambulances “due to poor night visibility.” A deputy commander was dismissed and a commanding officer reprimanded. No-one has been arrested or charged. The IDF said it “regrets the harm caused to uninvolved civilians.”\"></video><figcaption>Rafah, 23 March 2025: phone video recovered from the paramedic Rifaat Radwan, who was killed. Then the Israeli military’s explanation. 16 seconds, no sound, from <a href=\"https://www.youtube.com/watch?v=OZ2hZE6P37E&t=2976s\" target=\"_blank\" rel=\"noopener\">Breaking Ranks (Zandland), at 49:36</a>; we put the ambulance first and enlarged the text. The film is from 2025: a criminal investigation was ordered in August 2026. The 15 killed were eight Red Crescent medics, six Civil Defence workers and a UN staff member.</figcaption></figure>",
+          "table": {
+            "cols": [
+              "When",
+              "What happened",
+              "Source"
+            ],
+            "rows": [
+              [
+                "At first",
+                "The Israeli military said the vehicles were “advancing suspiciously” without headlights or emergency signals.",
+                "<a href=\"https://www.npr.org/2026/08/20/nx-s1-5939310/israeli-military-criminal-probes\" target=\"_blank\" rel=\"noopener\">NPR (AP)</a>"
+              ],
+              [
+                "Then the video",
+                "A dead paramedic’s phone showed the emergency lights flashing and the logos visible. The military backtracked.",
+                "<a href=\"https://www.npr.org/2026/08/20/nx-s1-5939310/israeli-military-criminal-probes\" target=\"_blank\" rel=\"noopener\">NPR (AP)</a>"
+              ],
+              [
+                "20 April 2025",
+                "The military’s review said the deputy commander took the ambulances for Hamas vehicles “due to poor night visibility”. It found “professional failures” and no evidence of execution, and said the military “regrets the harm caused to uninvolved civilians”. The deputy commander was to be dismissed and a brigade commander reprimanded.",
+                "<a href=\"https://www.npr.org/2025/04/20/nx-s1-5370617/israeli-probe-killings-15-palestinian-medics-gaza-finds-professional-failures\" target=\"_blank\" rel=\"noopener\">NPR</a>, <a href=\"https://www.aljazeera.com/news/2025/4/20/israeli-army-only-finds-professional-failures-in-gaza-aid-worker-killings\" target=\"_blank\" rel=\"noopener\">Al Jazeera</a>"
+              ],
+              [
+                "The same day",
+                "The military said six of the dead were Hamas members. Al Jazeera reported that it gave no evidence. The Palestine Red Crescent called the report “full of lies”.",
+                "<a href=\"https://www.aljazeera.com/news/2025/4/20/israeli-army-only-finds-professional-failures-in-gaza-aid-worker-killings\" target=\"_blank\" rel=\"noopener\">Al Jazeera</a>"
+              ],
+              [
+                "19 August 2026",
+                "The military ordered a criminal investigation. The Red Crescent said Israeli measures were “not enough” and asked for an international one.",
+                "<a href=\"https://www.npr.org/2026/08/20/nx-s1-5939310/israeli-military-criminal-probes\" target=\"_blank\" rel=\"noopener\">NPR (AP)</a>"
+              ]
+            ],
+            "note": "Checked on 25 December 2026: we have found no report of charges."
+          }
+        }
       ]
     },
     {
