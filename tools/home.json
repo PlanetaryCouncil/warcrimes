@@ -31,7 +31,12 @@
   },
   "organs-missing": {
    "short": "Bodies returned bound and blindfolded",
-   "line": "Gaza health officials and forensic doctors say many of the hundreds of bodies Israel returned during the ceasefire arrived bound, blindfolded or marked by torture; claims of missing organs remain unconfirmed."
+   "line": "Reporters saw bound wrists in photos of the bodies Israel returned. Gaza officials also report bodies crushed by tanks, and allege missing organs. What is known, what is claimed, and what would settle it."
+  },
+  "organ-harvesting-israel-1990s-abu-kabir": {
+   "short": "The 1990s: organs taken without consent",
+   "line": "Israel’s state forensic institute took corneas, skin, heart valves and bones from the dead without asking their families. Israelis and Palestinians. Israel acknowledged it in 2009.",
+   "image": "none"
   },
   "right-to-rape": {
    "short": "Sde Teiman: the mob and the charges",
@@ -110,6 +115,11 @@
    "short": "Child amputees: 238 times Ukraine",
    "line": "About 1,000 children in Gaza had lost one or both legs by the end of November 2023, UNICEF said — per child, roughly 238 times Ukraine's rate; the Israeli government calls the figure unfounded."
   },
+  "muhammad-bhar": {
+   "short": "Muhammad Bhar: a dog, then alone",
+   "line": "Muhammad Bhar, 24, who had Down syndrome and autism, was bitten by an Israeli army dog during a raid on his family's home in Gaza City on 3 July 2024; the army told the BBC its troops then left him alone after soldiers were hit by an RPG, and his family found his body about a week later.",
+   "image": "none"
+  },
   "docket-golan": {
    "short": "May Golan — Minister for Social Equality",
    "line": "She told the Knesset she was “proud of the ruins of Gaza”; no court has charged her over Gaza."
@@ -161,6 +171,85 @@
   "hjs": {
    "short": "The Henry Jackson Society's human-shields report",
    "line": "Its 87-page report on Hamas's “human shield strategy” sends about four in ten of its links to Israeli army sources."
+  },
+  "suffering-from-a-distance": {
+   "short": "Suffering to watch it from a distance",
+   "line": "From an X post — “The suffering in Gaza is so unbearable, people suffer from a distance” — a sourced dossier on Israeli trauma and suffering in the Gaza war: CNN's bulldozer operator who said he could no longer eat meat, Pompeo on the “victims of Gaza”, the reported figures, and both sides of the debate over how this coverage is framed.",
+   "image": "/img/suffering-to-watch-it-from-a-distance-gaza-riviera-versus-winter-tents-x-post.webp"
+  },
+  "divide-and-conquer": {
+   "short": "Divide and conquer: Israel’s five Gaza militias",
+   "line": "Reuters found that Israel funds, arms and directs five Palestinian militias in Gaza, about 1,000 fighters, accused of killings, beatings and displacement; legal scholars say the abuses likely amount to war crimes."
+  },
+  "torture-self-assessment-form": {
+   "short": "One torture form for every captive",
+   "line": "Our one-page, 20-question form, identical in English, Arabic and Hebrew, documents the treatment of hostages held by Hamas and detainees held by Israel to one standard. It is voluntary and anonymous."
+  },
+  "hamas-leaders-abroad": {
+   "short": "Hamas leaders abroad: 35 names, 5 killed",
+   "line": "Every senior Hamas official based outside Gaza, according to an Israeli OSINT list of December 2026, in English, Arabic and Hebrew. They are also the people who would have to sign a peace."
+  },
+  "bbc-bias-dossier": {
+   "short": "From the front lines of propaganda: a “BBC bias” dossier",
+   "line": "A preserved copy of “BBC and Israel: the evidence of bias”. Of the 135 addresses it cites, 22 go to The Jewish Chronicle, 22 to The Telegraph and 19 to CAMERA UK, and the first two items at its top are sourced to CAMERA UK and HonestReporting. Every address is shown defanged, with spaces, so none passes on SEO authority.",
+   "image": "none"
+  },
+  "pmo-records": {
+   "short": "Netanyahu's handover to Eisenkot: wiped computers and missing records",
+   "line": "Channel 12 reported that when Gadi Eisenkot's team entered the Prime Minister's Office in December 2026, the computers had been reformatted and no binders or briefing papers were left. The allegations, the calls to preserve servers and backups, the 2021 shredding precedent, and why the state may be unable to prove what is missing.",
+   "image": "none"
+  },
+  "naza-propaganda": {
+   "short": "NAZA documentary and fake NAZA",
+   "line": "The real NAZA, by Yuval Abraham and Rachel Szor for The Guardian, set beside “Naza: The Real Story”, the Israeli counter-film that took its name. How fast the counter-film appeared, where it says “the most moral army in the world”, and why testimonies from Israeli sources are harder to dismiss.",
+   "image": "/img/naza-propaganda-admiral-fl-amingo-most-moral-army-satire.webp"
+  },
+  "sinwar-wsj-messages": {
+   "short": "Sinwar’s messages, according to the WSJ",
+   "line": "In June 2024 the Wall Street Journal reported messages it said Yahya Sinwar sent to mediators and Hamas leaders abroad, describing Gaza’s civilian deaths as “necessary sacrifices”. Hamas denied he said it, and CNN said it could not confirm the messages were authentic.",
+   "image": "none"
+  },
+  "may-golan": {
+   "short": "May Golan: “proud of the ruins of Gaza” in Hebrew, and her English interview with Piers Morgan",
+   "line": "In the Knesset on 19 February 2024, Likud minister May Golan said she was “personally proud of the ruins of Gaza” and called for “no dove and no olive branch, only a sword” against Sinwar. On Piers Morgan Uncensored in July 2025 she asked, in English, whether the IDF was “happy when he's bombing hospitals or schools”. The speech, the interview, and the clip on X that sets them side by side.",
+   "image": "none"
+  },
+  "gaza-scrap-metal": {
+   "short": "Scrap metal from Israel at Brindisi: Gaza’s rubble, and human remains?",
+   "line": "A Brindisi campaign group complained to prosecutors on 14 December 2026 that ferrous scrap shipped from Israel’s port of Ashdod was debris from Gaza’s bombed buildings, possibly carrying asbestos or human remains. ARPA Puglia, the regional environmental agency, took samples; by 21 December no results were public, and Israel’s embassy in Rome denied exporting scrap from Gaza’s rubble.",
+   "image": "none"
+  },
+  "mintpress-news": {
+   "short": "MintPress News: fearless reporting, often very inconvenient",
+   "line": "An independent, reader-funded outlet founded in 2012 by Mnar Adley. PayPal banned it in April 2022 without a reason, GoFundMe shut its campaigns, and in December 2025 MintPress said Indiegogo withheld $51,411 in pledges. In December 2026 it published State Department records in which a contractor labelled it “Russian Gray Propaganda”. What is documented, and the criticisms.",
+   "image": "none"
+  },
+  "breaking-ranks": {
+   "short": "Breaking Ranks: IDF soldiers' first-hand accounts on ITV",
+   "line": "A one-hour Zandland documentary for ITV, broadcast on 10 November 2025 and free on YouTube, in which IDF conscripts, reservists and veterans describe loosened rules of fire, Palestinians used as human shields and fire on civilians at aid sites in Gaza. The IDF's response, and the film's International Emmy for Current Affairs.",
+   "image": "/img/breaking-ranks-zandland-youtube-thumbnail.webp"
+  },
+  "paid-debaters": {
+   "short": "Paid debaters: a $250,000 “Israeli Debate Team” for U.S. campuses",
+   "line": "A US foreign-agent filing received on 20 November 2026 shows Bimot Digital registered for “LDRS Group LLC on behalf of the State of Israel”, owned by Stagwell. The attached agreement pays for 4 to 6 Israeli debaters, an “intensive professional Bootcamp”, a 10-day US tour and at least 80 short videos aimed at 10 million impressions. Two debaters disclosed fees of $4,708 and $3,139."
+  },
+  "darvo": {
+   "short": "DARVO: “No, you are!”",
+   "line": "Deny, attack, reverse victim and offender. Ten examples from Hamas, Israel, Trump, Putin and others, each with the accusation, the reply in its own words, and what it leaves unanswered."
+  },
+  "nepali-peacekeepers": {
+   "short": "Four Nepali peacekeepers, one Israeli shell",
+   "line": "An Israeli shell killed four UN peacekeepers at a marked post in Syria. The army first said it fell short, then that it flew too far. It says there was no immediate threat.",
+   "image": "/img/undof-position-12a-mount-hermon-google-maps-satellite-card.webp"
+  },
+  "gaza-airdrops": {
+   "short": "Airdrops over Gaza: food from the sky, and a photo opportunity",
+   "line": "Planes dropped food into Gaza while lorries waited at the crossings. All 11 RAF drops carried about as much as five or six lorries. Twelve people were reported drowned trying to reach one US drop, and by August 2025 Gaza’s media office counted 23 killed. Israel’s army said its own measures were meant partly to “refute the false claims of deliberate starvation”.",
+   "image": "https://assets.publishing.service.gov.uk/media/6601ba19a6c0f7bb15ef9289/s960_ACSSU-20240324-0045-Humanitarian_aid-0170.jpg"
+  },
+  "bazooka-argument": {
+   "short": "The “my uncle had a bazooka in Vietnam” argument",
+   "line": "Asked about skulls in boxes and bodies with organs missing, Israel’s army replied that its soldiers had not been near the hospital in months. The Red Cross had brought the bodies there. The organ claim is unproven, but this did not answer it. Anatomy of an excuse."
   }
  },
  "israel": {

@@ -20,10 +20,12 @@ n = max([d.get('number') or 0 for d in top], default=0)
 for d in top:
     if d.get('number'): LABEL[d['id']] = f"{d['number']:02d}"
     else: n += 1; LABEL[d['id']] = f'{n:02d}'
-for s, p in (('developing', 'L'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P')):
+for s, p in (('developing', 'L'), ('beyond', 'BG'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P'), ('courageous', 'C'), ('politics', 'IP'), ('outrage', 'O')):
     for i, d in enumerate(sec(s)): LABEL[d['id']] = f'{p}{i + 1}'
 for d in incidents:
     if d.get('subsection_of'): LABEL[d['id']] = LABEL[d['subsection_of']] + d.get('label_suffix', 'B')
+for d in incidents:  # standalone category entries carry their own short `label`
+    if d['id'] not in LABEL and d.get('label'): LABEL[d['id']] = d['label']
 numbered = sorted([d for d in incidents if d['section'] in ('main', 'closers')], key=lambda d: LABEL[d['id']])  # 01 … 07, 07B, 08 … 24
 
 def picture(d):
@@ -40,7 +42,7 @@ def card(d, eager=False):
     url = f'/{path(d)}/'
     media = f'<img src="{e(src)}" alt="" loading="{"eager" if eager else "lazy"}" decoding="async">' if src else ''
     return (f'<article class="hc{"" if src else " noimg"}" id="{e(d["id"])}">'
-            f'<div class="hc-media" data-n="{LABEL[d["id"]]}">{media}</div>'
+            f'<div class="hc-media{" hc-share" if (src or "").startswith("/img/share-") else ""}" data-n="{LABEL[d["id"]]}">{media}</div>'
             f'<h3><span class="num">{LABEL[d["id"]]}</span><a href="{url}">{e(c["short"])}</a></h3>'
             f'<p>{e(c["line"])}</p></article>')
 
@@ -64,9 +66,10 @@ rest = [d for d in numbered if int(LABEL[d['id']][:2]) > 20]
 urls = {l['url'] for d in incidents for l in d['links']} | {d['wikipedia'] for d in incidents if d.get('wikipedia')} | {d['official']['url'] for d in incidents if d.get('official')}
 
 MAIN = f'''<header id="top" class="home-head">
-  <div class="overline">Planetary Council · Gaza &amp; the West Bank · 2023–2026</div>
+  <div class="overline">Planetary Council · Gaza, the West Bank &amp; beyond · 2023–2026</div>
   <h1>The War Crimes Safari</h1>
   <p class="sub">The most-documented record of war crimes we can build: one paragraph each on this page, and behind every card the full record — every source dated and named, every official excuse on file. Currently {len(incidents)} entries and {len(urls)} unique source URLs.</p>
+  <p class="curation-note">No one can take in thousands of bloody, mutilated bodies and massacres. That is why we highlight the most researched, best-documented and most unambiguous war crimes here; for the full raw record, see <a href="https://archivegenocide.com/" target="_blank" rel="noopener">Archive Genocide ↗</a>.</p>
 </header>
 <div class="section" id="top20">
   <h2>The Top 20</h2>
@@ -79,11 +82,21 @@ MAIN = f'''<header id="top" class="home-head">
   <p class="sub">Events still unfolding, monitored as the record comes in. Claims here are dated and attributed and may change; each entry says when it was last checked, and every change is a public commit.</p>
 </div>
 {grid(sec('developing'))}
+<div class="section" id="sec-beyond">
+  <h2>Beyond Gaza</h2>
+  <p class="sub">An apology first: we started with Gaza and stayed there. While Israel was striking Lebanon, we were not documenting it. There is always a new war crime around the corner, so this section covers alleged war crimes elsewhere, and we may go back for ones we missed. Already on file: <a href="/doha-strike/">18, the strike on Doha, Qatar</a>.</p>
+</div>
+{grid(sec('beyond'))}
 <div class="section" id="sec-closers">
   <h2>The closers — three you haven't heard, and the newest entry</h2>
   <p class="sub">Because everything became completely normalized.</p>
 </div>
 {grid(rest)}
+<div class="section" id="sec-framing">
+  <h2>Framing and coverage</h2>
+  <p class="sub">A separate category, outside the numbered record: how suffering is framed and reported, starting with Israeli trauma and suffering in the Gaza war, set against the suffering in Gaza itself.</p>
+</div>
+{grid(sec('framing'))}
 <div class="section" id="ten-names">
   <h2>Ten names, two sides</h2>
   <p class="sub">The same question asked of both: who could be brought before a court of law? Each Israeli name opens its page on The Docket.</p>
@@ -102,6 +115,9 @@ t = idx.read_text()
 t = put(t, 'MAIN', MAIN)
 t = put(t, 'HAMAS', grid(sec('hamas')))
 t = put(t, 'PROPAGANDA', grid(sec('propaganda')))
+t = put(t, 'COURAGEOUS', grid(sec('courageous')))
+t = put(t, 'POLITICS', grid(sec('politics')))
+t = put(t, 'OUTRAGE', grid(sec('outrage')))
 idx.write_text(t)
 shown = re.findall(r'<article class="hc[^"]*" id="([^"]+)"', t)
 assert len(shown) == len(set(shown)), 'an entry appears twice on the home page'

@@ -53,8 +53,10 @@ def labels():
     for d in top:
         if d.get('number'): out[d['id']] = f"{d['number']:02d}"
         else: n += 1; out[d['id']] = f'{n:02d}'
-    for sec, p in (('developing', 'L'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P')):
+    for sec, p in (('developing', 'L'), ('beyond', 'BG'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P'), ('courageous', 'C'), ('politics', 'IP'), ('outrage', 'O')):
         for i, d in enumerate([d for d in incidents if d['section'] == sec]): out[d['id']] = f'{p}{i + 1}'
+    for d in incidents:  # standalone category entries carry their own short `label` (e.g. "Framing") instead of a number
+        if d['id'] not in out and d.get('label'): out[d['id']] = d['label']
     for d in incidents:
         if d.get('subsection_of'):
             parent = next((p for p in incidents if p['id'] == d['subsection_of']), None)
@@ -70,13 +72,13 @@ def labels():
     return out
 LABEL = labels()
 def _order_key(d):
-    sec = ['developing', 'main', 'closers', 'docket', 'hamas', 'propaganda'].index(d['section'])
+    sec = ['developing', 'main', 'closers', 'beyond', 'docket', 'hamas', 'propaganda', 'courageous', 'politics', 'outrage', 'framing'].index(d['section'])  # standalone category pages come last in the pager chain
     if d['section'] in ('main', 'closers'):  # numbered entries: walk them by their stable number (07, 07B, 08 …), whichever list they sit in
         return (1, LABEL[d['id']], 0)
     return (sec, '', incidents.index(d))
 ORDER = sorted(incidents, key=_order_key)
-SECTION_NAME = {'developing': 'Developing situation', 'main': 'Incidents', 'closers': 'Closers', 'docket': 'The Docket', 'hamas': 'Hamas', 'propaganda': 'Propaganda desk'}
-SECTION_ANCHOR = {'developing': '#sec-developing', 'main': '#top', 'closers': '#sec-closers', 'docket': '#sec-docket', 'hamas': '#sec-hamas', 'propaganda': '#sec-propaganda'}
+SECTION_NAME = {'beyond': 'Beyond Gaza', 'framing': 'Framing and coverage', 'developing': 'Developing situation', 'main': 'Incidents', 'closers': 'Closers', 'docket': 'The Docket', 'hamas': 'Hamas', 'propaganda': 'Propaganda desk', 'courageous': 'Courageous reporting', 'politics': 'Israeli Politics', 'outrage': 'Things that should cause outrage'}
+SECTION_ANCHOR = {'beyond': '#sec-beyond', 'framing': '#sec-framing', 'developing': '#sec-developing', 'main': '#top', 'closers': '#sec-closers', 'docket': '#sec-docket', 'hamas': '#sec-hamas', 'propaganda': '#sec-propaganda', 'courageous': '#sec-courageous', 'politics': '#sec-israeli-politics', 'outrage': '#sec-outrage'}
 
 def plain(s): return re.sub(r'<[^>]+>', '', s)
 def first_sentence(s):
@@ -197,7 +199,10 @@ def page(d, prev, nxt):
           'citation': [l['url'] for l in ordered] + ([d['wikipedia']] if d.get('wikipedia') else [])}
     fig = d.get('figure')
     # share (optional) is a social-preview image only; otherwise the poster doubles as the preview
-    og_src = d.get('share') or (fig and fig['src'])
+    # img/share/<id>.jpg (tools/share_cards.py) exists only where the page has no landscape picture of its own
+    auto = f'/img/share/{d["id"]}.jpg'
+    og_src = auto if (ROOT / auto[1:]).exists() else d.get('share') or (fig and fig['src'])
+    if not og_src: print(f'warning: no preview image for {d["id"]}: run /usr/bin/python3 tools/share_cards.py')
     og_image = (f'<meta property="og:image" content="{SITE}{og_src}">\n<meta name="twitter:card" content="summary_large_image">'
                 if og_src else '<meta name="twitter:card" content="summary">')
     # figure is the poster and social preview; figures (optional) adds more posters below it
@@ -227,7 +232,7 @@ def page(d, prev, nxt):
     monitor = ('\n  ' + f'<div class="monitor"><span class="live">● {e(mon["status"])}</span> Last checked {e(mon["last_checked"])}.'
                + (f' {e(mon["note"])}' if mon.get('note') else '') + '</div>') if mon else ''
     score = ''
-    if d['section'] in ('main', 'closers'):
+    if d['section'] in ('main', 'closers') and d.get('scoreboard', True):  # "scoreboard": false hides the satirical scoreboard on entries it does not fit
         score = f'''<div class="score" title="The scoreboard is satire. The facts in it are not.">
       <span>⚑ Excuse: {"on file" if d.get("official") else "none offered"}</span>
       <span>🕊 Response: condemnation &amp; concern</span><span>⚖ Sanctions: none</span><span>✈ Arms exports: uninterrupted</span></div>'''
@@ -236,6 +241,18 @@ def page(d, prev, nxt):
                 f'<a href="{e(off["url"])}" target="_blank" rel="noopener">{e(off["label"])}</a></div>') if off else ''
     wiki = (f'<div class="wiki"><b>Wikipedia</b><a href="{e(d["wikipedia"])}" target="_blank" rel="noopener">'
             f'{e(host(d["wikipedia"]))}{e(urlparse(d["wikipedia"]).path)}</a></div>') if d.get('wikipedia') else ''
+    record_section = '' if not (record_links or machine_links) else f'''<section class="record">
+    <h2>The record — {len(record_links)} sources</h2>
+    <p class="sub">Date, publication and headline for each source, as the source itself published them, grouped by stance. {"Forensic Architecture is pinned first; the rest" if fa else "Sorted"} by publication date. {dated} of {len(record_links)} dated; a blank means the publisher's page didn't expose it, and we don't guess.</p>
+    <div class="tweetbar"><button class="cpall" type="button" data-head="{e(plain(d['title']))}&#10;{url}">𝕏 Copy all as tweet</button><span class="cpmsg" aria-live="polite"></span></div>
+    <table class="sources">
+      <thead><tr><th>Date</th><th>Publication</th><th>Headline</th><th></th></tr></thead>
+      <tbody>
+      {record_rows}
+      </tbody>
+    </table>
+  </section>'''
+
     pager = '<nav class="pager">' + (f'<a href="/{path(prev)}/">← {LABEL[prev["id"]]} {e(plain(prev["title"]))}</a>' if prev else '<span></span>') + \
             (f'<a href="/{path(nxt)}/" style="text-align:right">{LABEL[nxt["id"]]} {e(plain(nxt["title"]))} →</a>' if nxt else '<span></span>') + '</nav>'
     return f'''<!doctype html>
@@ -260,10 +277,14 @@ def page(d, prev, nxt):
   <a class="brand" href="/" style="opacity:1">War Crimes Safari</a>
   <a href="/#top20">Top 20</a>
   <a href="/#sec-developing">Developing</a>
+  <a href="/#sec-beyond">Beyond Gaza</a>
   <a href="/#sec-closers">Closers</a>
   <a href="/#sec-docket">Docket</a>
   <a href="/#sec-hamas">Hamas</a>
   <a href="/#sec-propaganda">Propaganda</a>
+  <a href="/#sec-courageous">Courageous</a>
+  <a href="/#sec-israeli-politics">Israeli Politics</a>
+  <a href="/#sec-outrage">Outrage</a>
   <a href="/talking-about-war-crimes-is-not-antisemitic/">Not antisemitic</a>
   <a href="/al-ahli.html">Contested</a>
   <a href="https://planetarycouncil.org/publications/psychology-of-war-crimes-and-genocide.pdf" target="_blank" rel="noopener">Psychology ↗</a>
@@ -283,20 +304,10 @@ def page(d, prev, nxt):
   {video}
   {figure}
   {dossier}
-  <section class="record">
-    <h2>The record — {len(record_links)} sources</h2>
-    <p class="sub">Date, publication and headline for each source, as the source itself published them, grouped by stance. {"Forensic Architecture is pinned first; the rest" if fa else "Sorted"} by publication date. {dated} of {len(record_links)} dated; a blank means the publisher's page didn't expose it, and we don't guess.</p>
-    <div class="tweetbar"><button class="cpall" type="button" data-head="{e(plain(d['title']))}&#10;{url}">𝕏 Copy all as tweet</button><span class="cpmsg" aria-live="polite"></span></div>
-    <table class="sources">
-      <thead><tr><th>Date</th><th>Publication</th><th>Headline</th><th></th></tr></thead>
-      <tbody>
-      {record_rows}
-      </tbody>
-    </table>
-  </section>
+  {record_section}
 {('  ' + machine) if machine else ''}{('\n  ' + dossier_after) if dossier_after else ''}
   {pager}
-  <footer>Permalink: <a href="{url}">{url}</a> · Data: <a href="/data.json">data.json</a> · Corrections: <a href="https://github.com/PlanetaryCouncil/warcrimes/issues" target="_blank" rel="noopener">open an issue</a></footer>
+  <footer>Permalink: <a href="{url}">{url}</a> · Data: <a href="/data.json">data.json</a> · Corrections: <a href="https://github.com/PlanetaryCouncil/warcrimes/issues" target="_blank" rel="noopener">open an issue</a> · <a href="https://projectumbrellaa.com/" target="_blank" rel="noopener">Project Umbrella ↗</a> · <a href="https://archivegenocide.com/" target="_blank" rel="noopener">Archive Genocide ↗</a> · <a href="https://www.gazaindex.org/" target="_blank" rel="noopener">GazaIndex ↗</a> · <a href="https://www.gazagenocide.org/" target="_blank" rel="noopener">Gaza Genocide Center ↗</a></footer>
 </main>
 <script src="/copy.js"></script>
 </body>
@@ -318,7 +329,9 @@ def main():
         if path(d) != d['id']:  # keep the short URL working: redirect to the keyword URL
             old = ROOT / d['id']; old.mkdir(exist_ok=True)
             target = f'/{path(d)}/'
-            (old / 'index.html').write_text(f'<!doctype html><meta charset="utf-8"><title>War Crimes Safari — moved</title>'
+            # link previews are read from the short URL itself, so copy the page's og:/twitter: tags onto the redirect
+            og = ''.join(re.findall(r'<meta (?:property="og:|name="twitter:)[^>]*>', (out / 'index.html').read_text()))
+            (old / 'index.html').write_text(f'<!doctype html><meta charset="utf-8"><title>War Crimes Safari — moved</title>{og}'
                 f'<link rel="canonical" href="{SITE}{target}"><meta name="robots" content="noindex">'
                 f'<meta http-equiv="refresh" content="0; url={target}"><script>location.replace("{target}"+location.hash)</script>'
                 f'<a href="{target}">{e(plain(d["title"]))}</a>\n')
