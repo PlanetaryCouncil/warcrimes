@@ -141,7 +141,7 @@ table.sources td.h .host { color: var(--muted); font-size: 0.78rem; margin-left:
   table.sources td { display: inline; border: 0; padding: 0; }
   table.sources td.d::after { content: " · "; }
   table.sources td.h { display: block; margin-top: 0.2rem; }
-  table.sources td.p, table.sources td.d { width: auto; }
+  table.sources td.p, table.sources td.d { width: auto; white-space: normal; }
 }
 
 /* propaganda-tagged sources */

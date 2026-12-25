@@ -41,6 +41,9 @@ def card(d, eager=False):
     src = picture(d)
     url = f'/{path(d)}/'
     media = f'<img src="{e(src)}" alt="" loading="{"eager" if eager else "lazy"}" decoding="async">' if src else ''
+    if c.get('clip'):  # optional short silent loop; the still (image) shows until it plays, and instead of it for reduced motion
+        media = (f'<video src="{e(c["clip"])}" poster="{e(src)}" autoplay muted loop playsinline disablepictureinpicture preload="none" loading="lazy" aria-hidden="true" tabindex="-1"></video>'
+                 f'<img class="still" src="{e(src)}" alt="" loading="lazy" decoding="async">')
     return (f'<article class="hc{"" if src else " noimg"}" id="{e(d["id"])}">'
             f'<div class="hc-media{" hc-share" if (src or "").startswith("/img/share-") else ""}" data-n="{LABEL[d["id"]]}">{media}</div>'
             f'<h3><span class="num">{LABEL[d["id"]]}</span><a href="{url}">{e(c["short"])}</a></h3>'
