@@ -117,8 +117,8 @@ def handle(l):
 # Source stance. Default is mainstream; a link may override with "stance" in data.json.
 ISRAELI_GOV_HOSTS = ('idf.il', 'gov.il', 'mfa.gov.il', 'terrorism-info.org.il')
 ISRAELI_GOV_X = {'idf', 'idfonline', 'netanyahu', 'orenmarmorstein', 'ltc_ariella', 'israelmfa', 'israel', 'israelipm', 'idfspokesperson', 'avichayadraee', 'israelingeneva', 'cogatonline', 'captainella1'}
-PRO_ISRAEL_HOSTS = ('aipac.org', 'henryjacksonsociety.org', 'honestreporting.com', 'honestreporting.ca', 'washingtoninstitute.org', 'algemeiner.com', 'camera.org', 'ngo-monitor.org', 'jns.org', 'worldisraelnews.com', 'unwatch.org', 'israellycool.com')
-PRO_ISRAEL_X = {'gazawood1', 'camera4truth'}
+PRO_ISRAEL_HOSTS = ('aipac.org', 'henryjacksonsociety.org', 'honestreporting.com', 'honestreporting.ca', 'washingtoninstitute.org', 'algemeiner.com', 'camera.org', 'ngo-monitor.org', 'jns.org', 'worldisraelnews.com', 'unwatch.org', 'israellycool.com', 'stopantisemitism.org')
+PRO_ISRAEL_X = {'gazawood1', 'camera4truth', 'stopantisemites'}
 PRO_PAL_HOSTS = ('mondoweiss.net', 'electronicintifada.net', 'palestinechronicle.com', 'middleeastmonitor.com', 'alhaq.org', 'euromedmonitor.org', 'palestine-studies.org', 'hindrajabfoundation.org', 'wafa.ps', 'qudsnen.co')
 PRO_PAL_X = {'mondoweiss', 'qudsnen', 'euromedhr'}
 GAZA_GOV_HOSTS = ('shehabnews.com', 'alresalah.news')
@@ -314,8 +314,8 @@ def page(d, prev, nxt):
 </html>
 '''
 
-STATIC_PAGES = ('talking-about-war-crimes-is-not-antisemitic', 'official-government-sources-exercise-extra-caution')  # hand-written pages listed in the sitemap
-STATIC_DIRS = ('talking-about-war-crimes-is-not-antisemitic', 'official-government-sources-exercise-extra-caution', 'img', 'video', 'archive')  # hand-written pages and assets, never cleaned up
+STATIC_PAGES = ('talking-about-war-crimes-is-not-antisemitic', 'antisemitism-weaponized', 'official-government-sources-exercise-extra-caution')  # hand-written pages listed in the sitemap
+STATIC_DIRS = ('talking-about-war-crimes-is-not-antisemitic', 'antisemitism-weaponized', 'official-government-sources-exercise-extra-caution', 'img', 'video', 'archive')  # hand-written pages and assets, never cleaned up
 
 def main():
     ids = {d['id'] for d in incidents} | {path(d) for d in incidents}
