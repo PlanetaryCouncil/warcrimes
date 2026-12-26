@@ -369,3 +369,6 @@ section.dossier h3 { font-size: 1.02rem; margin: 1.2rem 0 0.5rem; }
 .photo-hero { margin: 1.4rem 0 0.6rem; }
 .photo-hero img { display: block; width: 100%; height: auto; border-radius: 10px; }
 .photo-hero figcaption { font-size: 0.85rem; margin-top: 0.5rem; }
+.bites.three { grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); }
+.bites .tag { display: inline-block; margin-bottom: 0.6rem; padding: 0.15rem 0.55rem; border-radius: 6px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em; background: #8a6d1f; color: #fff; }
+.bites .tag.no { background: #c81e2d; }

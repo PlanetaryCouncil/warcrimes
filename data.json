@@ -14039,6 +14039,115 @@
       ]
     },
     {
+      "id": "kushner-hayya-istanbul",
+      "slug": "kushner-khalil-al-hayya-istanbul-meeting-sky-news-arabia-denied-hamas-political-party",
+      "section": "hamas-politics",
+      "title": "Did Kushner meet Hamas’s leader in Istanbul? One channel says yes. Both sides say no",
+      "date": "25 December 2026",
+      "summary": "On 25 December 2026 Sky News Arabia, citing one unnamed source, reported that Jared Kushner had met Hamas leader Khalil al-Hayya in Istanbul days earlier. It said al-Hayya asked him to accept Hamas becoming a political party and standing in the next elections. The Board of Peace and Hamas both denied that the meeting took place.",
+      "hero": "<div class=\"bites three\"><figure><figcaption><span class=\"tag\">THE CLAIM</span><b>Kushner met al-Hayya in Istanbul</b>Sky News Arabia, one unnamed source.<br><a class=\"go\" href=\"https://x.com/skynewsarabia/status/2136520102673821697\" target=\"_blank\" rel=\"noopener\">See the post</a></figcaption></figure><figure><figcaption><span class=\"tag no\">DENIED</span><b>“Completely untrue. No such meeting has taken place.”</b>The Board of Peace, Kushner’s side.<br><a class=\"go\" href=\"https://x.com/boardofpeace/status/2136580002284208498\" target=\"_blank\" rel=\"noopener\">See the post</a></figcaption></figure><figure><figcaption><span class=\"tag no\">DENIED</span><b>It “has no basis in truth”</b>Taher al-Nunu, media adviser to the head of Hamas. Our translation.<br><a class=\"go\" href=\"https://www.elbalad.news/7232028\" target=\"_blank\" rel=\"noopener\">Read it (Arabic)</a></figcaption></figure></div>",
+      "bullets": [
+        "<b>Treat it as unconfirmed.</b> One unnamed source says it happened. Both sides, on the record, say it did not.",
+        "<b>The two men have met before.</b> In October 2025 and August 2026, both times in Egypt.",
+        "<b>Our position:</b> we support diplomacy, and a seat at the table for every side of the conflict."
+      ],
+      "verify": "We found no independent confirmation of the Istanbul meeting. A denial is not proof either: both sides may have reasons to keep talks quiet. We will update this page if evidence appears.",
+      "dossier": [
+        {
+          "id": "what-was-claimed",
+          "heading": "What Sky News Arabia said was discussed",
+          "html": "<ul class=\"why\"><li>Carrying out Donald Trump’s plan for Gaza.</li><li>A timetable and method for Hamas to hand over its weapons.</li><li>A request from al-Hayya: accept that Hamas becomes a political party and takes part in the next elections.</li></ul><p style=\"margin:0.7rem 0\">Neither denial we read addresses the political party idea separately. (<a href=\"https://x.com/skynewsarabia/status/2136520102673821697\" target=\"_blank\" rel=\"noopener\">Original post, in Arabic</a>)</p><p style=\"margin:0.7rem 0\"><b>Who is the source?</b> Despite the name, this is not Britain’s Sky News. Sky gave up its half of the channel in 2026, and it now belongs to IMI, a media company in Abu Dhabi. (<a href=\"https://www.middleeasteye.net/news/sky-ends-joint-ownership-sky-news-arabia-amid-scrutiny-sudan-coverage\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a>)</p>"
+        },
+        {
+          "id": "they-have-met-before",
+          "heading": "They have met before",
+          "html": "<p style=\"margin:0.7rem 0\">So the idea is not absurd. This particular meeting is what both sides deny.</p>",
+          "table": {
+            "cols": [
+              "When and where",
+              "What happened",
+              "Status"
+            ],
+            "rows": [
+              [
+                "October 2025<br>Sharm el-Sheikh, Egypt",
+                "Kushner and Steve Witkoff met al-Hayya, weeks after an Israeli strike in Doha killed his son. Witkoff, who also lost a son, offered his condolences. A ceasefire was announced the next day. (<a href=\"https://www.middleeasteye.net/news/trump-envoys-hamas-leaders-direct-meeting-gaza-deal\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a>; <a href=\"/doha-strike/\">the Doha strike</a>)",
+                "Reported, citing Hamas sources"
+              ],
+              [
+                "16 August 2026<br>Egypt",
+                "Kushner and two other envoys met al-Hayya about the plan for Hamas to disarm and Israel to withdraw. (<a href=\"https://www.npr.org/2026/08/16/g-s1-138948/kushner-gaza-hamas-netanyahu-egypt-talks\" target=\"_blank\" rel=\"noopener\">NPR/AP</a>)",
+                "Confirmed by a Hamas official and a regional official, both unnamed"
+              ],
+              [
+                "December 2026<br>Istanbul",
+                "The meeting reported by Sky News Arabia.",
+                "<b>Denied by both sides</b>"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "where-things-stand",
+          "heading": "Where things stand",
+          "html": "<ul class=\"why\"><li><b>Hamas’s leader:</b> Khalil al-Hayya was elected head of its political bureau in July 2026. (<a href=\"https://www.aljazeera.com/news/2026/7/20/who-is-khalil-al-hayya-hamas-newly-elected-political-chief\" target=\"_blank\" rel=\"noopener\">Al Jazeera</a>)</li><li><b>Israel’s prime minister, Gadi Eisenkot:</b> Hamas will be dismantled “either the hard way or the easy way”, within 18 months at most. He says he is ready to give diplomacy a chance.</li><li><b>His defence minister, Avigdor Liberman:</b> has given the diplomats three months.</li><li><b>The Board of Peace:</b> Hamas must disarm, preferably through diplomacy. (<a href=\"https://www.jpost.com/middle-east/article-919378\" target=\"_blank\" rel=\"noopener\">All three: The Jerusalem Post</a>)</li></ul>"
+        },
+        {
+          "id": "our-position",
+          "heading": "Our position: everyone at the table",
+          "html": "<p style=\"margin:0.7rem 0\"><b>We support diplomacy, and a seat at the table for every side of the conflict.</b> Wars end when enemies talk to each other. Friends do not need a ceasefire.</p><ul class=\"why\"><li><b>A seat is not an endorsement.</b> Hamas is proscribed as a terrorist organisation in the UK, US and EU. We document it. We do not support it.</li><li><b>A seat is not an amnesty.</b> <a href=\"/hamas-oct7/\">7 October</a> belongs in a court, and so does everything else on this site.</li><li><b>And you cannot negotiate with people you are bombing.</b> Israel struck Hamas’s negotiators <a href=\"/doha-strike/\">in Doha</a> in September 2025.</li></ul>"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://x.com/skynewsarabia/status/2136520102673821697",
+          "source": "Sky News Arabia (X, Arabic)",
+          "headline": "مصدر خاص لسكاي نيوز عربية: خليل الحية رئيس المكتب السياسي لحماس التقى قبل أيام بكوشنر في إسطنبول",
+          "published": "2026-12-25"
+        },
+        {
+          "url": "https://x.com/boardofpeace/status/2136580002284208498",
+          "source": "Board of Peace (X)",
+          "headline": "Completely untrue. No such meeting has taken place.",
+          "published": "2026-12-25"
+        },
+        {
+          "url": "https://www.elbalad.news/7232028",
+          "source": "El Balad (Egypt, Arabic)",
+          "headline": "حماس ننفي لقاء خليل الحية مع جاريد كوشنر في إسطنبول",
+          "published": "2026-12-25"
+        },
+        {
+          "url": "https://www.jpost.com/middle-east/article-919378",
+          "source": "The Jerusalem Post",
+          "headline": "Board of Peace official: Jared Kushner did not meet with Hamas leader Khalil al-Hayya in Turkey",
+          "published": "2026-12-25"
+        },
+        {
+          "url": "https://www.npr.org/2026/08/16/g-s1-138948/kushner-gaza-hamas-netanyahu-egypt-talks",
+          "source": "NPR / AP",
+          "headline": "Kushner meets with Hamas on the Gaza road map",
+          "published": "2026-08-16"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/7/20/who-is-khalil-al-hayya-hamas-newly-elected-political-chief",
+          "source": "Al Jazeera",
+          "headline": "Who is Khalil al-Hayya, Hamas’s newly elected political chief?",
+          "published": "2026-07-20"
+        },
+        {
+          "url": "https://www.middleeasteye.net/news/trump-envoys-hamas-leaders-direct-meeting-gaza-deal",
+          "source": "Middle East Eye",
+          "headline": "Witkoff and Hamas’ Hayya shared pain of sons’ loss at secret meeting"
+        },
+        {
+          "url": "https://www.middleeasteye.net/news/sky-ends-joint-ownership-sky-news-arabia-amid-scrutiny-sudan-coverage",
+          "source": "Middle East Eye (channel ownership)",
+          "headline": "Sky ends joint ownership of Sky News Arabia amid scrutiny of Sudan coverage"
+        }
+      ]
+    },
+    {
       "id": "gaza-scrap-metal",
       "slug": "gaza-scrap-metal-shipped-from-israel-to-brindisi-italy-rubble-human-remains-investigation",
       "section": "outrage",
