@@ -12,6 +12,8 @@ home = json.loads((ROOT / 'tools/home.json').read_text())
 CARDS = home['cards']
 path = lambda d: d.get('slug') or d['id']
 sec = lambda s: [d for d in incidents if d['section'] == s]
+ESSENTIAL = home['essential'] + home['films']  # the ten at the very top, in this order; they leave their own section's grid
+rest_of = lambda s: [d for d in sec(s) if d['id'] not in ESSENTIAL]
 
 # labels exactly as the incident pages show them (tools/build.py): stable numbers, 07B-style focus entries, L/D/H/P
 LABEL = {}
@@ -36,7 +38,7 @@ def picture(d):
     if d.get('figure'): return d['figure']['src']
     return None
 
-def card(d, eager=False):
+def card(d, eager=False, rank=None):
     c = CARDS[d['id']]
     src = picture(d)
     url = f'/{path(d)}/'
@@ -45,10 +47,11 @@ def card(d, eager=False):
         media = (f'<video src="{e(c["clip"])}" poster="{e(src)}" autoplay muted loop playsinline disablepictureinpicture preload="none" loading="lazy" aria-hidden="true" tabindex="-1"></video>'
                  f'<img class="still" src="{e(src)}" alt="" loading="lazy" decoding="async">')
     return (f'<article class="hc{"" if src else " noimg"}" id="{e(d["id"])}">'
-            f'<div class="hc-media{" hc-share" if (src or "").startswith("/img/share-") else ""}" data-n="{LABEL[d["id"]]}">{media}</div>'
-            f'<h3><span class="num">{LABEL[d["id"]]}</span><a href="{url}">{e(c["short"])}</a></h3>'
-            f'<p>{e(c["line"])}</p></article>')
+            f'<div class="hc-media{" hc-share" if (src or "").startswith("/img/share-") else ""}" data-n="{rank or LABEL[d["id"]]}">{media}</div>'
+            f'<h3><span class="num">{rank or LABEL[d["id"]]}</span><a href="{url}">{e(c["short"])}</a></h3>'
+            f'<p>{e(c["line"])}{f"""<span class="hc-file">On file as {LABEL[d["id"]]}</span>""" if rank else ""}</p></article>')
 
+ranked = lambda ids, start: '<div class="hc-grid">\n' + '\n'.join(card(data[i], start == 1 and n < 3, start + n) for n, i in enumerate(ids)) + '\n</div>'
 grid = lambda ds, eager=0: '<div class="hc-grid">\n' + '\n'.join(card(d, i < eager) for i, d in enumerate(ds)) + '\n</div>'
 
 def person(i, p):
@@ -64,8 +67,8 @@ def panel(key, cls):
 
 in_panel = {p.get('id') for p in home['israel']['people']}
 docket_rest = [d for d in sec('docket') if d['id'] not in in_panel]
-first20 = [d for d in numbered if int(LABEL[d['id']][:2]) <= 20]
-rest = [d for d in numbered if int(LABEL[d['id']][:2]) > 20]
+first20 = [d for d in numbered if int(LABEL[d['id']][:2]) <= 20 and d['id'] not in ESSENTIAL]
+rest = [d for d in numbered if int(LABEL[d['id']][:2]) > 20 and d['id'] not in ESSENTIAL]
 urls = {l['url'] for d in incidents for l in d['links']} | {d['wikipedia'] for d in incidents if d.get('wikipedia')} | {d['official']['url'] for d in incidents if d.get('official')}
 
 MAIN = f'''<header id="top" class="home-head">
@@ -74,22 +77,32 @@ MAIN = f'''<header id="top" class="home-head">
   <p class="sub">The most-documented record of war crimes we can build: one paragraph each on this page, and behind every card the full record — every source dated and named, every official excuse on file. Currently {len(incidents)} entries and {len(urls)} unique source URLs.</p>
   <p class="curation-note">No one can take in thousands of bloody, mutilated bodies and massacres. That is why we highlight the most researched, best-documented and most unambiguous war crimes here; for the full raw record, see <a href="https://archivegenocide.com/" target="_blank" rel="noopener">Archive Genocide ↗</a>.</p>
 </header>
+<div class="section" id="essential">
+  <h2>Start here: 10 essential pieces of evidence</h2>
+  <p class="sub">Short on time? See these ten first. Seven stories, then three films.</p>
+</div>
+{ranked(home['essential'], 1)}
+<div class="section" id="three-films">
+  <h2>Three films about Gaza. Watch them.</h2>
+  <p class="sub">Doctors who were there. Israeli insiders. Israeli soldiers. In their own words.</p>
+</div>
+{ranked(home['films'], len(home['essential']) + 1)}
 <div class="section" id="top20">
-  <h2>The Top 20</h2>
-  <p class="sub">In their original order and with their original numbers: 01 is on top for a reason. Numbers never change; 07B is a focus page on 07.</p>
+  <h2>Already researched: the rest of the Top 20</h2>
+  <p class="sub">Each with its original number, which never changes. Missing a number? It’s in the ten above.</p>
 </div>
 <span id="sec-incidents"></span>
-{grid(first20, 3)}
+{grid(first20)}
 <div class="section developing" id="sec-developing">
-  <h2>Developing situation</h2>
+  <h2>Candidates: still being researched</h2>
   <p class="sub">Events still unfolding, monitored as the record comes in. Claims here are dated and attributed and may change; each entry says when it was last checked, and every change is a public commit.</p>
 </div>
 {grid(sec('developing'))}
 <div class="section" id="sec-beyond">
   <h2>Beyond Gaza</h2>
-  <p class="sub">An apology first: we started with Gaza and stayed there. While Israel was striking Lebanon, we were not documenting it. There is always a new war crime around the corner, so this section covers alleged war crimes elsewhere, and we may go back for ones we missed. Already on file: <a href="/doha-strike/">18, the strike on Doha, Qatar</a>.</p>
+  <p class="sub">An apology first: we started with Gaza and stayed there. While Israel was striking Lebanon, we were not documenting it. There is always a new war crime around the corner, so this section covers alleged war crimes elsewhere, and we may go back for ones we missed. Already on file: <a href="#nepali-peacekeepers">BG1, four Nepali peacekeepers</a> (in the ten above), and <a href="/doha-strike/">18, the strike on Doha, Qatar</a>.</p>
 </div>
-{grid(sec('beyond'))}
+{grid(rest_of('beyond')) if rest_of('beyond') else ''}
 <div class="section" id="sec-closers">
   <h2>The closers — three you haven't heard, and the newest entry</h2>
   <p class="sub">Because everything became completely normalized.</p>
@@ -118,7 +131,7 @@ t = idx.read_text()
 t = put(t, 'MAIN', MAIN)
 t = put(t, 'HAMAS', grid(sec('hamas')))
 t = put(t, 'PROPAGANDA', grid(sec('propaganda')))
-t = put(t, 'COURAGEOUS', grid(sec('courageous')))
+t = put(t, 'COURAGEOUS', grid(rest_of('courageous')))
 t = put(t, 'POLITICS', grid(sec('politics')))
 t = put(t, 'HAMASPOLITICS', grid(sec('hamas-politics')))
 t = put(t, 'OUTRAGE', grid(sec('outrage')))

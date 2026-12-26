@@ -391,3 +391,11 @@ section.dossier h3 { font-size: 1.02rem; margin: 1.2rem 0 0.5rem; }
 /* keep jumped-to headings clear of the sticky menu */
 section.dossier[id] { scroll-margin-top: 5.5rem; }
 @media (max-width: 640px) { section.dossier[id] { scroll-margin-top: 13rem; } }
+/* DARVO: two-line duel, and embedded players in the dark cards */
+.duel { margin: 1.4rem 0 0.8rem; }
+.duel p { margin: 0 0 0.6rem; display: flex; }
+.duel p + p { justify-content: flex-end; }
+.duel span { padding: 0.8rem 1.2rem; border-radius: 18px 18px 18px 4px; background: #16110f; color: #fff; font-size: clamp(1.4rem, 5.4vw, 2.3rem); font-weight: 800; line-height: 1.15; }
+.duel p + p span { border-radius: 18px 18px 4px 18px; background: #c81e2d; }
+.bites iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; background: #000; }
+.bites figcaption a:not(.go) { color: #fff; }

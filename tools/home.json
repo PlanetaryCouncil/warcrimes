@@ -1,4 +1,18 @@
 {
+ "essential": [
+  "hind-rajab",
+  "nasser-double-tap",
+  "dogs-torture",
+  "organs-missing",
+  "organ-harvesting-israel-1990s-abu-kabir",
+  "sde-teiman-dogs",
+  "nepali-peacekeepers"
+ ],
+ "films": [
+  "doctors-under-fire",
+  "naza-propaganda",
+  "breaking-ranks"
+ ],
  "note": "Curated home page. Every homepage card is number + title + image + one short paragraph; each entry appears once. Titles and paragraphs live in `cards`; images, numbers and URLs come from data.json. Rendered into index.html by tools/home.py.",
  "cards": {
   "hind-rajab": {
@@ -6,8 +20,8 @@
    "line": "Hind Rajab, six relatives and the two paramedics sent to rescue her were killed in Gaza City; Forensic Architecture, The Washington Post and Sky News found an Israeli tank was present and likely fired 335 rounds into the car."
   },
   "nasser-double-tap": {
-   "short": "Nasser Hospital: the double tap",
-   "line": "Israel struck Nasser Hospital twice in quick succession, the second strike hitting the rescuers and journalists who had gathered at the first; Gaza health officials say at least 20 were killed, five of them journalists."
+   "short": "The double tap on a hospital, live on TV",
+   "line": "Israel hit Nasser Hospital. Rescuers and journalists ran to help. Then it hit the same stairwell again, live on TV. Gaza health officials say at least 20 were killed, five of them journalists."
   },
   "hospital-rocket-jump": {
    "short": "Burned alive in a hospital tent camp",
@@ -31,7 +45,8 @@
   },
   "organs-missing": {
    "short": "Bodies returned bound and blindfolded",
-   "line": "Reporters saw bound wrists in photos of the bodies Israel returned. Gaza officials also report bodies crushed by tanks, and allege missing organs. What is known, what is claimed, and what would settle it."
+   "line": "Reporters saw bound wrists in photos of the bodies Israel returned. Gaza officials also report bodies crushed by tanks, and allege missing organs. What is known, what is claimed, and what would settle it.",
+   "image": "/img/returned-bodies-shipping-container-exact-number-unknown.jpg"
   },
   "organ-harvesting-israel-1990s-abu-kabir": {
    "short": "The 1990s: organs taken without consent",
@@ -204,7 +219,7 @@
   "naza-propaganda": {
    "short": "NAZA documentary and fake NAZA",
    "line": "The real NAZA, by Yuval Abraham and Rachel Szor for The Guardian, set beside “Naza: The Real Story”, the Israeli counter-film that took its name. How fast the counter-film appeared, where it says “the most moral army in the world”, and why testimonies from Israeli sources are harder to dismiss.",
-   "image": "/img/naza-propaganda-admiral-fl-amingo-most-moral-army-satire.webp"
+   "image": "/img/naza-propaganda-real-naza-guardian-youtube-thumbnail.webp"
   },
   "sinwar-wsj-messages": {
    "short": "Sinwar’s messages, according to the WSJ",
