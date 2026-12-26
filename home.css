@@ -62,3 +62,5 @@ main > .section { max-width: 760px; }
 /* text images (img/share-*): shown whole, no zoom */
 .hc .hc-media.hc-share { aspect-ratio: 1200 / 630; }
 .hc:nth-child(n) .hc-media.hc-share img { animation: none; }
+.hc-file { display: block; margin-top: 0.55rem; color: var(--muted); font-size: 0.78rem; }
+#organs-missing .hc-media img { object-position: 50% 100%; transform-origin: 50% 100%; } /* keep the text on the photo out of the crop */
