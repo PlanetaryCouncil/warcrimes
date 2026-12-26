@@ -20,7 +20,7 @@ n = max([d.get('number') or 0 for d in top], default=0)
 for d in top:
     if d.get('number'): LABEL[d['id']] = f"{d['number']:02d}"
     else: n += 1; LABEL[d['id']] = f'{n:02d}'
-for s, p in (('developing', 'L'), ('beyond', 'BG'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P'), ('courageous', 'C'), ('politics', 'IP'), ('outrage', 'O')):
+for s, p in (('developing', 'L'), ('beyond', 'BG'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P'), ('courageous', 'C'), ('politics', 'IP'), ('outrage', 'O'), ('weaponized', 'W')):
     for i, d in enumerate(sec(s)): LABEL[d['id']] = f'{p}{i + 1}'
 for d in incidents:
     if d.get('subsection_of'): LABEL[d['id']] = LABEL[d['subsection_of']] + d.get('label_suffix', 'B')
@@ -121,6 +121,7 @@ t = put(t, 'PROPAGANDA', grid(sec('propaganda')))
 t = put(t, 'COURAGEOUS', grid(sec('courageous')))
 t = put(t, 'POLITICS', grid(sec('politics')))
 t = put(t, 'OUTRAGE', grid(sec('outrage')))
+t = put(t, 'WEAPONIZED', grid(sec('weaponized')))
 idx.write_text(t)
 shown = re.findall(r'<article class="hc[^"]*" id="([^"]+)"', t)
 assert len(shown) == len(set(shown)), 'an entry appears twice on the home page'

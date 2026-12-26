@@ -256,6 +256,30 @@
   "stopantisemitism": {
    "short": "StopAntisemitism",
    "line": "Called a 30-second ad about US military aid and a nine-year-old amputee “modern day Nazi propaganda”, and asked for everyone who approved it to be “identified and terminated”. Its post carried the whole ad, web address included, to 1.2 million views."
+  },
+  "deauville-gaza-football-photo": {
+   "short": "Deauville: football in Gaza's ruins, taken down",
+   "line": "A sports festival removed an AP photo of a football match among Gaza's ruins because it was “creating new pain”, and put up cyclists instead. The town agreed the photo wasn't pro-Hamas. It took it down anyway."
+  },
+  "gaza-donkey-airlifts": {
+   "short": "Gaza’s donkeys flown to France via Liège: rescued animals, or a lifeline taken away?",
+   "line": "The Israeli NGO Starting Over Sanctuary flew donkeys out of Gaza through Liège Airport to sanctuaries in southern France: its 10th flight, with 50 donkeys, was on 29 July 2025, and it says about 600 have been evacuated since October 2023. Kan reported that IDF soldiers took hundreds of donkeys out of the Strip; Ahmed Najar wrote in Haaretz that donkeys are “tools of survival” for families who use them to carry water. SOS says its only purpose is animal welfare.",
+   "image": "/img/gaza-donkey-airlifts-safe-haven-gaza-vet-team-rubble-khan-younis.webp"
+  },
+  "uklfi": {
+   "short": "UK Lawyers for Israel (UKLFI): the 2011 Foreign Ministry announcement and the hacked Justice Ministry files",
+   "line": "UKLFI says it is independent of the Israeli government. Israel’s Foreign Ministry announced the group in May 2011, and files from a hack of Israel’s Ministry of Justice record its leaders asking the ministry for help in 2019. UKLFI’s UK domestic cases are tracked on independenttribunal.org.",
+   "image": "/img/uklfi-card-powerbase-leaked-ministry-of-justice-documents.webp"
+  },
+  "ben-hamo": {
+   "short": "Udi Ben Hamo on Kan 11: “a five-year-old child, do you shoot?” — “The answer has to be yes”",
+   "line": "Hidden-camera footage on Kan 11's Zman Emet, 23 December 2026, shows reserve Lt. Col. Udi Ben Hamo, founder of Solelim Derech, at a Dor HaNitzachon seminar asking whether one would shoot a five-year-old child, then a four-year-old, and saying “the answer has to be yes”. The clip spread on X on 25 December as a lesson to “military trainees”. What the broadcast captions say, and what the posts added.",
+   "image": "/img/ben-hamo-zman-emet-five-year-old-do-you-shoot-kan11.webp"
+  },
+  "kuwaiti-hospital-rafah": {
+   "short": "“That’s the hospital!”: strikes near Rafah’s Kuwaiti Hospital",
+   "line": "On 20 December 2023 Israeli strikes hit homes and a mosque near the Kuwaiti Hospital in Rafah while Al Jazeera’s Hani Mahmoud reported live, with his son there that day; Gaza’s health ministry said 12 people were killed hundreds of metres from the hospital.",
+   "image": "/img/kuwaiti-hospital-rafah-strike-20-december-2023-card.webp"
   }
  },
  "israel": {

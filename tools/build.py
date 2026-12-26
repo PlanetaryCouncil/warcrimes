@@ -37,6 +37,18 @@ def last_updated():
             else: open_ids.discard(i)
     return out
 UPDATED = last_updated()
+def first_published():
+    """Date each incident first appeared in data.json (the day its page was first published), from git history."""
+    ids = {d['id'] for d in incidents}
+    out = {}
+    for line in git('log', '--reverse', '--format=%H %cs', '--', 'data.json').split('\n'):
+        if not line or len(out) == len(ids): break
+        sha, date = line.split()
+        try: then = {d['id'] for d in json.loads(git('show', f'{sha}:data.json'))['incidents']}
+        except (ValueError, KeyError): continue
+        for i in then & ids: out.setdefault(i, date)
+    return out
+PUBLISHED = first_published()
 import hashlib
 CSS = '/site.css?v=' + hashlib.sha256((ROOT / 'site.css').read_bytes()).hexdigest()[:8]  # cache-bust on every stylesheet change
 file_updated = lambda f: (git('log', '-1', '--format=%cs', '--', f).strip() if not git('status', '--porcelain', '--', f).strip() else '') or datetime.date.today().isoformat()
@@ -53,7 +65,7 @@ def labels():
     for d in top:
         if d.get('number'): out[d['id']] = f"{d['number']:02d}"
         else: n += 1; out[d['id']] = f'{n:02d}'
-    for sec, p in (('developing', 'L'), ('beyond', 'BG'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P'), ('courageous', 'C'), ('politics', 'IP'), ('outrage', 'O')):
+    for sec, p in (('developing', 'L'), ('beyond', 'BG'), ('docket', 'D'), ('hamas', 'H'), ('propaganda', 'P'), ('courageous', 'C'), ('politics', 'IP'), ('outrage', 'O'), ('weaponized', 'W')):
         for i, d in enumerate([d for d in incidents if d['section'] == sec]): out[d['id']] = f'{p}{i + 1}'
     for d in incidents:  # standalone category entries carry their own short `label` (e.g. "Framing") instead of a number
         if d['id'] not in out and d.get('label'): out[d['id']] = d['label']
@@ -72,13 +84,13 @@ def labels():
     return out
 LABEL = labels()
 def _order_key(d):
-    sec = ['developing', 'main', 'closers', 'beyond', 'docket', 'hamas', 'propaganda', 'courageous', 'politics', 'outrage', 'framing'].index(d['section'])  # standalone category pages come last in the pager chain
+    sec = ['developing', 'main', 'closers', 'beyond', 'docket', 'hamas', 'propaganda', 'courageous', 'politics', 'outrage', 'weaponized', 'framing'].index(d['section'])  # standalone category pages come last in the pager chain
     if d['section'] in ('main', 'closers'):  # numbered entries: walk them by their stable number (07, 07B, 08 …), whichever list they sit in
         return (1, LABEL[d['id']], 0)
     return (sec, '', incidents.index(d))
 ORDER = sorted(incidents, key=_order_key)
-SECTION_NAME = {'beyond': 'Beyond Gaza', 'framing': 'Framing and coverage', 'developing': 'Developing situation', 'main': 'Incidents', 'closers': 'Closers', 'docket': 'The Docket', 'hamas': 'Hamas', 'propaganda': 'Propaganda desk', 'courageous': 'Courageous reporting', 'politics': 'Israeli Politics', 'outrage': 'Things that should cause outrage'}
-SECTION_ANCHOR = {'beyond': '#sec-beyond', 'framing': '#sec-framing', 'developing': '#sec-developing', 'main': '#top', 'closers': '#sec-closers', 'docket': '#sec-docket', 'hamas': '#sec-hamas', 'propaganda': '#sec-propaganda', 'courageous': '#sec-courageous', 'politics': '#sec-israeli-politics', 'outrage': '#sec-outrage'}
+SECTION_NAME = {'weaponized': 'Weaponized antisemitism', 'beyond': 'Beyond Gaza', 'framing': 'Framing and coverage', 'developing': 'Developing situation', 'main': 'Incidents', 'closers': 'Closers', 'docket': 'The Docket', 'hamas': 'Hamas', 'propaganda': 'Propaganda desk', 'courageous': 'Courageous reporting', 'politics': 'Israeli Politics', 'outrage': 'Things that cause outrage (or make you think, one way or another)'}
+SECTION_ANCHOR = {'weaponized': '#sec-weaponized', 'beyond': '#sec-beyond', 'framing': '#sec-framing', 'developing': '#sec-developing', 'main': '#top', 'closers': '#sec-closers', 'docket': '#sec-docket', 'hamas': '#sec-hamas', 'propaganda': '#sec-propaganda', 'courageous': '#sec-courageous', 'politics': '#sec-israeli-politics', 'outrage': '#sec-outrage'}
 
 def plain(s): return re.sub(r'<[^>]+>', '', s)
 def first_sentence(s):
@@ -193,9 +205,11 @@ def page(d, prev, nxt):
     url = f'{SITE}/{path(d)}/'
     desc = first_sentence(d['summary'])
     title = f'{plain(d["title"])} — War Crimes Safari'
+    published = min(PUBLISHED.get(d['id'], UPDATED[d['id']]), UPDATED[d['id']])
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': plain(d['title'])[:110], 'description': desc,
-          'url': url, 'isPartOf': {'@type': 'WebSite', 'name': 'The War Crimes Safari', 'url': SITE + '/'},
-          'dateModified': UPDATED[d['id']],
+          'url': url, 'mainEntityOfPage': {'@type': 'WebPage', '@id': url},
+          'isPartOf': {'@type': 'WebSite', 'name': 'The War Crimes Safari', 'url': SITE + '/'},
+          'inLanguage': 'en', 'datePublished': published, 'dateModified': UPDATED[d['id']],
           'citation': [l['url'] for l in ordered] + ([d['wikipedia']] if d.get('wikipedia') else [])}
     fig = d.get('figure')
     # share (optional) is a social-preview image only; otherwise the poster doubles as the preview
@@ -203,6 +217,7 @@ def page(d, prev, nxt):
     auto = f'/img/share/{d["id"]}.jpg'
     og_src = auto if (ROOT / auto[1:]).exists() else d.get('share') or (fig and fig['src'])
     if not og_src: print(f'warning: no preview image for {d["id"]}: run /usr/bin/python3 tools/share_cards.py')
+    if og_src: ld['image'] = SITE + og_src
     og_image = (f'<meta property="og:image" content="{SITE}{og_src}">\n<meta name="twitter:card" content="summary_large_image">'
                 if og_src else '<meta name="twitter:card" content="summary">')
     # figure is the poster and social preview; figures (optional) adds more posters below it
@@ -264,6 +279,8 @@ def page(d, prev, nxt):
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="article">
+<meta property="article:published_time" content="{published}">
+<meta property="article:modified_time" content="{UPDATED[d['id']]}">
 <meta property="og:site_name" content="The War Crimes Safari">
 <meta property="og:title" content="{e(plain(d['title']))}">
 <meta property="og:description" content="{e(desc)}">
@@ -285,12 +302,14 @@ def page(d, prev, nxt):
   <a href="/#sec-courageous">Courageous</a>
   <a href="/#sec-israeli-politics">Israeli Politics</a>
   <a href="/#sec-outrage">Outrage</a>
+  <a href="/#sec-weaponized">Weaponized</a>
   <a href="/talking-about-war-crimes-is-not-antisemitic/">Not antisemitic</a>
   <a href="/al-ahli.html">Contested</a>
   <a href="https://planetarycouncil.org/publications/psychology-of-war-crimes-and-genocide.pdf" target="_blank" rel="noopener">Psychology ↗</a>
 </nav>
 <main class="page">
-  <div class="crumbs"><a href="/">War Crimes Safari</a> › <a href="/{SECTION_ANCHOR[d['section']]}">{SECTION_NAME[d['section']]}</a> › {LABEL[d['id']]}</div>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">War Crimes Safari</a> › <a href="/{SECTION_ANCHOR[d['section']]}">{SECTION_NAME[d['section']]}</a> › {LABEL[d['id']]}</nav>
+  <article>
   <h1><span class="num">{LABEL[d['id']]}</span>{d['title']}</h1>
   <div class="meta">{d['date']} · <span class="updated">Last updated <time datetime="{UPDATED[d['id']]}">{nice_date(UPDATED[d['id']])}</time></span></div>
   {d.get('hero') or ''}
@@ -306,6 +325,7 @@ def page(d, prev, nxt):
   {dossier}
   {record_section}
 {('  ' + machine) if machine else ''}{('\n  ' + dossier_after) if dossier_after else ''}
+  </article>
   {pager}
   <footer>Permalink: <a href="{url}">{url}</a> · Data: <a href="/data.json">data.json</a> · Corrections: <a href="https://github.com/PlanetaryCouncil/warcrimes/issues" target="_blank" rel="noopener">open an issue</a> · <a href="https://projectumbrellaa.com/" target="_blank" rel="noopener">Project Umbrella ↗</a> · <a href="https://archivegenocide.com/" target="_blank" rel="noopener">Archive Genocide ↗</a> · <a href="https://www.gazaindex.org/" target="_blank" rel="noopener">GazaIndex ↗</a> · <a href="https://www.gazagenocide.org/" target="_blank" rel="noopener">Gaza Genocide Center ↗</a></footer>
 </main>
@@ -315,6 +335,35 @@ def page(d, prev, nxt):
 '''
 
 STATIC_PAGES = ('talking-about-war-crimes-is-not-antisemitic', 'antisemitism-weaponized', 'official-government-sources-exercise-extra-caution')  # hand-written pages listed in the sitemap
+def reader_markup(t, published):
+    """Idempotent: wrap a hand-written article page's content in <article>, make the breadcrumb a <nav>,
+    and complete its Article metadata (datePublished, mainEntityOfPage, article:published_time)."""
+    if '<main class="page">' not in t or '<article>' in t: return t
+    t = t.replace('<div class="crumbs">', '<nav class="crumbs" aria-label="Breadcrumb">', 1)
+    t = re.sub(r'(<nav class="crumbs".*?</)div>', r'\1nav>\n  <article>', t, count=1, flags=re.S)
+    t = re.sub(r'\n(\s*)<nav class="pager">', r'\n  </article>\n\1<nav class="pager">', t, count=1)
+    m = re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})"', t)
+    modified = m.group(1) if m else published
+    published = min(published, modified)
+    if 'article:published_time' not in t and '<meta property="og:type" content="article">' in t:
+        t = t.replace('<meta property="og:type" content="article">',
+                      f'<meta property="og:type" content="article">\n<meta property="article:published_time" content="{published}">\n<meta property="article:modified_time" content="{modified}">', 1)
+    def fix_ld(mm):
+        try: ld = json.loads(mm.group(2))
+        except ValueError: return mm.group(0)
+        if ld.get('@type') not in ('Article', 'NewsArticle'): return mm.group(0)
+        new = {}
+        for k, v in ld.items():
+            new[k] = v
+            if k == 'url':
+                new.setdefault('mainEntityOfPage', {'@type': 'WebPage', '@id': v})
+        if ld.get('url'): new.setdefault('mainEntityOfPage', {'@type': 'WebPage', '@id': ld['url']})
+        new.setdefault('inLanguage', 'en')
+        new.setdefault('datePublished', published)
+        new.setdefault('dateModified', modified)
+        return mm.group(1) + json.dumps(new, ensure_ascii=False, separators=(',', ':')) + mm.group(3)
+    return re.sub(r'(<script type="application/ld\+json">)(.*?)(<\/script>)', fix_ld, t, count=1, flags=re.S)
+
 STATIC_DIRS = ('talking-about-war-crimes-is-not-antisemitic', 'antisemitism-weaponized', 'official-government-sources-exercise-extra-caution', 'img', 'video', 'archive')  # hand-written pages and assets, never cleaned up
 
 def main():
@@ -337,6 +386,9 @@ def main():
                 f'<a href="{target}">{e(plain(d["title"]))}</a>\n')
     for f in ['index.html'] + [f'{x}/index.html' for x in STATIC_PAGES]:  # hand-written pages share the stylesheet
         fp = ROOT / f; t = fp.read_text(); n = re.sub(r'href="/?site\.css(\?v=\w+)?"', f'href="{CSS}"', t)
+        if f != 'index.html':
+            added = git('log', '--diff-filter=A', '--format=%cs', '--', f).strip().split('\n')[-1]
+            n = reader_markup(n, added or datetime.date.today().isoformat())
         if n != t: fp.write_text(n)
     urls = ([(SITE + '/', max(UPDATED.values())), (SITE + '/al-ahli.html', file_updated('al-ahli.html'))]
             + [(f'{SITE}/{x}/', file_updated(f'{x}/index.html')) for x in STATIC_PAGES] + [(f'{SITE}/{path(d)}/', UPDATED[d['id']]) for d in ORDER])
