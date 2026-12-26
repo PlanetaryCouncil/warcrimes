@@ -372,3 +372,22 @@ section.dossier h3 { font-size: 1.02rem; margin: 1.2rem 0 0.5rem; }
 .bites.three { grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); }
 .bites .tag { display: inline-block; margin-bottom: 0.6rem; padding: 0.15rem 0.55rem; border-radius: 6px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em; background: #8a6d1f; color: #fff; }
 .bites .tag.no { background: #c81e2d; }
+
+/* plain-words opener and accused / comeback / dodge rows (DARVO page) */
+.hook { margin: 1.4rem 0 0.6rem; padding: 1.3rem 1.3rem 1.2rem; border-radius: 12px; background: #16110f; color: #f3ede6; }
+.hook p { margin: 0; }
+.hook-q { font-size: clamp(1.6rem, 5.4vw, 2.6rem); font-weight: 800; line-height: 1.15; letter-spacing: -0.01em; }
+.hook .hook-a { margin-top: 0.9rem; font-size: clamp(1.1rem, 3vw, 1.35rem); line-height: 1.4; color: #e9e1d8; }
+.hook .hook-a b { color: #ff5a45; }
+.hook-n { margin: 0.3rem 0 0; color: var(--muted); font-size: 0.85rem; }
+.bites.plain figcaption p { margin: 0.4rem 0 0; font-size: 0.98rem; }
+.bites.plain figcaption b.w { display: inline; font-size: inherit; margin: 0; }
+.bites.plain p a.go { display: table; }
+.flip { display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 1rem; margin: 0.8rem 0 1rem; font-size: 1.08rem; line-height: 1.4; }
+.flip dt { color: var(--muted); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; padding-top: 0.2rem; }
+.flip dd { margin: 0; }
+.flip dd:last-child { font-weight: 700; color: var(--accent); }
+@media (max-width: 520px) { .flip { grid-template-columns: 1fr; gap: 0.1rem; } .flip dd { margin-bottom: 0.6rem; } }
+/* keep jumped-to headings clear of the sticky menu */
+section.dossier[id] { scroll-margin-top: 5.5rem; }
+@media (max-width: 640px) { section.dossier[id] { scroll-margin-top: 13rem; } }
