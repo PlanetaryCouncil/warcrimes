@@ -356,3 +356,16 @@ section.dossier h3 { font-size: 1.02rem; margin: 1.2rem 0 0.5rem; }
   .igc-thumb { width: 54px; }
   .igc-thumb img { height: 66px; }
 }
+
+/* playable soundbites and header photo at the top of a page */
+.bites { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1.1rem; margin: 1.4rem 0 0.6rem; align-items: start; }
+.bites figure { margin: 0; border-radius: 12px; overflow: hidden; background: #16110f; color: #f3ede6; }
+.bites video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #000; }
+.bites.one { max-width: 720px; }
+.bites.one video.sq { aspect-ratio: 1; }
+.bites figcaption { padding: 0.9rem 1rem 1rem; font-size: 0.88rem; color: #cfc6bc; }
+.bites figcaption b { display: block; font-size: 1.3rem; line-height: 1.25; color: #fff; margin-bottom: 0.35rem; }
+.bites a.go { display: inline-block; margin: 0.7rem 0.4rem 0 0; padding: 0.5rem 0.85rem; border-radius: 8px; background: #c81e2d; color: #fff; font-weight: 700; text-decoration: none; }
+.photo-hero { margin: 1.4rem 0 0.6rem; }
+.photo-hero img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.photo-hero figcaption { font-size: 0.85rem; margin-top: 0.5rem; }

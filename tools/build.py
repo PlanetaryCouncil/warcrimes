@@ -225,7 +225,7 @@ def page(d, prev, nxt):
               f'<figcaption>{e(f["caption"])}' + (f' <a href="{e(f["credit"]["url"])}" target="_blank" rel="noopener">{e(f["credit"]["label"])}</a>' if f.get('credit') else '')
               + '</figcaption></figure>' for f in ([fig] if fig else []) + d.get('figures', []))
     vid = d.get('video')
-    video = (f'<figure class="poster"><h2>{e(vid["title"])}</h2><video controls preload="none" playsinline poster="{vid["poster"]}" src="{vid["src"]}"></video>'
+    video = (f'<figure class="poster"' + (f' id="{e(vid["id"])}"' if vid.get('id') else '') + f'><h2>{e(vid["title"])}</h2><video controls preload="none" playsinline poster="{vid["poster"]}" src="{vid["src"]}"></video>'
              f'<figcaption>{e(vid["caption"])}' + (f' <a href="{e(vid["credit"]["url"])}" target="_blank" rel="noopener">{e(vid["credit"]["label"])}</a>' if vid.get('credit') else '')
              + '.</figcaption></figure>') if vid else ''
     # optional hero: raw HTML block shown right under the title (a headline stat)
