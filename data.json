@@ -15090,8 +15090,9 @@
       "date": "20 December 2023",
       "summary": "On 20 December 2023 Israeli strikes hit a residential area near the Kuwaiti Hospital (Kuwait Specialty Hospital) in Rafah, southern Gaza, while Al Jazeera correspondent Hani Mahmoud was reporting live nearby; in the broadcast he shouts “That’s the hospital!” and then calls for his son, who was with him that day. Gaza’s health ministry said 12 people were killed and dozens wounded, including women and children, when “a house and a mosque were targeted hundreds of metres from Kuwaiti hospital”; WAFA named the mosque as the Ali bin Abi Talib Mosque and said several journalists were injured. We found no published Israeli statement on these strikes; CNN reported that it had asked the Israeli army what the targets of any strikes in the area were.",
       "bullets": [
-        "<b>Near the hospital, not reported as a hit on it.</b> The health ministry placed the targeted house and mosque “hundreds of metres from Kuwaiti hospital”. Al Jazeera’s own footage and captions say the strikes hit “near” the hospital.",
-        "<b>Death tolls differ by source:</b> 12 killed (Gaza health ministry, via The Guardian and AFP/Dawn); at least 11 (Al Jazeera Mubasher, house and mosque); at least 10 at the mosque (WAFA). More than 25 injured were brought to the Kuwait Specialty Hospital, Hani Mahmoud reported the next day.",
+        "<b>Near the hospital, not reported as a direct hit on it.</b> The health ministry placed the targeted house and mosque “hundreds of metres from Kuwaiti hospital”. The hospital’s director told the Kuwait News Agency the strikes were only metres away, damaged the hospital and hurt some of its staff. The two accounts of the distance conflict.",
+        "<b>Death tolls differ by source:</b> 12 killed (Gaza health ministry, via The Guardian and AFP/Dawn); at least 11 (Al Jazeera Mubasher, house and mosque); at least 10 at the mosque (WAFA); 8, with 110 injured (the hospital’s director, via the Kuwait News Agency); at least 5 (health officials, via the Associated Press). More than 25 injured were brought to the Kuwait Specialty Hospital, Hani Mahmoud reported the next day.",
+        "<b>Western crews were there too.</b> A BBC correspondent was reporting near the hospital. A Sky News team was filming at a Rafah hospital, which it did not name, when a strike landed nearby. CNN geolocated the videos, and Reuters released drone footage of the aftermath. <a href=\"#western-coverage\">Who covered it</a>.",
         "<b>A declared refuge.</b> Rafah was crowded with people Israel had told to move south, which Al Jazeera Mubasher, CNN and Middle East Monitor all noted.",
         "<b>No Israeli account found.</b> We found no published Israeli statement explaining these strikes or naming a target."
       ],
@@ -15117,9 +15118,14 @@
           "html": "<iframe src=\"https://www.instagram.com/reel/DhYD-31JGoH/embed\" title=\"Al Jazeera English on Instagram: Stories Untold clip, Hani Mahmoud near the Kuwaiti Hospital, Rafah\" loading=\"lazy\" style=\"display:block;width:100%;max-width:400px;height:720px;margin:0 auto;border:0;border-radius:8px\" allowfullscreen></iframe><p style=\"margin:0.7rem 0\">The <a href=\"https://www.instagram.com/reel/DhYD-31JGoH/\" target=\"_blank\" rel=\"noopener\">Instagram reel</a> was posted by <b>Al Jazeera English</b> (@aljazeeraenglish) on 25 December 2026. It is a clip from <i>Al Jazeera: Stories Untold</i>, the episode <a href=\"https://www.youtube.com/watch?v=GJWC58Q-HzI\" target=\"_blank\" rel=\"noopener\">“Inside Gaza: Palestinian Journalists on Survival and Loss”</a> (23 December 2026), in which Hani Mahmoud looks back at the broadcast.</p>\n<p style=\"margin:0.7rem 0\">The reel’s caption: “When Al Jazeera’s Hani Mahmoud was reporting live near a hospital in Rafah, in southern Gaza, an Israeli strike hit just metres away behind him.” Its on-screen text dates the footage “On December 20, 2023” and says: “Israeli strikes hit a residential area near the Kuwaiti hospital behind him.”</p>\n<p style=\"margin:0.7rem 0\">Mahmoud, in the episode: “That was one of the most difficult moments and I think it will stay with me for the rest of my life. So on that day, I had my son with me… He could not sleep the night before… So I said, okay, you come with me.” After the strike, “I found myself just calling for my son… the cameraman just picked him up from the area and moved to a safer location behind one of the vans parked in the streets… I was searching for my son.” He also said Rafah “was designated as a safe zone for close to 1.5 million Palestinians”, “but it was not safe.”</p>"
         },
         {
+          "id": "more-footage",
+          "heading": "More footage: the aftermath from other cameras",
+          "html": "<iframe width=\"896\" height=\"504\" src=\"https://www.youtube-nocookie.com/embed/Jemd5ATRrQk\" title=\"Drone shows aftermath of an airstrike near the Kuwaiti hospital in Rafah | ABS-CBN News\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen style=\"display:block;width:100%;height:auto;aspect-ratio:16 / 9;max-width:896px;margin:0 auto;border:0;border-radius:8px\"></iframe><p style=\"margin:0.7rem 0\"><b>From the air.</b> Drone footage obtained by Reuters on 20 December 2023, showing the aftermath near the Kuwaiti Hospital, published by <a href=\"https://www.youtube.com/watch?v=Jemd5ATRrQk\" target=\"_blank\" rel=\"noopener\">ABS-CBN News on YouTube</a> (2:21).</p><p style=\"margin:0.7rem 0\"><b>From the ground.</b> A Sky News team was filming at a hospital in Rafah when a strike landed nearby, and went to the scene. Alistair Bunkall’s report was carried by <a href=\"https://www.yahoo.com/news/airstrike-rafah-gaza-caught-camera-105501026.html\" target=\"_blank\" rel=\"noopener\">NBC News</a> and reposted by <a href=\"https://www.youtube.com/watch?v=sviTpOFvHYQ\" target=\"_blank\" rel=\"noopener\">Middle East Eye</a>. Sky does not name the hospital in the versions we could read, so we treat it as probably, not certainly, the same strikes.</p>"
+        },
+        {
           "id": "what-was-hit",
           "heading": "What was hit, and who was killed",
-          "html": "<p style=\"margin:0.7rem 0\">The reports agree that the strikes landed in the area around the hospital, on homes and a mosque, not on the hospital building itself. They differ on the number killed.</p>",
+          "html": "<p style=\"margin:0.7rem 0\">The reports agree that the strikes landed in the area around the hospital, on homes and a mosque. None of them reports a direct hit on the hospital building, though its director said it was damaged. They differ on the distance and on the number killed.</p>",
           "table": {
             "cols": [
               "Source",
@@ -15149,9 +15155,71 @@
               [
                 "<a href=\"https://www.middleeastmonitor.com/20231221-cameras-capture-israel-air-strikes-on-safe-zones-in-southern-gaza/\" target=\"_blank\" rel=\"noopener\">Middle East Monitor</a>, 21 Dec 2023",
                 "Seconds after the first attack, at least three more strikes hit the same area. Two journalists were among at least 25 Palestinians reported injured; a communications cut meant details of the killed and injured could not be gathered."
+              ],
+              [
+                "Dr Suhaib al-Hams, director of the hospital, to the <a href=\"https://www.kuna.net.kw/articledetails.aspx?id=3127577\" target=\"_blank\" rel=\"noopener\">Kuwait News Agency</a>, 20 Dec 2023 (Arabic)",
+                "8 killed and 110 injured. The strikes were only metres from the hospital, damaged it, and hurt some of its staff and journalists nearby."
+              ],
+              [
+                "Health officials, quoted by the <a href=\"https://whyy.org/articles/israel-hamas-war-ismail-haniyeh-visits-cairo-gaza-cease-fire-talks/\" target=\"_blank\" rel=\"noopener\">Associated Press via WHYY</a>, 20 Dec 2023",
+                "At least 5 killed and dozens injured when a strike hit three homes and a mosque in Rafah. The report does not name the hospital. <a href=\"https://arabic.euronews.com/video/2023/12/21/watch-moment-israeli-raid-occurred-kuwaiti-hospital-rafah-killing-5-people\" target=\"_blank\" rel=\"noopener\">Euronews Arabic</a> also gave 5 killed, without naming a source."
+              ],
+              [
+                "<a href=\"https://www.projecthope.org/news-stories/press-release/project-hope-neonatal-clinic-in-rafah-gaza-damaged-in-airstrike/\" target=\"_blank\" rel=\"noopener\">Project HOPE</a>, 20 Dec 2023",
+                "A strike hit the four-storey mosque next door to its new clinic for pregnant women and newborns, which was damaged days before it was due to open. Health workers had been inside hours earlier. The statement does not name the mosque."
+              ],
+              [
+                "<a href=\"https://cpj.org/2025/09/journalists-injured-and-missing-in-the-israel-gaza-war/\" target=\"_blank\" rel=\"noopener\">Committee to Protect Journalists</a>",
+                "Names one of the injured: Muath Mohsen, a broadcast engineer at Al-Manara, hit by shrapnel in the head and neck when a strike hit a house and mosque near the Kuwaiti Hospital."
+              ],
+              [
+                "<a href=\"https://dohanews.co/dozens-injured-as-israel-heavily-bombards-gazas-rafah/\" target=\"_blank\" rel=\"noopener\">Doha News</a>, 20 Dec 2023",
+                "Mahmoud said drones had circled the area for five days beforehand, and that people moved the injured by donkey cart for lack of ambulances."
               ]
             ],
             "note": "Figures are as each source published them. Gaza’s health ministry is run by Hamas. We have not found a named list of those killed."
+          }
+        },
+        {
+          "id": "western-coverage",
+          "heading": "Who covered it: the Western media question",
+          "html": "<p style=\"margin:0.7rem 0\">Searching for this strike with four AI models returned mostly Al Jazeera and Arabic-language outlets. That is not the whole picture. Western news organisations covered it, and some had people on the spot.</p><p style=\"margin:0.7rem 0\"><b>Not found:</b> any report of this strike by The New York Times, The Wall Street Journal, The Washington Post or the New York Post. That is not evidence that they ignored it. This page is researched with AI tools, and many large publishers shut those tools out: in January 2026 <a href=\"https://pressgazette.co.uk/platforms/eight-in-ten-of-worlds-biggest-news-websites-now-block-ai-training-bots/\" target=\"_blank\" rel=\"noopener\">Press Gazette</a> listed the BBC, The New York Times, The Wall Street Journal, the New York Post, Sky News and AP among the sites blocking every AI bot in one study. An AI search therefore leans towards the outlets that let it in. Settling the question needs a person searching those archives directly. If you find a report, open an issue and it goes in the record.</p>",
+          "table": {
+            "cols": [
+              "Outlet",
+              "What it had"
+            ],
+            "rows": [
+              [
+                "BBC, quoted by <a href=\"https://www.cbc.ca/news/world/israel-hamas-war-day-75-1.7064759\" target=\"_blank\" rel=\"noopener\">CBC News</a> (Canada)",
+                "Correspondent Adnan El-Bursh was reporting near the Kuwaiti Hospital and saw “at least six missiles being dropped from Israeli fighter jets.” We have not found the BBC’s original."
+              ],
+              [
+                "Sky News, via <a href=\"https://www.yahoo.com/news/airstrike-rafah-gaza-caught-camera-105501026.html\" target=\"_blank\" rel=\"noopener\">NBC News</a>",
+                "Its team was filming at a Rafah hospital (not named) when a strike landed nearby."
+              ],
+              [
+                "<a href=\"https://www.cnn.com/middleeast/live-news/israel-hamas-war-gaza-news-12-20-23/h_252761c79ca09365967d69f921805d2e\" target=\"_blank\" rel=\"noopener\">CNN</a>",
+                "Geolocated the videos, confirmed that a mosque near the hospital was struck, and asked the Israeli army about targets."
+              ],
+              [
+                "Reuters, via <a href=\"https://www.youtube.com/watch?v=Jemd5ATRrQk\" target=\"_blank\" rel=\"noopener\">ABS-CBN News</a>",
+                "Drone footage of the aftermath near the hospital."
+              ],
+              [
+                "Associated Press, via <a href=\"https://whyy.org/articles/israel-hamas-war-ismail-haniyeh-visits-cairo-gaza-cease-fire-talks/\" target=\"_blank\" rel=\"noopener\">WHYY</a>",
+                "Three homes and a mosque hit in Rafah, at least 5 killed. The hospital is not named."
+              ],
+              [
+                "Agence France-Presse, Associated Press and Reuters photographers, in <a href=\"https://www.aljazeera.com/gallery/2023/12/21/israel-continues-deadly-attacks-on-gaza-amid-hopes-for-another-truce\" target=\"_blank\" rel=\"noopener\">Al Jazeera’s gallery</a>",
+                "Pictures from Rafah and from inside the Kuwaiti Hospital."
+              ],
+              [
+                "The Guardian",
+                "Reposted the live clip and reported the strike in its live blog (both in the record below)."
+              ]
+            ],
+            "note": "The CBC and CNN pages refused our automated check, so those two rows rest on the text held by a search index. Checked 26 December 2026."
           }
         },
         {
@@ -15162,10 +15230,10 @@
         {
           "id": "commentary",
           "heading": "Commentary, not a finding",
-          "html": "<p style=\"margin:0.7rem 0\"><b>This section is opinion. The rest of the page is sourced fact.</b></p><p style=\"margin:0.7rem 0\">The reporter’s cry, “That’s the hospital!”, is the sound of someone who knows what sits behind the smoke. The strikes, on the record, hit homes and a mosque hundreds of metres from the hospital, not the hospital itself. That distinction matters, and it does not make the scene safer. A hospital in a city Israel had told displaced people to treat as a refuge was ringed by strikes, filled with the wounded, and short of supplies and space. A journalist reporting there had brought his son to work, and for a few seconds did not know where he was.</p><p style=\"margin:0.7rem 0\">Whether these strikes were lawful depends on what was targeted and what precautions were taken. Israel has not said, publicly, what it was aiming at. Until it does, the only detailed account is the one from the people who were hit and the people who filmed it.</p>"
+          "html": "<p style=\"margin:0.7rem 0\"><b>This section is opinion. The rest of the page is sourced fact.</b></p><p style=\"margin:0.7rem 0\">The reporter’s cry, “That’s the hospital!”, is the sound of someone who knows what sits behind the smoke. The strikes, on the record, hit homes and a mosque near the hospital, not the hospital itself. That distinction matters, and it does not make the scene safer. A hospital in a city Israel had told displaced people to treat as a refuge was ringed by strikes, filled with the wounded, and short of supplies and space. A journalist reporting there had brought his son to work, and for a few seconds did not know where he was.</p><p style=\"margin:0.7rem 0\">Whether these strikes were lawful depends on what was targeted and what precautions were taken. Israel has not said, publicly, what it was aiming at. Until it does, the only detailed account is the one from the people who were hit and the people who filmed it.</p><p style=\"margin:0.7rem 0\">On searching for footage like this, and being happy to find it: <a href=\"https://planetarycouncil.github.io/absurdscale/specimens/019c-irony.html\" target=\"_blank\" rel=\"noopener\">Irony, “I felt happy”</a>, specimen 019C on the Absurd Scale.</p>"
         }
       ],
-      "verify": "Casualty figures vary between sources (10, 11 or 12 killed), and the distance given by the health ministry is “hundreds of metres”. The son’s name is not given in the sources we checked. Checked 26 December 2026.",
+      "verify": "Casualty figures vary between sources (from at least 5 to 12 killed), and so does the distance: “hundreds of metres” from the hospital (health ministry) or only metres (the hospital’s director). The son’s name is not given in the sources we checked. Checked 26 December 2026.",
       "links": [
         {
           "url": "https://www.aljazeera.com/video/newsfeed/2023/12/20/israeli-airstrike-hits-near-hospital-in-gaza-during-live-report",
@@ -15269,6 +15337,96 @@
           "headline": "12 شهيداً وعشرات المصابين بغارات إسرائيلية مكثفة في محيط المستشفى الكويتي برفح",
           "published": "2023-12-20",
           "label": "12 killed and dozens wounded in intense Israeli strikes around the Kuwaiti Hospital in Rafah"
+        },
+        {
+          "url": "https://www.cbc.ca/news/world/israel-hamas-war-day-75-1.7064759",
+          "source": "CBC News",
+          "headline": "UN vote on Gaza ceasefire, aid delivery delayed for third straight day",
+          "label": "Quotes BBC correspondent Adnan El-Bursh near the Kuwaiti Hospital"
+        },
+        {
+          "url": "https://www.yahoo.com/news/airstrike-rafah-gaza-caught-camera-105501026.html",
+          "source": "NBC News / Sky News (via Yahoo)",
+          "headline": "Airstrike on Rafah, Gaza, caught on camera by Sky News team",
+          "published": "2023-12-21"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=sviTpOFvHYQ",
+          "source": "Middle East Eye (YouTube)",
+          "headline": "Sky News report shows aftermath of Israeli air strike on Rafah"
+        },
+        {
+          "url": "https://www.cnn.com/middleeast/live-news/israel-hamas-war-gaza-news-12-20-23/h_252761c79ca09365967d69f921805d2e",
+          "source": "CNN",
+          "headline": "Several reportedly killed in series of explosions close to a hospital in southern Gaza",
+          "published": "2023-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Jemd5ATRrQk",
+          "source": "Reuters (via ABS-CBN News, YouTube)",
+          "headline": "Drone shows aftermath of an airstrike near the Kuwaiti hospital in Rafah | ABS-CBN News"
+        },
+        {
+          "url": "https://whyy.org/articles/israel-hamas-war-ismail-haniyeh-visits-cairo-gaza-cease-fire-talks/",
+          "source": "Associated Press (via WHYY)",
+          "published": "2023-12-20",
+          "label": "Three homes and a mosque struck in Rafah, at least five killed"
+        },
+        {
+          "url": "https://arabic.euronews.com/video/2023/12/21/watch-moment-israeli-raid-occurred-kuwaiti-hospital-rafah-killing-5-people",
+          "source": "Euronews Arabic",
+          "headline": "شاهد: لحظة وقوع غارة إسرائيلية قرب المستشفى الكويتي في رفح أسفرت عن مقتل 5 أشخاص",
+          "published": "2023-12-21",
+          "label": "The moment of an Israeli strike near the Kuwaiti Hospital in Rafah that killed 5"
+        },
+        {
+          "url": "https://cpj.org/2025/09/journalists-injured-and-missing-in-the-israel-gaza-war/",
+          "source": "Committee to Protect Journalists",
+          "headline": "Journalists injured and missing in the Israel-Gaza war"
+        },
+        {
+          "url": "https://www.projecthope.org/news-stories/press-release/project-hope-neonatal-clinic-in-rafah-gaza-damaged-in-airstrike/",
+          "source": "Project HOPE",
+          "headline": "Project HOPE Neonatal Clinic in Rafah, Gaza Damaged in Airstrike",
+          "published": "2023-12-20"
+        },
+        {
+          "url": "https://insecurityinsight.org/wp-content/uploads/2023/12/11.-19-25-December-2023-Attacks-on-Health-Care-in-Israel-and-the-oPt.pdf",
+          "source": "Insecurity Insight",
+          "label": "Attacks on Health Care in Israel and the oPt, 19-25 December 2023 (PDF)"
+        },
+        {
+          "url": "https://www.ochaopt.org/content/hostilities-gaza-strip-and-israel-flash-update-74",
+          "source": "UN OCHA",
+          "headline": "Hostilities in the Gaza Strip and Israel | Flash Update #74",
+          "published": "2023-12-20"
+        },
+        {
+          "url": "https://www.kuna.net.kw/articledetails.aspx?id=3127577",
+          "source": "Kuwait News Agency (KUNA)",
+          "headline": "غزة: 8 شهداء و110 مصابين بقصف إسرائيلي على محيط مستشفى الكويت في رفح",
+          "published": "2023-12-20",
+          "label": "8 killed and 110 injured in Israeli bombardment around the Kuwait Hospital in Rafah"
+        },
+        {
+          "url": "https://dohanews.co/dozens-injured-as-israel-heavily-bombards-gazas-rafah/",
+          "source": "Doha News",
+          "headline": "Dozens injured as Israel heavily bombards Gaza’s Rafah",
+          "published": "2023-12-20"
+        },
+        {
+          "url": "https://www.aljazeera.com/gallery/2023/12/21/israel-continues-deadly-attacks-on-gaza-amid-hopes-for-another-truce",
+          "source": "Al Jazeera",
+          "headline": "Israel continues deadly attacks on Gaza amid hopes for another truce",
+          "published": "2023-12-21"
+        },
+        {
+          "url": "https://samanews.ps/ar/post/572727/%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D8%A8%D8%AD%D8%B2%D8%A7%D9%85-%D9%86%D8%A7%D8%B1%D9%8A-%D8%B9%D9%86%D9%8A%D9%81-%D9%82%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A-%D8%A8%D8%B1%D9%81%D8%AD",
+          "source": "Sama News",
+          "headline": "شهداء وجرحى بحزام ناري عنيف قرب المستشفى الكويتي برفح",
+          "published": "2023-12-20",
+          "label": "Dead and wounded in heavy bombardment near the Kuwaiti Hospital in Rafah",
+          "stance": "pro-palestinian"
         }
       ]
     }
