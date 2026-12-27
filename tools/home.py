@@ -113,6 +113,11 @@ MAIN = f'''<header id="top" class="home-head">
   <p class="sub">A separate category, outside the numbered record: how suffering is framed and reported, starting with Israeli trauma and suffering in the Gaza war, set against the suffering in Gaza itself.</p>
 </div>
 {grid(sec('framing'))}
+<div class="section" id="sec-before-oct7">
+  <h2>History did not start on October 7th</h2>
+  <p class="sub">What happened in Gaza before 7 October 2023. It starts with the front page of The Times on 3 January 2009, the day written into Bitcoin’s first block, and a reel posted on the 18th anniversary of Operation Cast Lead.</p>
+</div>
+{grid(sec('before-oct7'))}
 <div class="section" id="ten-names">
   <h2>Ten names, two sides</h2>
   <p class="sub">The same question asked of both: who could be brought before a court of law? Each Israeli name opens its page on The Docket.</p>
