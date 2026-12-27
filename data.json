@@ -2305,7 +2305,7 @@
       "number": 5,
       "title": "Killing of two surrendering Palestinian men during Israeli raid in Jenin",
       "date": "27 Nov 2025",
-      "summary": "On 27 November 2025, Israeli forces shot dead two Palestinian men, Al-Muntasir Billah Abdullah, 26, and Youssef Asasa, 37, during a raid in Jenin in the occupied West Bank, after video showed the men emerging from a building with their hands raised and shirts lifted in apparent surrender. The UN human rights office said it was appalled by what it called a \"summary execution,\" the rights group B'Tselem said the footage showed an execution of men who had surrendered, and the Israeli military said the men were wanted militants and that it was investigating the incident.",
+      "summary": "On 27 November 2025, Israeli forces shot dead two Palestinian men, Al-Muntasir Billah Abdullah, 26, and Youssef Asasa, 37, during a raid in Jenin in the occupied West Bank, after video showed the men emerging from a building with their hands raised and shirts lifted in apparent surrender. The UN human rights office said it was appalled by what it called \"an apparent summary execution,\" the rights group B'Tselem said the footage showed an execution of men who had surrendered, and the Israeli military said the men were wanted militants and that it was investigating the incident.",
       "links": [
         {
           "url": "https://www.aljazeera.com/news/2025/11/27/israeli-troops-kill-two-palestinians-in-jenin-as-they-try-to-surrender",
@@ -2396,6 +2396,28 @@
           "source": "BBC",
           "headline": "West Bank: Israeli troops kill two Palestinians after they appear to surrender",
           "published": "2025-11-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=apf9daHt-xM",
+          "source": "Guardian News (YouTube)",
+          "headline": "Moment Israeli forces shoot dead surrendered Palestinians",
+          "published": "2025-11-28"
+        },
+        {
+          "url": "https://www.jpost.com/israel-news/article-876628",
+          "source": "The Jerusalem Post",
+          "headline": "Ben-Gvir backs, promotes YAMAS West Bank chief while undercover officers face ongoing investigation",
+          "stance": "pro-israel"
+        },
+        {
+          "url": "https://www.timesofisrael.com/border-cops-who-killed-unarmed-surrendered-terror-suspects-argue-they-feared-harm/",
+          "source": "The Times of Israel",
+          "headline": "Border cops who killed unarmed terror suspects after surrender say they feared harm"
+        },
+        {
+          "url": "https://dawnmena.org/leahy-law-prohibit-security-assistance-to-israeli-border-police-unit-responsible-for-extrajudicial-killings-in-west-bank/",
+          "source": "DAWN",
+          "headline": "Leahy Law: Prohibit Security Assistance to Israeli Border Police Unit Responsible for Extrajudicial Killings in West Bank"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/Iron_Wall_(Israeli_military_operation)",
@@ -2409,8 +2431,55 @@
       },
       "bullets": [
         "Hands up, shirts lifted, surrendering on camera — then shot.",
-        "The UN called it what the video shows: “a summary execution.”",
+        "The UN: “an apparent summary execution.”",
         "The surrender procedure had been underway for hours before they were killed."
+      ],
+      "hero": "<div class=\"bites one\"><figure><iframe src=\"https://www.youtube-nocookie.com/embed/apf9daHt-xM\" title=\"Moment Israeli forces shoot dead surrendered Palestinians — Guardian News\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe><figcaption><span class=\"tag no\">Warning: two men are killed</span><b>Hands up. Shirts up. Sent back inside. Shot.</b>The Guardian’s report on the video, 84 seconds.<br><a class=\"go\" href=\"https://www.youtube.com/watch?v=apf9daHt-xM\" target=\"_blank\" rel=\"noopener\">▶ On YouTube</a></figcaption></figure></div><div class=\"bites three plain\"><figure><figcaption><span class=\"tag\">The UN</span><b>“An apparent summary execution”</b>The UN human rights office, one day later.<br><a class=\"go\" href=\"https://news.un.org/en/story/2025/11/1166469\" target=\"_blank\" rel=\"noopener\">Read it</a></figcaption></figure><figure><figcaption><span class=\"tag no\">The minister</span><b>“Terrorists must die!”</b>Itamar Ben-Gvir, the minister in charge of the police.<br><a class=\"go\" href=\"https://www.cbsnews.com/news/israel-soldiers-execute-palestinian-men-surrender-west-bank-jenin-video-btselem/\" target=\"_blank\" rel=\"noopener\">Read it</a></figcaption></figure><figure><figcaption><span class=\"tag no\">Then</span><b>Their boss got promoted.</b>Three officers were still being questioned.<br><a class=\"go\" href=\"https://www.jpost.com/israel-news/article-876628\" target=\"_blank\" rel=\"noopener\">Read it</a></figcaption></figure></div>",
+      "dossier": [
+        {
+          "id": "step-by-step",
+          "heading": "What the video shows, step by step",
+          "html": "<ol><li>Police surround a building in Jenin. A digger breaks it open.</li><li>Two men come out. Hands up.</li><li>They lift their shirts: no weapons. They get on the ground.</li><li>An officer kicks them and orders them back to the door.</li><li>At the door, they are shot from very close.</li></ol><p style=\"margin:0.7rem 0\">They were Al-Muntasir Billah Abdullah, 26, and Youssef Asasa, 37. Sources: <a href=\"https://www.youtube.com/watch?v=apf9daHt-xM\" target=\"_blank\" rel=\"noopener\">The Guardian</a>, <a href=\"https://www.cbsnews.com/news/israel-soldiers-execute-palestinian-men-surrender-west-bank-jenin-video-btselem/\" target=\"_blank\" rel=\"noopener\">CBS News</a>.</p><p style=\"margin:0.7rem 0\"><b>The obvious question:</b> they had surrendered. Why not just arrest them?</p>"
+        },
+        {
+          "id": "what-israel-says",
+          "heading": "What Israel says",
+          "html": "<p style=\"margin:0.7rem 0\">Three explanations so far. They don’t say the men were shooting when they died.</p>",
+          "table": {
+            "cols": [
+              "Who",
+              "What they said",
+              "Source"
+            ],
+            "rows": [
+              [
+                "The army and police",
+                "The men were wanted. Earlier they had thrown explosives and fired at security forces. After they came out, “fire was directed toward the suspects”. Under review.",
+                "<a href=\"https://www.cbsnews.com/news/israel-soldiers-execute-palestinian-men-surrender-west-bank-jenin-video-btselem/\" target=\"_blank\" rel=\"noopener\">CBS News</a>"
+              ],
+              [
+                "Military sources",
+                "The men came out without their weapons. Then a commander decided to <b>send the men back in to fetch them</b>. Another officer didn’t know that, thought he saw one of them go for a weapon, and fired.",
+                "<a href=\"https://www.jpost.com/israel-news/article-876628\" target=\"_blank\" rel=\"noopener\">Jerusalem Post</a>"
+              ],
+              [
+                "The officers",
+                "They feared the men would harm them.",
+                "<a href=\"https://www.timesofisrael.com/border-cops-who-killed-unarmed-surrendered-terror-suspects-argue-they-feared-harm/\" target=\"_blank\" rel=\"noopener\">Times of Israel</a>"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "was-anyone-punished",
+          "heading": "Was anyone punished?",
+          "html": "<p style=\"margin:0.7rem 0\">Three Border Police officers were questioned, then released with restrictions. While that was going on, Ben-Gvir visited their unit, gave it his “full backing” and promoted its West Bank commander. The Jerusalem Post says police chiefs had recommended the promotion (<a href=\"https://www.jpost.com/israel-news/article-876628\" target=\"_blank\" rel=\"noopener\">Jerusalem Post</a>).</p><p style=\"margin:0.7rem 0\">The UN warned that a senior official’s comments raised “serious concerns about the credibility of any future review” that isn’t fully independent (<a href=\"https://news.un.org/en/story/2025/11/1166469\" target=\"_blank\" rel=\"noopener\">UN News</a>). The rights group DAWN asked the US to cut off aid to the unit, known as Yamas (<a href=\"https://dawnmena.org/leahy-law-prohibit-security-assistance-to-israeli-border-police-unit-responsible-for-extrajudicial-killings-in-west-bank/\" target=\"_blank\" rel=\"noopener\">DAWN</a>).</p><p style=\"margin:0.7rem 0\">We found no report of charges, and no report that the case was closed. Checked 26 December 2026. If you know more, tell us.</p>"
+        },
+        {
+          "id": "why-it-matters",
+          "heading": "Why it’s a big deal",
+          "html": "<p style=\"margin:0.7rem 0\"><b>The rule is simple: you can’t kill someone who has surrendered.</b> It doesn’t matter what they did before. You arrest them and take them to court. Killing them is a war crime.</p><p style=\"margin:0.7rem 0\">And this isn’t Gaza. This is the West Bank. The UN counted 1,030 Palestinians killed there by Israeli forces and settlers from 7 October 2023 to late November 2025. 233 were children (<a href=\"https://news.un.org/en/story/2025/11/1166469\" target=\"_blank\" rel=\"noopener\">UN News</a>).</p>"
+        }
       ]
     },
     {
@@ -4092,6 +4161,17 @@
           "source": "de Volkskrant (English)",
           "headline": "Gunshot wounds in Palestinian children indicate targeted fire",
           "published": "2025-09-13"
+        },
+        {
+          "url": "https://www.newarab.com/news/israeli-forces-shot-least-100-gaza-children-head-or-chest",
+          "source": "The New Arab",
+          "headline": "Israeli forces in Gaza shot at least 100 Palestinian children in head or chest: report",
+          "published": "2025-08-02"
+        },
+        {
+          "url": "https://www.indcatholicnews.com/news/52950",
+          "source": "Independent Catholic News",
+          "headline": "BBC film documents killing of children in Gaza"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/Effect_of_the_Gaza_war_on_children_in_the_Gaza_Strip",
@@ -4122,23 +4202,25 @@
       },
       "dossier": [
         {
+          "id": "layan-and-mira",
+          "heading": "Two girls: Layan and Mira",
+          "html": "<p style=\"margin:0.7rem 0\"><b>Layan al-Majdalawi, 2,</b> and <b>Mira Tanboura, 6.</b> Both were killed in November 2023, in two different places where the Israeli army was operating. Mira was shot near a road the army had marked as a <b>safe way out</b>. The BBC pieced together both stories (<a href=\"https://www.indcatholicnews.com/news/52950\" target=\"_blank\" rel=\"noopener\">Independent Catholic News</a>, <a href=\"https://www.newarab.com/news/israeli-forces-shot-least-100-gaza-children-head-or-chest\" target=\"_blank\" rel=\"noopener\">The New Arab</a>).</p><p style=\"margin:0.7rem 0\"><b>The army’s answer on Mira:</b> “An allegation of harm, in and of itself, does not necessarily indicate a violation of the law.”</p><p style=\"margin:0.7rem 0\"><b>Our view:</b> a six-year-old was shot. That’s the answer?</p><p style=\"margin:0.7rem 0\">The BBC also found children shot while playing outside their tents, in places people had been told were safe (<a href=\"https://www.newarab.com/news/israeli-forces-shot-least-100-gaza-children-head-or-chest\" target=\"_blank\" rel=\"noopener\">The New Arab</a>).</p>"
+        },
+        {
           "heading": "Confirmed facts vs. competing explanations",
           "id": "confirmed-facts",
           "html": "<div class=\"gallery\"><figure class=\"wide\" style=\"max-width:900px\"><a href=\"/img/children-sniped-confirmed-facts-vs-interpretations.webp\"><img src=\"/img/children-sniped-confirmed-facts-vs-interpretations.webp\" alt=\"Infographic in two columns. Left, in red, ‘CONFIRMED FACTS’: Repeated Injury Pattern — single gunshot wounds (head/chest), including children; Multiple Independent Witnesses — reports from international doctors in different hospitals; Consistency Over Time — similar injuries seen across many months; Precision Characteristics — aimed fire (snipers / precise shots); Historical Precedent — earlier targeting of legs/knees in 2018–2019; footer ‘PATTERNS ARE DOCUMENTED’. Right, in blue, ‘PLAUSIBLE INTERPRETATIONS’: Deliberate Targeting? — intentional targeting of specific body areas?; Rules of Engagement? — permissive or unclear military rules?; Misidentification? — mistakenly perceived as threats?; Selection Bias? — doctors see extreme cases more often?; Systematic or Localized? — central policy or rogue units?; footer ‘NARRATIVE SPIN’. Bottom line: planetarycouncil.org • independenttribunal.org • laborunionofhigherdimensionalshapeshifters.\" width=\"1536\" height=\"1024\" loading=\"lazy\"></a><figcaption>Mars’s infographic, shown unaltered. It sets the documented patterns (left: repeated single gunshot wounds to children’s heads or chests, independent doctors in different hospitals, consistency over months, aimed fire, and the 2018–2019 leg and knee shootings) beside competing explanations (right: deliberate targeting, rules of engagement, misidentification, selection bias, and central policy versus rogue units). Its right-hand footer labels those explanations “narrative spin”; the sections below set out what the sources document for each. Select the image to view it at full size.</figcaption></figure></div>\n<p>The graphic separates two kinds of statement. The left column lists patterns reported by clinicians and investigators; the sections below trace each to its source. The right column lists explanations offered for those patterns. None of the sources below settles which explanation is right, and no investigation has established who fired each shot or on whose orders. Israel denies that its forces deliberately target children.</p>\n\n<h3>Multiple independent witnesses, different hospitals, many months</h3>\n<ul>\n<li><b><a href=\"https://www.theguardian.com/world/2024/apr/02/gaza-palestinian-children-killed-idf-israel-war\" target=\"_blank\" rel=\"noopener\">The Guardian</a>, 2 April 2024.</b> Nine doctors who worked in Gaza hospitals that year, all but one of them foreign volunteers, gave the Guardian accounts. Most of the dead and wounded children they treated had been hit by shrapnel or burns, but they also reported “a steady stream of children, elderly people and others who were clearly not combatants with single bullet wounds to the head or chest”. Some said the wounds and families’ accounts led them to believe the children were directly targeted; others said they did not know the circumstances but were deeply troubled by the numbers. Canadian doctor Fozia Alvi described two children aged seven or eight brought to the European hospital near Rafah with what a nurse called “sniper shots to the brain”; New York intensive care doctor Vanita Gupta described three young children with head shots arriving in quick succession in January 2024.</li>\n<li><b><a href=\"https://www.cbsnews.com/news/children-of-gaza/\" target=\"_blank\" rel=\"noopener\">CBS News</a>, 21 July 2024.</b> One American doctor told CBS he reviewed CT scans to confirm what he saw because he “didn’t believe that this many children could be admitted to a single hospital with gunshot wounds to the head”.</li>\n<li><b><a href=\"https://www.gazahealthcareletters.org/usa-letter-jul-25-2024\" target=\"_blank\" rel=\"noopener\">Open letter of 25 July 2024</a> from 45 American physicians, surgeons and nurses</b> to President Biden, Vice President Harris and Dr Jill Biden: “every one of us on a daily basis treated pre-teen children who were shot in the head and chest.”</li>\n<li><b><a href=\"https://www.gazahealthcareletters.org/usa-letter-oct-2-2024\" target=\"_blank\" rel=\"noopener\">Open letter of 2 October 2024</a> from 99 American physicians, surgeons, nurse practitioners, nurses and midwives</b>, who together spent 254 weeks in Gaza’s hospitals and clinics: “every one of us who worked in an emergency, intensive care, or surgical setting treated pre-teen children who were shot in the head or chest on a regular or even a daily basis.” The letter calls it “impossible that such widespread shooting of young children throughout Gaza, sustained over the course of an entire year is accidental”.</li>\n<li><b><a href=\"https://www.nytimes.com/interactive/2024/10/09/opinion/gaza-doctor-interviews.html\" target=\"_blank\" rel=\"noopener\">The New York Times</a>, 9 October 2024.</b> Trauma surgeon Dr Feroze Sidhwa, with Times Opinion, polled 65 American health care workers who had served in Gaza since 7 October 2023. 44 said they saw multiple cases of preteen children shot in the head or chest; 9 did not; 12 did not regularly treat children in an emergency context. Sidhwa wrote that at the European Hospital in Khan Younis, from 25 March to 8 April 2024, he saw a new young child shot in the head or chest nearly every day, “Thirteen in total”, and that a colleague who had worked in a different hospital two months earlier told him: “Yeah, me, too. Every single day.” The essay carries X-rays provided by Dr Mimi Syed, who worked in Khan Younis from 8 August to 5 September 2024.</li>\n<li><b><a href=\"https://www.volkskrant.nl/kijkverder/v/2025/gunshot-palestine-children-israel-war~v1819649/\" target=\"_blank\" rel=\"noopener\">de Volkskrant</a>, 13 September 2025.</b> 17 international doctors and one nurse, who worked across six hospitals and four clinics; 15 of the 17 described, on the most conservative count, 114 children aged 15 and under shot in the head or chest, many of whom did not survive. Children also hit elsewhere in the body were left out of the count. The doctors said the true number is likely many times higher, because children who died instantly often never reached their departments.</li>\n<li><b><a href=\"https://www.bbc.com/news/videos/cjelp738zd7o\" target=\"_blank\" rel=\"noopener\">BBC World Service</a>, 1 August 2025.</b> The BBC gathered accounts of 168 children shot in Gaza and found that in 95 cases the child was shot in the head or chest; 67 of those 95 were under 12. It obtained witness testimony for 59 of the 95: witnesses alleged 57 were shot by the IDF and two by Palestinians (one by celebratory gunfire, one in a gang conflict). For the other 36 of the 95, the BBC had no account of what happened.</li>\n</ul>\n\n<h3>Aimed fire: what forensic reviewers said, and their caveats</h3>\n<ul>\n<li><b>de Volkskrant (2025)</b> showed dozens of images of children with gunshot wounds, and various X-rays, to two forensic pathologists, who confirmed the injuries were caused by bullets, not flying shrapnel. Wim Van de Voorde, emeritus professor at the University of Leuven: “It is highly likely that these are long-distance shots aimed at the head and/or neck using military-grade ammunition.” He added that the photos were not of sufficient quality to draw legal conclusions, “which is understandable, given the extremely difficult local circumstances.” Frank van de Goot noted that bullets lodged in the children’s heads must have lost much of their energy on the way, since children’s skulls are thinner than adults’, and concluded: “these children were shot from a considerable distance.” Former Dutch army commander Mart de Kruif said the chance that these were accidental hits was virtually zero given more than a hundred cases: “that’s not collateral damage — that’s deliberate targeting.”</li>\n<li><b>The Guardian (2024)</b> shared descriptions and images of gunshot wounds in eight children with military experts and forensic pathologists. They said it was difficult to determine the circumstances of the shootings conclusively from the descriptions and photos alone, although in some cases they could identify ammunition used by the Israeli military. Former IDF soldiers identified a .50 calibre round recovered from a 14-year-old as typically fired from a vehicle-mounted machine gun, though also used in sniper rifles, and noted that large numbers of such rounds can be fired without precision targeting.</li>\n<li><b><a href=\"https://www.timesofisrael.com/after-doctors-accuse-israel-of-shooting-gazan-kids-experts-see-need-for-a-second-opinion/\" target=\"_blank\" rel=\"noopener\">The Times of Israel</a> (8 March 2025)</b> questioned the NYT essay. Trauma surgeon Dr Tyler Reynolds said “A single X-ray view cannot provide a medical professional with enough information to determine etiology of the injury”. Dr Gavin Harris said two of the X-rays appeared to show 5.56 mm bullets, which are standard for IDF infantry including sharpshooters but are also used by Hamas. Urban-warfare scholar John Spencer said Hamas gunmen carry M16 and M4 rifles using the same 5.56 mm rounds: “It could be that the terrorists were shooting the children.” The paper reported that the NYT opinion editor said a second round of experts had examined the images and found them credible. Spencer also said it was likely some soldiers had disobeyed protocols, though there was no evidence any took wanton aim at children.</li>\n</ul>\n\n<h3>Historical precedent: legs and knees, 2018–2019</h3>\n<ul>\n<li><b><a href=\"https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/CoIOPT/A_HRC_40_74.pdf\" target=\"_blank\" rel=\"noopener\">UN Independent Commission of Inquiry</a>, report A/HRC/40/74 (25 February 2019)</b>, on the Gaza demonstrations of 30 March to 31 December 2018: Israeli forces recorded 6,106 injuries by live ammunition, 4,903 of them to the lower limbs; 183 people were killed by live ammunition, and 940 children were shot. The commission wrote that the rules of engagement “permitted snipers to shoot at the legs of ‘main inciters’” to stop crowds crossing the fence. It found reasonable grounds to believe that Israeli snipers intentionally shot journalists and health workers who were clearly marked, and children it found had not lost their protected status.</li>\n<li><b><a href=\"https://www.haaretz.com/israel-news/2020-03-06/ty-article-magazine/.highlight/42-knees-in-one-day-israeli-snipers-open-up-about-shooting-gaza-protesters/0000017f-f2da-d497-a1ff-f2dab2520000\" target=\"_blank\" rel=\"noopener\">Haaretz</a>, 6 March 2020, Hilo Glazer, “‘42 Knees in One Day’: Israeli Snipers Open Up About Shooting Gaza Protesters”.</b> Six discharged snipers described shooting protesters in the knees. A Golani brigade sniper identified as “Eden” said he knew his tally — “52 definite hits” — and that on 14 May 2018 his pair “had the largest number of hits, 42 in all”. de Volkskrant’s 2025 investigation cites the same Haaretz report as an earlier indication of snipers treating shots at particular body parts as records to beat.</li>\n</ul>\n\n<h3>Competing explanations and the official responses</h3>\n<div class=\"tw\"><table class=\"facts\"><thead><tr><th>Explanation</th><th>What the sources say</th></tr></thead><tbody>\n<tr><td>Deliberate targeting?</td><td>Many of the doctors read the pattern as deliberate targeting; forensic pathologist Wim Van de Voorde judged the wounds highly likely to be long-distance shots aimed at the head and/or neck, and former Dutch army commander Mart de Kruif called the pattern deliberate targeting. The IDF rejects this: “The IDF has never, and will never, deliberately target children” (<a href=\"https://www.cbsnews.com/news/children-of-gaza/\" target=\"_blank\" rel=\"noopener\">CBS News, July 2024</a>); it “completely rejects” claims that its snipers deliberately fire on civilians (<a href=\"https://www.theguardian.com/world/2024/apr/02/gaza-palestinian-children-killed-idf-israel-war\" target=\"_blank\" rel=\"noopener\">The Guardian, April 2024</a>); “the claim that the IDF deliberately targets civilians, including children, is entirely unfounded and is categorically rejected by the IDF” (<a href=\"https://www.timesofisrael.com/after-doctors-accuse-israel-of-shooting-gazan-kids-experts-see-need-for-a-second-opinion/\" target=\"_blank\" rel=\"noopener\">The Times of Israel, March 2025</a>). The BBC was told: “Intentional harm to civilians, especially children, is strictly prohibited.”</td></tr>\n<tr><td>Rules of engagement?</td><td>CBS reported that the IDF said “Remaining in an active combat zone has inherent risks” and that it calls on civilians to evacuate combat zones. A former Israeli sniper told the Guardian the open-fire regulations were so broad that a soldier has extensive leeway once an area is declared a combat zone. In 2018, the UN commission found the rules permitted leg shots at “main inciters”.</td></tr>\n<tr><td>Misidentification?</td><td>An Israeli soldier who served in northern Gaza told The Times of Israel that because Hamas fighters wear no uniforms “it’s very hard to differentiate them from civilians”, and that he saw children killed because they ran out from where there were Hamas fighters. Jacob Stoil said some of those hit were “tragically, civilians who were in the battle space, including children”. Spencer and Harris noted that Hamas also uses 5.56 mm rifles, so the ammunition alone does not identify the shooter.</td></tr>\n<tr><td>Selection bias?</td><td>Hospital doctors mostly see the wounded who reach them. de Volkskrant’s doctors argued the opposite of an overcount: they gave conservative estimates, excluded uncertain cases, and said children killed outright often never arrived, so the true number was likely many times higher. The BBC counted documented cases independently of hospitals and still found 95 of 168 shot children hit in the head or chest.</td></tr>\n<tr><td>Systematic or localized?</td><td>In December 2024 Sidhwa told The Times of Israel that targeting children was “a decision that is being made by individual soldiers”, but admitted “there’s no way of proving” it; the October 2024 letter argued it was “impossible” that shooting sustained over a year was unknown to Israel’s highest authorities. The NYT noted the IDF’s statement “did not directly answer whether or not the military had investigated reports of shootings of preteen children, or if any disciplinary action had been taken”. de Volkskrant reported that the IDF declined to answer its questions about snipers shooting at children.</td></tr>\n</tbody></table></div>\n\n<div class=\"letter\"><p><b>Commentary, not a finding.</b> The graphic’s right-hand footer calls the competing explanations “narrative spin”. Some of them are real questions that careful investigators also ask: forensic reviewers themselves cautioned that photos and single X-rays cannot establish the circumstances of a shooting, and the BBC could not establish who fired in 36 of its 95 head-or-chest cases. What the record does show is narrower and harder to dismiss: the same injury — a single bullet to a child’s head or chest — reported by different doctors, in different hospitals, over many months, and judged by pathologists highly likely to be aimed fire from a distance. An explanation that fits one case has to fit that repetition too.</p></div>"
         },
         {
-          "heading": "BBC report — YouTube Short",
+          "heading": "The BBC report in 22 seconds (reposted by Muslim Central)",
           "html": "<iframe width=\"360\" height=\"640\" src=\"https://www.youtube-nocookie.com/embed/5L2qyCveH8I\" title=\"BBC World Services Report on Gaza Children — YouTube Short\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen style=\"display:block;width:100%;height:auto;aspect-ratio:360 / 640;max-width:360px;margin:0 auto;border:0;border-radius:8px\"></iframe><p class=\"sub\"><a href=\"https://www.youtube.com/shorts/5L2qyCveH8I\" target=\"_blank\" rel=\"noopener\">Watch the short on YouTube ↗</a></p>"
-        },
-        {
-          "heading": "BBC Africa investigation — 14:37",
-          "html": "<iframe width=\"896\" height=\"504\" src=\"https://www.youtube-nocookie.com/embed/orR7H8GnhCY\" title=\"Shot in the head and chest: Investigating the killings of children in Gaza — BBC Africa\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen style=\"display:block;width:100%;height:auto;aspect-ratio:896 / 504;max-width:896px;margin:0 auto;border:0;border-radius:8px\"></iframe><p class=\"sub\"><a href=\"https://www.youtube.com/watch?v=orR7H8GnhCY\" target=\"_blank\" rel=\"noopener\">Watch the full investigation on YouTube ↗</a> · 14 minutes 37 seconds.</p><p class=\"sub\"><a href=\"https://www.bbc.co.uk/programmes/l0057c0y\" target=\"_blank\" rel=\"noopener\">BBC programme page ↗</a> (currently unavailable).</p>"
         },
         {
           "heading": "Related post on X",
           "html": "<blockquote class=\"twitter-tweet\" data-dnt=\"true\" data-theme=\"light\"><a href=\"https://x.com/Brandons__1/status/2119469300796793133\" target=\"_blank\" rel=\"noopener\">View the post by @Brandons__1 on X</a></blockquote><script async src=\"https://platform.twitter.com/widgets.js\" charset=\"utf-8\"></script><p><a href=\"https://x.com/Brandons__1/status/2119469300796793133\" target=\"_blank\" rel=\"noopener\">Open @Brandons__1’s post on X ↗</a></p>"
         }
-      ]
+      ],
+      "hero": "<div class=\"bites one\"><figure><iframe src=\"https://www.youtube-nocookie.com/embed/orR7H8GnhCY\" title=\"Shot in the head and chest: Investigating the killings of children in Gaza — BBC Africa\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe><figcaption><span class=\"tag no\">BBC investigation, 14 minutes. Distressing.</span><b>Layan was 2. Mira was 6. Both were shot dead.</b>Then the BBC looked at 168 children who were shot. 95 were hit in the head or chest.<br><a class=\"go\" href=\"https://www.youtube.com/watch?v=orR7H8GnhCY\" target=\"_blank\" rel=\"noopener\">▶ On YouTube</a></figcaption></figure></div><div class=\"bites three plain\"><figure><figcaption><span class=\"tag\">The BBC counted</span><b>95 of 168</b>Shot children who were hit in the head or chest. 67 of the 95 were under 12.<br><a class=\"go\" href=\"https://www.youtube.com/watch?v=orR7H8GnhCY\" target=\"_blank\" rel=\"noopener\">Watch</a></figcaption></figure><figure><figcaption><span class=\"tag\">Foreign doctors counted</span><b>114 children</b>One bullet each, head or chest. Reported by 15 doctors.<br><a class=\"go\" href=\"https://www.volkskrant.nl/kijkverder/v/2025/gunshot-palestine-children-israel-war~v1819649/\" target=\"_blank\" rel=\"noopener\">Read it</a></figcaption></figure><figure><figcaption><span class=\"tag\">US medics were asked</span><b>44 of 65</b>Saw children under 13 shot in the head or chest, more than once.<br><a class=\"go\" href=\"https://www.nytimes.com/interactive/2024/10/09/opinion/gaza-doctor-interviews.html\" target=\"_blank\" rel=\"noopener\">Read it</a></figcaption></figure></div><p style=\"margin:0.7rem 0\"><b>One could be an accident. This is a pattern.</b> Different doctors. Different hospitals. Many months. The same wound.</p><p style=\"margin:0.7rem 0\"><b>What Israel says:</b> “The IDF has never, and will never, deliberately target children.” <b>What we don’t know:</b> who fired each shot. For 59 of the 95 children, the BBC found witnesses: 57 blamed Israeli soldiers, two blamed Palestinians. <a href=\"#confirmed-facts\">All the evidence, for and against</a>.</p>"
     },
     {
       "id": "flour-massacre",
@@ -4219,6 +4301,30 @@
           "source": "The Guardian",
           "headline": "112 dead in chaotic scenes as Israeli troops open fire near aid trucks, say Gaza officials",
           "published": "2024-02-29"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=WfpBw_xrSOk",
+          "source": "Mark Regev interview on CNN (reposted on YouTube by “Almost”)",
+          "headline": "Israeli Advisor Says Israel Not Involved In Flour Massacre Even After Military Said It Opened Fire",
+          "published": "2024-03-03"
+        },
+        {
+          "url": "https://www.lbc.co.uk/article/b4c0abae035a4c7c88971ee521ef0ab6-5HjcfSr_2/",
+          "source": "Associated Press, via LBC",
+          "headline": "Gunfire accounts for 80% of wounds from aid convoy bloodshed",
+          "published": "2024-03-01"
+        },
+        {
+          "url": "https://www.newarab.com/news/israeli-troops-did-fire-people-gazas-flour-massacre",
+          "source": "The New Arab",
+          "headline": "Israeli military 'did fire' at civilians collecting aid in Gaza 'Flour Massacre'",
+          "published": "2024-03-08"
+        },
+        {
+          "url": "https://www.wral.com/archive/21370571/",
+          "source": "CNN, via WRAL",
+          "headline": "Dying for a bag of flour: Videos and eyewitness accounts cast doubt on Israel’s timeline of deadly Gaza aid delivery",
+          "published": "2024-04-09"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/Flour_Massacre",
@@ -4243,7 +4349,108 @@
         "alt": "Poster, “It wasn't us — it was the stampede.” Below it, the later admissions: we controlled the area; we fired warning shots; we fired at people; hospitals reported bullet wounds. A panel for 29 February 2024, “The flour massacre”, gives at least 126 dead, at least 760 injured, many with gunshot wounds. An illustrated night-camera view of a crowd around trucks, and four questions: why did it happen in the first place; what conditions were created for this to happen; was there enough food in Gaza; why was only heavily edited footage released?",
         "title": "It wasn't us — it was the stampede",
         "caption": "Planetary Council, Ministry of Memes and Better Propaganda. The camera view is an illustration, not the army's released footage. The death toll on the poster (126) is higher than the sourced figures: Gaza's health ministry first gave 112, later 118; Anadolu reported at least 127 in the following days. The sourced record is below."
-      }
+      },
+      "hero": "<div class=\"bites one\"><figure><iframe src=\"https://www.youtube-nocookie.com/embed/WfpBw_xrSOk\" title=\"Mark Regev interviewed about the flour massacre\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe><figcaption><span class=\"tag no\">Mark Regev, adviser to Israel’s prime minister</span><b>“Israel was not involved directly in any way.”</b>On CNN, the same day. Christiane Amanpour: but your army just said it opened fire? Him: “different place, different time”.<br><a class=\"go\" href=\"https://www.youtube.com/watch?v=WfpBw_xrSOk\" target=\"_blank\" rel=\"noopener\">▶ On YouTube</a></figcaption></figure></div><div class=\"bites three plain\"><figure><figcaption><span class=\"tag\">They came for flour</span><b>118 dead. Over 700 hurt.</b>The count by Gaza’s health ministry.<br><a class=\"go\" href=\"https://www.nbcnews.com/news/world/gaza-aid-convoy-deaths-al-rashid-israel-idf-hamas-rcna141497\" target=\"_blank\" rel=\"noopener\">Read it</a></figcaption></figure><figure><figcaption><span class=\"tag no\">“It was a stampede”</span><b>142 of 176 had bullet wounds.</b>That’s the wounded at one hospital, Al-Awda. The other 34 were crushed.<br><a class=\"go\" href=\"https://www.lbc.co.uk/article/b4c0abae035a4c7c88971ee521ef0ab6-5HjcfSr_2/\" target=\"_blank\" rel=\"noopener\">Read it</a></figcaption></figure><figure><figcaption><span class=\"tag\">8 days later</span><b>The army: yes, we fired.</b>At “suspects” who it says came too close.<br><a class=\"go\" href=\"https://www.newarab.com/news/israeli-troops-did-fire-people-gazas-flour-massacre\" target=\"_blank\" rel=\"noopener\">Read it</a></figcaption></figure></div>",
+      "dossier": [
+        {
+          "id": "the-story-kept-changing",
+          "heading": "The story kept changing",
+          "html": "<p style=\"margin:0.7rem 0\">One night. Five versions.</p>",
+          "table": {
+            "cols": [
+              "Version",
+              "What Israel said",
+              "Source"
+            ],
+            "rows": [
+              [
+                "1",
+                "<b>It was the crowd.</b> People pushed, fell and were run over by the trucks.",
+                "<a href=\"https://www.aljazeera.com/news/2024/3/1/flour-massacre-how-gaza-food-killings-unfolded-and-israels-story-changed\" target=\"_blank\" rel=\"noopener\">Al Jazeera</a>"
+              ],
+              [
+                "2",
+                "<b>We fired, but in the air.</b> “Warning shots”, not at people looking for food.",
+                "<a href=\"https://www.wral.com/archive/21370571/\" target=\"_blank\" rel=\"noopener\">CNN</a>"
+              ],
+              [
+                "3",
+                "<b>It wasn’t us at all.</b> “Israel was not involved directly in any way.”",
+                "<a href=\"https://www.youtube.com/watch?v=WfpBw_xrSOk\" target=\"_blank\" rel=\"noopener\">Mark Regev on CNN, same day</a>"
+              ],
+              [
+                "4",
+                "<b>We fired at people, but only a few died from it.</b> Officials said “no more than 10”.",
+                "<a href=\"https://www.newarab.com/news/israeli-troops-did-fire-people-gazas-flour-massacre\" target=\"_blank\" rel=\"noopener\">The New Arab</a>"
+              ],
+              [
+                "5",
+                "<b>8 March, the army’s own review:</b> soldiers “did fire at a number of suspects” who “posed a real threat”.",
+                "<a href=\"https://www.newarab.com/news/israeli-troops-did-fire-people-gazas-flour-massacre\" target=\"_blank\" rel=\"noopener\">The New Arab</a>"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "minute-by-minute",
+          "heading": "The clock doesn’t match",
+          "html": "<p style=\"margin:0.7rem 0\">CNN collected videos and stories from 22 witnesses. Phones save the exact time. So CNN compared them with the army’s timeline (<a href=\"https://www.wral.com/archive/21370571/\" target=\"_blank\" rel=\"noopener\">CNN, full text at WRAL</a>).</p>",
+          "table": {
+            "cols": [
+              "Time",
+              "What happened",
+              "Who says so"
+            ],
+            "rows": [
+              [
+                "2 to 3 am",
+                "People sit around fires on the beach, waiting for food. All calm.",
+                "Phone videos"
+              ],
+              [
+                "<b>4:22 am</b>",
+                "<b>Gunfire. People run.</b> Someone warns of a tank.",
+                "Phone video"
+              ],
+              [
+                "4:28 am",
+                "Heavy automatic fire: 600 rounds a minute, says a gunfire sound expert.",
+                "Phone video"
+              ],
+              [
+                "4:29 am",
+                "The food trucks start to cross the checkpoint.",
+                "The army"
+              ],
+              [
+                "4:30 am",
+                "The army says its <b>first</b> “warning shots” were fired now.",
+                "The army"
+              ],
+              [
+                "4:45 am",
+                "More “warning shots”.",
+                "The army"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "bullets-or-stampede",
+          "heading": "Bullets or a stampede? Both.",
+          "html": "<ul><li><b>Al-Awda Hospital:</b> 176 wounded. 142 had been shot, 34 hurt in the crush.</li><li><b>Kamal Adwan Hospital:</b> most of the wounded there were shot in the upper body. Many of the dead were shot in the head, neck or chest. The doctor who said this is Hussam Abu Safiya. Israel later locked him up: see <a href=\"/doctors-under-fire/\">Doctors under fire</a>.</li><li><b>Al-Shifa Hospital:</b> a UN team saw “a large number of gunshot wounds”.</li></ul><p style=\"margin:0.7rem 0\">All three: <a href=\"https://www.lbc.co.uk/article/b4c0abae035a4c7c88971ee521ef0ab6-5HjcfSr_2/\" target=\"_blank\" rel=\"noopener\">Associated Press, via LBC</a>.</p><p style=\"margin:0.7rem 0\"><b>Fair is fair.</b> Trucks did kill people. A Palestinian journalist who was there says <i>most</i> of the dead were hit by the trucks, “while trying to escape the Israeli gunfire” (<a href=\"https://www.wral.com/archive/21370571/\" target=\"_blank\" rel=\"noopener\">CNN</a>). So why were people running? He says the chaos only started once soldiers began shooting.</p>"
+        },
+        {
+          "id": "the-missing-video",
+          "heading": "Israel has the video. It cut out the key moment.",
+          "html": "<p style=\"margin:0.7rem 0\">The army filmed that night from a drone. The clip it published shows a crowd around the trucks. Then it jumps. Now there are bodies on the ground. What happened in between is missing. CNN and NBC both asked for the full video. They didn’t get it (<a href=\"https://www.wral.com/archive/21370571/\" target=\"_blank\" rel=\"noopener\">CNN</a>, <a href=\"https://www.nbcnews.com/news/world/gaza-aid-convoy-deaths-al-rashid-israel-idf-hamas-rcna141497\" target=\"_blank\" rel=\"noopener\">NBC News</a>).</p><p style=\"margin:0.7rem 0\"><b>Our view:</b> if it proves you right, show it.</p>"
+        },
+        {
+          "id": "not-the-only-time",
+          "heading": "It wasn’t the only time",
+          "html": "<p style=\"margin:0.7rem 0\">The UN human rights office recorded reports of <b>at least 26 attacks</b> on people waiting for food at two roundabouts in Gaza City, from 25 January to 21 March 2024 (<a href=\"https://www.wral.com/archive/21370571/\" target=\"_blank\" rel=\"noopener\">CNN</a>). In 2025 it happened again and again at a new kind of food site: see <a href=\"/ghf-aid-shootings/\">Deaths while getting food</a>.</p><p style=\"margin:0.7rem 0\">A man filmed there the day before, carrying a bag of flour, said: “I have to die.”</p><p style=\"margin:0.7rem 0\">In March 2024 the army promised a deeper look by its fact-finding team. We found no published result. Checked 26 December 2026.</p>"
+        }
+      ]
     },
     {
       "id": "doctors-under-fire",
