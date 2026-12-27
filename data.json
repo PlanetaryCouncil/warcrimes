@@ -16216,6 +16216,348 @@
           "stance": "pro-palestinian"
         }
       ]
+    },
+    {
+      "id": "times-3-january-2009",
+      "slug": "the-times-3-january-2009-front-page-israel-prepares-to-send-tanks-and-troops-into-gaza-bitcoin-genesis-block",
+      "section": "before-oct7",
+      "label": "B1",
+      "title": "The Times, 3 January 2009: “Israel prepares to send tanks and troops into Gaza”, on the front page in Bitcoin’s first block",
+      "date": "Saturday 3 January 2009 · The Times, No. 69,522 · ground invasion began that evening · checked 27 Dec 2026",
+      "summary": "On Saturday 3 January 2009 the front page of The Times (London) carried the headline “Israel prepares to send tanks and troops into Gaza”, above a photograph of Israeli tanks and a soldier near the Gaza border. Below it ran “Chancellor on brink of second bailout for banks”. That evening Israeli ground troops entered Gaza, a week after the air campaign began on 27 December 2008. The same day, the first block of the Bitcoin blockchain recorded the bank headline word for word: “The Times 03/Jan/2009 Chancellor on brink of second bailout for banks”.",
+      "bullets": [
+        "<b>The Gaza headline.</b> Across the front page, above the photograph: “Israel prepares to send tanks and troops into Gaza”. <span class=\"st\">verified</span>",
+        "<b>The photograph’s caption.</b> “Israel allowed foreigners to flee the Gaza Strip as it prepared for a ground offensive. At least 430 Palestinians were killed in a week of airstrikes News, page 3”. <span class=\"st\">verified</span>",
+        "<b>The headline below it.</b> “Chancellor on brink of second bailout for banks”, with the subheading “Billions may be needed as lending squeeze tightens”. <span class=\"st\">verified</span>",
+        "<b>The Bitcoin link.</b> The coinbase of Bitcoin’s first block, the genesis block, contains the text “The Times 03/Jan/2009 Chancellor on brink of second bailout for banks”. The block’s timestamp is 3 January 2009, 18:15:05 UTC. <span class=\"st\">verified</span>",
+        "<b>That evening.</b> Witnesses said Israeli convoys crossed into northern Gaza at four points after nightfall on Saturday 3 January, the BBC reported. The UN fact-finding mission later wrote that the ground invasion “began on 3 January 2009”. <span class=\"st\">verified</span>"
+      ],
+      "verify": "The front-page wording was read from scans of the printed paper, not from memory. The Bitcoin text was decoded from the genesis block itself on the public blockchain (block 0). Checked 27 December 2026.",
+      "figure": {
+        "src": "/img/times-3-january-2009-front-page-full-scan.webp",
+        "title": "The Times, Saturday 3 January 2009, No. 69,522",
+        "alt": "Front page of The Times, Saturday January 3 2009. Under a restaurant promotion, the headline “Israel prepares to send tanks and troops into Gaza” sits above a photograph of tanks and a soldier. Below, “Chancellor on brink of second bailout for banks”.",
+        "caption": "The front page of The Times, Saturday 3 January 2009 (No. 69,522). The Gaza headline runs above the photograph; the bank headline beneath it is the one written into Bitcoin’s first block. Scan of the printed paper, as circulated with the genesis-block newspaper.",
+        "credit": {
+          "label": "Scan via thetimes03jan2009.com ↗",
+          "url": "https://www.thetimes03jan2009.com/"
+        }
+      },
+      "dossier": [
+        {
+          "id": "front-page",
+          "heading": "What the front page says",
+          "html": "<p>The masthead reads “Saturday January 3 2009 timesonline.co.uk No 69,522”. Under a promotion for restaurant offers, the first news headline is <b>“Israel prepares to send tanks and troops into Gaza”</b>. The photograph shows a helmeted Israeli soldier on an armoured vehicle, with tanks and armoured vehicles drawn up on sandy ground. Its caption: “Israel allowed foreigners to flee the Gaza Strip as it prepared for a ground offensive. At least 430 Palestinians were killed in a week of airstrikes News, page 3”. <span class=\"st\">verified</span></p>\n<p>Below that is <b>“Chancellor on brink of second bailout for banks”</b>, subheading “Billions may be needed as lending squeeze tightens”. The BBC’s review of that morning’s papers said The Times reported that Alistair Darling “has been forced to consider another financial bailout for banks as the lending drought worsens”, and that “a picture of Israeli troops and tanks waiting at the Gaza border appears on the front page of the Times”. <a href=\"http://news.bbc.co.uk/2/hi/uk_news/7809231.stm\" target=\"_blank\" rel=\"noopener\">BBC News, 3 Jan 2009</a> <span class=\"st\">verified</span></p>"
+        },
+        {
+          "id": "genesis-block",
+          "heading": "The same day, in Bitcoin’s first block",
+          "html": "<p>Bitcoin’s first block, block 0, is called the genesis block. Its timestamp is 1231006505, which is 3 January 2009 at 18:15:05 UTC. The input of its only transaction carries a short text, and decoded it reads: <b>“The Times 03/Jan/2009 Chancellor on brink of second bailout for banks”</b>. <a href=\"https://blockstream.info/block/000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f\" target=\"_blank\" rel=\"noopener\">Genesis block on Blockstream</a> <span class=\"st\">verified</span></p>\n<p>The text is the bank headline, not the Gaza headline. But the Gaza headline and photograph were on the same front page, above it. The block does not say why that day’s paper was chosen, and we do not claim a reason.</p>"
+        },
+        {
+          "id": "ground-invasion",
+          "heading": "That evening: the ground invasion",
+          "html": "<p>Israel’s offensive, Operation Cast Lead, began with air strikes on 27 December 2008. On the evening of 3 January 2009 the ground phase began. The BBC reported that witnesses saw “Israeli military convoys supported by attack helicopters” cross into northern Gaza “at four separate points after nightfall on Saturday”. <a href=\"http://news.bbc.co.uk/2/hi/middle_east/7809959.stm\" target=\"_blank\" rel=\"noopener\">BBC News, 4 Jan 2009</a> <span class=\"st\">verified</span></p>\n<p>The UN Fact-Finding Mission on the Gaza Conflict wrote that the offensive “began with a week-long air attack, from 27 December until 3 January 2009”, and that “the ground invasion … began on 3 January 2009, when ground troops entered Gaza from the north and the east”. The operation lasted until 18 January 2009. <a href=\"https://www.un.org/unispal/sites/default/files/2009/09/A.HRC_.12.48_250909.pdf\" target=\"_blank\" rel=\"noopener\">Goldstone report, A/HRC/12/48, para. 29</a> <span class=\"st\">verified</span></p>\n<p>Israel said the aim was to stop rocket fire from Gaza. Defence Minister Ehud Barak said: “Our aim is to force Hamas to stop its hostile activities against Israel and Israelis from Gaza.” <a href=\"http://news.bbc.co.uk/2/hi/middle_east/7809959.stm\" target=\"_blank\" rel=\"noopener\">BBC News, 4 Jan 2009</a></p>"
+        },
+        {
+          "id": "toll",
+          "heading": "The toll, by source",
+          "html": "<p>Counts differ, and each is given with its source.</p>",
+          "table": {
+            "cols": [
+              "Source",
+              "Palestinians killed",
+              "Notes"
+            ],
+            "rows": [
+              [
+                "UN OCHA",
+                "1,383",
+                "Including 333 children and 114 women; over 5,300 injured. <a href=\"https://www.ochaopt.org/content/gaza-2008-2009-conflict-operation-cast-lead\" target=\"_blank\" rel=\"noopener\">OCHA</a>"
+              ],
+              [
+                "B’Tselem",
+                "1,391",
+                "At least 759 of them, including 318 minors, were civilians not taking part in hostilities; more than 5,300 injured. <a href=\"https://www.btselem.org/gaza_strip/20120118_3_years_after_cast_lead\" target=\"_blank\" rel=\"noopener\">B’Tselem</a>"
+              ],
+              [
+                "PCHR / Al Mezan / Gaza authorities",
+                "1,417 / 1,409 / 1,444",
+                "As listed in the UN fact-finding report, paras. 353–356. <a href=\"https://www.un.org/unispal/sites/default/files/2009/09/A.HRC_.12.48_250909.pdf\" target=\"_blank\" rel=\"noopener\">A/HRC/12/48</a>"
+              ],
+              [
+                "Israeli army (IDF)",
+                "1,166",
+                "709 identified as operatives of Hamas or other armed groups, 295 as “uninvolved Palestinians”, 162 not conclusively identified. <a href=\"https://www.jta.org/2009/03/26/israel/idf-one-quarter-of-gaza-palestinians-killed-were-civillians\" target=\"_blank\" rel=\"noopener\">JTA, 26 Mar 2009</a>"
+              ]
+            ],
+            "note": "OCHA: rocket and mortar fire from Gaza killed three Israeli civilians, and ten Israeli soldiers were killed, four of them by friendly fire."
+          }
+        },
+        {
+          "id": "findings",
+          "heading": "What the UN investigation found",
+          "html": "<p>The UN Fact-Finding Mission, chaired by Justice Richard Goldstone, reported in September 2009. Its head said the mission found “strong evidence” of “numerous serious violations of international law” by Israel, and that “actions amounting to war crimes and possibly, in some respects, crimes against humanity, were committed”. It also found that rocket and mortar fire by Palestinian armed groups amounted to “serious war crimes and also possibly crimes against humanity”. <a href=\"https://news.un.org/en/story/2009/09/312502\" target=\"_blank\" rel=\"noopener\">UN News, 15 Sep 2009</a> <span class=\"st\">verified</span></p>\n<p>In April 2011 Goldstone wrote in The Washington Post: “If I had known then what I know now, the Goldstone Report would have been a different document.” <a href=\"https://www.washingtonpost.com/opinions/reconsidering-the-goldstone-report-on-israel-and-war-crimes/2011/04/01/AFg111JC_story.html\" target=\"_blank\" rel=\"noopener\">Washington Post, 1 Apr 2011</a> The mission’s three other members replied that nothing had changed their findings and that there was “no justification for any demand or expectation for reconsideration”. <a href=\"https://www.theguardian.com/commentisfree/2011/apr/14/goldstone-report-statement-un-gaza\" target=\"_blank\" rel=\"noopener\">The Guardian, 14 Apr 2011</a></p>\n<p>The reel posted on the 18th anniversary of the offensive, and what it shows, is on <a href=\"/cast-lead-this-did-not-begin-in-2023-instagram-reel-liveupdatesfromsyria-operation-2008-2009/\">B2</a>.</p>"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.thetimes03jan2009.com/",
+          "source": "The Times, 3 Jan 2009 (scan)",
+          "label": "Front page scan: “Israel prepares to send tanks and troops into Gaza” and “Chancellor on brink of second bailout for banks”",
+          "published": "2009-01-03"
+        },
+        {
+          "url": "http://news.bbc.co.uk/2/hi/uk_news/7809231.stm",
+          "source": "BBC News",
+          "headline": "New bank bailout makes newspapers",
+          "published": "2009-01-03"
+        },
+        {
+          "url": "https://blockstream.info/block/000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f",
+          "source": "Blockstream",
+          "label": "Bitcoin block 0, the genesis block: timestamp 3 January 2009, 18:15:05 UTC, and the Times headline in its coinbase",
+          "published": "2009-01-03"
+        },
+        {
+          "url": "http://news.bbc.co.uk/2/hi/middle_east/7809959.stm",
+          "source": "BBC News",
+          "headline": "Israeli troops enter Gaza Strip",
+          "published": "2009-01-04"
+        },
+        {
+          "url": "https://www.un.org/unispal/sites/default/files/2009/09/A.HRC_.12.48_250909.pdf",
+          "source": "UN Human Rights Council",
+          "headline": "Human rights in Palestine and other occupied Arab territories: report of the United Nations Fact-Finding Mission on the Gaza Conflict (A/HRC/12/48)",
+          "published": "2009-09-25"
+        },
+        {
+          "url": "https://news.un.org/en/story/2009/09/312502",
+          "source": "UN News",
+          "headline": "UN mission finds evidence of war crimes by both sides in Gaza conflict",
+          "published": "2009-09-15"
+        },
+        {
+          "url": "https://www.ochaopt.org/content/gaza-2008-2009-conflict-operation-cast-lead",
+          "source": "UN OCHA oPt",
+          "headline": "Gaza 2008-2009 conflict: “Operation Cast Lead”",
+          "published": "2017-03-11"
+        },
+        {
+          "url": "https://www.btselem.org/gaza_strip/20120118_3_years_after_cast_lead",
+          "source": "B’Tselem",
+          "headline": "Three years since Operation Cast Lead: Israeli military utterly failed to investigate itself",
+          "published": "2012-01-18"
+        },
+        {
+          "url": "https://www.washingtonpost.com/opinions/reconsidering-the-goldstone-report-on-israel-and-war-crimes/2011/04/01/AFg111JC_story.html",
+          "source": "Washington Post",
+          "headline": "Reconsidering the Goldstone Report on Israel and war crimes",
+          "published": "2011-04-01"
+        },
+        {
+          "url": "https://www.theguardian.com/commentisfree/2011/apr/14/goldstone-report-statement-un-gaza",
+          "source": "The Guardian",
+          "headline": "Goldstone report: Statement issued by members of UN mission on Gaza war",
+          "published": "2011-04-14"
+        }
+      ],
+      "official": {
+        "url": "https://www.gov.il/BlobFolder/generalpage/2008-cast-lead/ar/GazaOperation.pdf",
+        "label": "Israel, July 2009: “The Operation in Gaza, 27 December 2008 – 18 January 2009: Factual and Legal Aspects”"
+      }
+    },
+    {
+      "id": "cast-lead-reel-did-not-begin-in-2023",
+      "slug": "cast-lead-this-did-not-begin-in-2023-instagram-reel-liveupdatesfromsyria-operation-2008-2009",
+      "section": "before-oct7",
+      "label": "B2",
+      "title": "“This did not begin in 2023”: a reel on Operation Cast Lead, Gaza, 2008–09",
+      "date": "Posted 27 Dec 2026, 18 years after the offensive began · footage from 2008–09 · checked 27 Dec 2026",
+      "summary": "On 27 December 2026, the 18th anniversary of the start of Operation Cast Lead, the Instagram account Live Updates Syria (@liveupdatesfromsyria) posted an 84-second reel titled on screen “THIS DID NOT BEGIN IN 2023”. It walks through the 22-day offensive of 27 December 2008 to 18 January 2009: the blockade before it, the toll, the al-Samouni and al-Dayah families, white phosphorus, a UN school in Beit Lahiya, and the UN fact-finding mission. Most of its figures match UN and human rights reporting; two details differ between sources, and they are set out below.",
+      "bullets": [
+        "<b>Who posted it.</b> Live Updates Syria (@liveupdatesfromsyria), on 27 December 2026 at 18:06 UTC. The account’s handle is shown throughout the reel. <span class=\"st\">verified</span>",
+        "<b>The toll it gives.</b> “1,383 Palestinians killed. 333 were children. 114 were women. Over 5,300 injured.” These are UN OCHA’s figures. <span class=\"st\">verified</span>",
+        "<b>The blockade before it.</b> “By late November, an average of just six truckloads a day were allowed in.” OCHA reported an average of six truckloads a day through the end of November 2008, down from 123 in October 2008. <span class=\"st\">verified</span>",
+        "<b>Two details that differ.</b> The reel says the two brothers killed in the UN school in Beit Lahiya “were five and seven”; Al Mezan, cited by Human Rights Watch, gave their ages as 5 and 4, and The Telegraph said five and seven. The reel’s “more than 100 locations” on the first day is the reel’s own figure; we did not find it in the sources checked. <span class=\"st\">open</span>"
+      ],
+      "verify": "We watched the reel, transcribed its narration and read its on-screen captions. Each claim below is checked against the source named beside it. The reel does not name the archive footage it uses, and we did not identify the original broadcasts. Checked 27 December 2026.",
+      "video": {
+        "id": "reel-video",
+        "title": "The reel: “This did not begin in 2023”",
+        "src": "/video/cast-lead-this-did-not-begin-in-2023-liveupdatesfromsyria-instagram-reel.mp4",
+        "poster": "/img/cast-lead-reel-title-card-gaza-27-december-2008.webp",
+        "caption": "The 84-second reel posted by Live Updates Syria on Instagram, 27 December 2026. Narration in English, with on-screen captions. Also on",
+        "credit": {
+          "label": "Instagram: @liveupdatesfromsyria, reel Dhdhrclgflh ↗",
+          "url": "https://www.instagram.com/reel/Dhdhrclgflh/"
+        }
+      },
+      "figure": {
+        "src": "/img/cast-lead-reel-this-did-not-begin-in-2023-liveupdatesfromsyria.webp",
+        "title": "Three frames from the reel",
+        "alt": "Three vertical frames from the reel. Left: “GAZA · 27 DECEMBER 2008. THIS DID NOT BEGIN IN 2023. 18 YEARS SINCE OPERATION CAST LEAD”. Middle: children in a classroom under a damaged ceiling, captioned “ONE UN SCHOOL SHELTERED ABOUT 1,600 PEOPLE”. Right: “THE MISSION CONCLUDED THAT SOME ISRAELI ACTIONS AMOUNTED TO WAR CRIMES AND POSSIBLY CRIMES AGAINST HUMANITY”.",
+        "caption": "Frames from the reel: the title card, children sheltering in a classroom, and the UN mission’s finding. Watermark: @liveupdatesfromsyria.",
+        "credit": {
+          "label": "Live Updates Syria on Instagram ↗",
+          "url": "https://www.instagram.com/reel/Dhdhrclgflh/"
+        }
+      },
+      "dossier": [
+        {
+          "id": "caption",
+          "heading": "The post and its caption",
+          "html": "<iframe src=\"https://www.instagram.com/reel/Dhdhrclgflh/embed\" title=\"Live Updates Syria on Instagram: This did not begin in 2023, Operation Cast Lead\" loading=\"lazy\" style=\"display:block;width:100%;max-width:400px;height:720px;margin:0 auto;border:0;border-radius:8px\" allowfullscreen></iframe>\n<p style=\"margin:0.7rem 0\">The <a href=\"https://www.instagram.com/reel/Dhdhrclgflh/\" target=\"_blank\" rel=\"noopener\">Instagram reel</a> was posted by <b>Live Updates Syria</b> (@liveupdatesfromsyria) on 27 December 2026. Its caption begins: “Today marks 18 years since Israel launched Operation Cast Lead against the Gaza Strip on 27 December 2008.” It says that for 22 days “homes, schools, mosques and civilian infrastructure were destroyed”, that “more than 1,300 Palestinians were killed, including hundreds of children and women”, and: “For the people of Gaza, the suffering did not begin in 2023.” <span class=\"st\">verified</span></p>"
+        },
+        {
+          "id": "claims",
+          "heading": "What the reel says, and what the sources say",
+          "table": {
+            "cols": [
+              "In the reel",
+              "What the sources say",
+              "Source"
+            ],
+            "rows": [
+              [
+                "“December 27th, 2008. Israel launched Operation Cast Lead, a 22-day military offensive.”",
+                "The operation ran from 27 December 2008 to 18 January 2009, 22 days.",
+                "<a href=\"https://www.ochaopt.org/content/gaza-2008-2009-conflict-operation-cast-lead\" target=\"_blank\" rel=\"noopener\">OCHA</a>"
+              ],
+              [
+                "“Gaza was already under blockade. By late November, an average of just six truckloads a day were allowed in.”",
+                "The blockade was imposed in June 2007 and tightened after 4 November 2008. “An average of six truckloads has been allowed into Gaza per day through the end of November – down from an average of 123 in October 2008 and 475 in May 2007.”",
+                "<a href=\"https://www.ochaopt.org/sites/default/files/ocha_opt_gaza_situation_report_2008_12_17_english.pdf\" target=\"_blank\" rel=\"noopener\">OCHA, Dec 2008</a>"
+              ],
+              [
+                "“Then the ground invasion began.” On screen: “3 January 2009, Israeli ground invasion begins”.",
+                "Ground troops entered Gaza from the north and east on 3 January 2009, after nightfall.",
+                "<a href=\"http://news.bbc.co.uk/2/hi/middle_east/7809959.stm\" target=\"_blank\" rel=\"noopener\">BBC</a>; <a href=\"/the-times-3-january-2009-front-page-israel-prepares-to-send-tanks-and-troops-into-gaza-bitcoin-genesis-block/\" target=\"_blank\" rel=\"noopener\">B1</a>"
+              ],
+              [
+                "“1,383 Palestinians killed. 333 were children. 114 were women. Over 5,300 injured.”",
+                "OCHA gives the same figures. B’Tselem counts 1,391 killed; the Israeli army counted 1,166, of whom it identified 295 as “uninvolved Palestinians”.",
+                "<a href=\"https://www.ochaopt.org/content/gaza-2008-2009-conflict-operation-cast-lead\" target=\"_blank\" rel=\"noopener\">OCHA</a>; <a href=\"https://www.btselem.org/gaza_strip/20120118_3_years_after_cast_lead\" target=\"_blank\" rel=\"noopener\">B’Tselem</a>; <a href=\"https://www.jta.org/2009/03/26/israel/idf-one-quarter-of-gaza-palestinians-killed-were-civillians\" target=\"_blank\" rel=\"noopener\">JTA</a>"
+              ],
+              [
+                "Al-Samouni family, Zeitoun: “Civilians were ordered into one house. The next day, it was shelled.”",
+                "On 4 January 2009 soldiers gathered about 100 members of the extended family in the house of Wa’el al-Samouni. On the morning of 5 January the house was hit. B’Tselem: 21 killed, including 9 children. The UN mission counted 23 members of the family killed in attacks on two houses.",
+                "<a href=\"https://www.btselem.org/press_releases/20120501_samuni_investigation_closed\" target=\"_blank\" rel=\"noopener\">B’Tselem</a>; <a href=\"https://www.un.org/unispal/sites/default/files/2009/09/A.HRC_.12.48_250909.pdf\" target=\"_blank\" rel=\"noopener\">A/HRC/12/48</a>"
+              ],
+              [
+                "“One strike hit the al-Daya home. 22 members of one family killed. 12 of them were children.”",
+                "On 6 January 2009 an Israeli aircraft bombed the al-Dayah family home in Zeitoun. “22 people, including 12 children and a pregnant woman, were killed.”",
+                "<a href=\"https://pchrgaza.org/6-january-2009-al-dayah-family/\" target=\"_blank\" rel=\"noopener\">PCHR</a>"
+              ],
+              [
+                "“Human Rights Watch documented white phosphorus fired over populated areas.”",
+                "HRW concluded that the Israeli army “repeatedly exploded white phosphorus munitions in the air over populated areas, killing and injuring civilians”.",
+                "<a href=\"https://www.hrw.org/report/2009/03/25/rain-fire/israels-unlawful-use-white-phosphorus-gaza\" target=\"_blank\" rel=\"noopener\">HRW</a>"
+              ],
+              [
+                "“One UN school sheltered about 1,600 people. Two young brothers were killed. They were five and seven.”",
+                "HRW: the UN school in Beit Lahiya was housing about 1,600 displaced people when white phosphorus shells were fired over it on 17 January 2009, and two brothers were killed. Ages differ: Al Mezan, cited by HRW, named Bilal al-Ashqar, 5, and Muhammad al-Ashqar, 4; The Telegraph said five and seven.",
+                "<a href=\"https://www.hrw.org/report/2009/03/25/rain-fire/israels-unlawful-use-white-phosphorus-gaza\" target=\"_blank\" rel=\"noopener\">HRW</a>; <a href=\"https://www.telegraph.co.uk/news/4277720/Two-children-killed-in-Gaza-as-Israeli-tank-strikes-United-Nations-school-before-ceasefire.html\" target=\"_blank\" rel=\"noopener\">Telegraph</a>"
+              ],
+              [
+                "“A UN investigation found that civilians with white flags were shot. It found war crimes and possibly crimes against humanity.”",
+                "The UN mission investigated incidents of civilians shot “waving white flags”. Its head said some Israeli actions amounted to “war crimes and possibly, in some respects, crimes against humanity”, and that rocket fire by Palestinian armed groups also amounted to serious war crimes.",
+                "<a href=\"https://news.un.org/en/story/2009/09/312502\" target=\"_blank\" rel=\"noopener\">UN News</a>"
+              ],
+              [
+                "“The offensive ended. The blockade remained.”",
+                "The operation ended on 18 January 2009. The blockade imposed in June 2007 continued afterwards.",
+                "<a href=\"https://www.ochaopt.org/content/gaza-2008-2009-conflict-operation-cast-lead\" target=\"_blank\" rel=\"noopener\">OCHA</a>"
+              ]
+            ]
+          },
+          "html": "<p style=\"margin:0.7rem 0\">Two girls speak in the reel. The captions name them as Inas, 9, and Hanin, 9, and say they were speaking to Al Jazeera in 2009. Inas says: “I thought it was going to be just one night, and then it will be over. But every day was war.” We did not trace the original broadcast.</p>"
+        },
+        {
+          "id": "israel",
+          "heading": "Israel’s position",
+          "html": "<p>Israel said the operation was aimed at Hamas and rocket fire, not at civilians. In March 2009 the army said its intelligence research had identified 1,166 Palestinians killed, of whom 709 were operatives of Hamas or other armed groups and 295 “uninvolved Palestinians”, with 162 not conclusively identified. The army said Hamas “placed the primary fighting scene at the heart of civilian neighborhoods”. <a href=\"https://www.jta.org/2009/03/26/israel/idf-one-quarter-of-gaza-palestinians-killed-were-civillians\" target=\"_blank\" rel=\"noopener\">JTA, 26 Mar 2009</a></p>\n<p>On the al-Samouni killings, the Military Advocate General closed the investigation in 2012 without measures against anyone, writing that it “completely disproved any claim about deliberate harm to civilians”. B’Tselem replied that no one was found responsible for the deaths of 21 civilians “inside the building they entered under soldiers’ orders”. <a href=\"https://www.btselem.org/press_releases/20120501_samuni_investigation_closed\" target=\"_blank\" rel=\"noopener\">B’Tselem, 1 May 2012</a></p>\n<p>Israel’s July 2009 report on the operation is linked under official government sources below. The front page of The Times on the day the ground invasion began is <a href=\"/the-times-3-january-2009-front-page-israel-prepares-to-send-tanks-and-troops-into-gaza-bitcoin-genesis-block/\">B1</a>.</p>"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.instagram.com/reel/Dhdhrclgflh/",
+          "source": "Live Updates Syria on Instagram",
+          "label": "Reel, 84 s: “This did not begin in 2023”, posted on the 18th anniversary of Operation Cast Lead",
+          "published": "2026-12-27"
+        },
+        {
+          "url": "https://www.ochaopt.org/content/gaza-2008-2009-conflict-operation-cast-lead",
+          "source": "UN OCHA oPt",
+          "headline": "Gaza 2008-2009 conflict: “Operation Cast Lead”",
+          "published": "2017-03-11"
+        },
+        {
+          "url": "https://www.ochaopt.org/sites/default/files/ocha_opt_gaza_situation_report_2008_12_17_english.pdf",
+          "source": "UN OCHA oPt",
+          "headline": "The impact of the blockade on the Gaza Strip",
+          "published": "2008-12-17"
+        },
+        {
+          "url": "http://news.bbc.co.uk/2/hi/middle_east/7809959.stm",
+          "source": "BBC News",
+          "headline": "Israeli troops enter Gaza Strip",
+          "published": "2009-01-04"
+        },
+        {
+          "url": "https://www.un.org/unispal/sites/default/files/2009/09/A.HRC_.12.48_250909.pdf",
+          "source": "UN Human Rights Council",
+          "headline": "Report of the United Nations Fact-Finding Mission on the Gaza Conflict (A/HRC/12/48)",
+          "published": "2009-09-25"
+        },
+        {
+          "url": "https://news.un.org/en/story/2009/09/312502",
+          "source": "UN News",
+          "headline": "UN mission finds evidence of war crimes by both sides in Gaza conflict",
+          "published": "2009-09-15"
+        },
+        {
+          "url": "https://www.hrw.org/report/2009/03/25/rain-fire/israels-unlawful-use-white-phosphorus-gaza",
+          "source": "Human Rights Watch",
+          "headline": "Rain of Fire: Israel’s Unlawful Use of White Phosphorus in Gaza",
+          "published": "2009-03-25"
+        },
+        {
+          "url": "https://www.telegraph.co.uk/news/4277720/Two-children-killed-in-Gaza-as-Israeli-tank-strikes-United-Nations-school-before-ceasefire.html",
+          "source": "The Telegraph",
+          "headline": "Two children killed in Gaza as Israeli tank strikes United Nations school before ceasefire",
+          "published": "2009-01-17"
+        },
+        {
+          "url": "https://pchrgaza.org/6-january-2009-al-dayah-family/",
+          "source": "PCHR",
+          "headline": "6 January 2009: Al-Dayah family",
+          "published": "2012-01-06",
+          "stance": "pro-palestinian"
+        },
+        {
+          "url": "https://www.btselem.org/press_releases/20120501_samuni_investigation_closed",
+          "source": "B’Tselem",
+          "headline": "Army closes investigation into the killing of 21 members of the a-Samuni family in Gaza",
+          "published": "2012-05-01"
+        },
+        {
+          "url": "https://www.btselem.org/gaza_strip/20120118_3_years_after_cast_lead",
+          "source": "B’Tselem",
+          "headline": "Three years since Operation Cast Lead: Israeli military utterly failed to investigate itself",
+          "published": "2012-01-18"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2009/12/27/gazas-children-retell-first-strike",
+          "source": "Al Jazeera English",
+          "headline": "Gaza’s children retell first strike",
+          "published": "2009-12-27"
+        }
+      ],
+      "official": {
+        "url": "https://www.gov.il/BlobFolder/generalpage/2008-cast-lead/ar/GazaOperation.pdf",
+        "label": "Israel, July 2009: “The Operation in Gaza, 27 December 2008 – 18 January 2009: Factual and Legal Aspects”"
+      }
     }
   ]
 }
