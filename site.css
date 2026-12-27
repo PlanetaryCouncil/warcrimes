@@ -19,7 +19,7 @@ body {
 }
 #topnav {
   position: sticky; top: 0; z-index: 10;
-  display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;
+  display: flex; align-items: center; gap: 1rem; flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -webkit-overflow-scrolling: touch;
   margin: 0 -1rem 2.2rem; padding: 0.65rem 1.2rem;
   background: color-mix(in srgb, var(--bg) 82%, transparent);
   backdrop-filter: blur(10px);
@@ -29,6 +29,8 @@ body {
 #topnav .brand { font-weight: 700; letter-spacing: 0.06em; color: var(--accent); text-transform: uppercase; font-size: 0.78rem; }
 #topnav a { color: var(--text); text-decoration: none; opacity: 0.75; }
 #topnav a:hover { opacity: 1; color: var(--accent); }
+  #topnav::-webkit-scrollbar { display: none; }
+  #topnav > * { flex: 0 0 auto; white-space: nowrap; }
 main { max-width: 1360px; margin: 0 auto; }
 header, .section, footer { max-width: 760px; }
 .cards { display: flex; gap: 1.1rem; align-items: flex-start; }
