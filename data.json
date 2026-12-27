@@ -4325,6 +4325,19 @@
           "source": "CNN, via WRAL",
           "headline": "Dying for a bag of flour: Videos and eyewitness accounts cast doubt on Israel’s timeline of deadly Gaza aid delivery",
           "published": "2024-04-09"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/world-middle-east-68445973",
+          "source": "BBC Verify",
+          "headline": "What video and eyewitness accounts tell us about Gazans killed around aid convoy",
+          "published": "2024-03-01"
+        },
+        {
+          "url": "https://video.twimg.com/ext_tw_video/1763174427317927936/pu/vid/avc1/1280x720/nu32UfVIzTVmZOb0.mp4?tag=12",
+          "source": "Israeli army drone video (on X)",
+          "headline": "Drone footage of the aid convoy on al-Rashid Street, 29 February 2024",
+          "published": "2024-02-29",
+          "stance": "israeli-gov"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/Flour_Massacre",
@@ -4350,42 +4363,52 @@
         "title": "It wasn't us — it was the stampede",
         "caption": "Planetary Council, Ministry of Memes and Better Propaganda. The camera view is an illustration, not the army's released footage. The death toll on the poster (126) is higher than the sourced figures: Gaza's health ministry first gave 112, later 118; Anadolu reported at least 127 in the following days. The sourced record is below."
       },
-      "hero": "<div class=\"bites one\"><figure><iframe src=\"https://www.youtube-nocookie.com/embed/WfpBw_xrSOk\" title=\"Mark Regev interviewed about the flour massacre\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe><figcaption><span class=\"tag no\">Mark Regev, adviser to Israel’s prime minister</span><b>“Israel was not involved directly in any way.”</b>On CNN, the same day. Christiane Amanpour: but your army just said it opened fire? Him: “different place, different time”.<br><a class=\"go\" href=\"https://www.youtube.com/watch?v=WfpBw_xrSOk\" target=\"_blank\" rel=\"noopener\">▶ On YouTube</a></figcaption></figure></div><div class=\"bites three plain\"><figure><figcaption><span class=\"tag\">They came for flour</span><b>118 dead. Over 700 hurt.</b>The count by Gaza’s health ministry.<br><a class=\"go\" href=\"https://www.nbcnews.com/news/world/gaza-aid-convoy-deaths-al-rashid-israel-idf-hamas-rcna141497\" target=\"_blank\" rel=\"noopener\">Read it</a></figcaption></figure><figure><figcaption><span class=\"tag no\">“It was a stampede”</span><b>142 of 176 had bullet wounds.</b>That’s the wounded at one hospital, Al-Awda. The other 34 were crushed.<br><a class=\"go\" href=\"https://www.lbc.co.uk/article/b4c0abae035a4c7c88971ee521ef0ab6-5HjcfSr_2/\" target=\"_blank\" rel=\"noopener\">Read it</a></figcaption></figure><figure><figcaption><span class=\"tag\">8 days later</span><b>The army: yes, we fired.</b>At “suspects” who it says came too close.<br><a class=\"go\" href=\"https://www.newarab.com/news/israeli-troops-did-fire-people-gazas-flour-massacre\" target=\"_blank\" rel=\"noopener\">Read it</a></figcaption></figure></div>",
+      "hero": "<div class=\"bites one\"><figure><video controls muted playsinline preload=\"none\" poster=\"/video/flour-massacre-israeli-army-drone-video-cut-people-lying-still.webp\" src=\"/video/flour-massacre-israeli-army-drone-video-cut-people-lying-still.mp4\" style=\"display:block;width:100%;height:auto;aspect-ratio:16 / 9\" aria-label=\"Silent 24-second clip of Israeli army drone video. A crowd around food trucks. Then a cut: another stretch of road, with people lying still. It ends with the BBC’s marked frame.\"></video><figcaption><span class=\"tag no\">The army’s own video. 24 seconds, no sound.</span><b>A crowd. Then a cut. Then people lying still.</b>Why are they lying there? The video doesn’t say.<br><a class=\"go\" href=\"https://video.twimg.com/ext_tw_video/1763174427317927936/pu/vid/avc1/1280x720/nu32UfVIzTVmZOb0.mp4?tag=12\" target=\"_blank\" rel=\"noopener\">▶ The army’s full video</a></figcaption></figure></div><p style=\"margin:0.7rem 0\"><b>Hungry people went to get flour. Soldiers opened fire.</b> Even the army admits that now. What’s left to argue about is how many the bullets killed.</p><div class=\"bites three plain\"><figure><figcaption><span class=\"tag\">They came for flour</span><b>118 dead. Over 700 hurt.</b>The count by Gaza’s health ministry.<br><a class=\"go\" href=\"https://www.nbcnews.com/news/world/gaza-aid-convoy-deaths-al-rashid-israel-idf-hamas-rcna141497\" target=\"_blank\" rel=\"noopener\">Read it</a></figcaption></figure><figure><figcaption><span class=\"tag no\">“It was a stampede”</span><b>142 of 176 had bullet wounds.</b>That’s the wounded at one hospital, Al-Awda. The other 34 were crushed.<br><a class=\"go\" href=\"https://www.lbc.co.uk/article/b4c0abae035a4c7c88971ee521ef0ab6-5HjcfSr_2/\" target=\"_blank\" rel=\"noopener\">Read it</a></figcaption></figure><figure><figcaption><span class=\"tag\">8 days later</span><b>The army: yes, we fired.</b>At “suspects” who it says came too close.<br><a class=\"go\" href=\"https://www.newarab.com/news/israeli-troops-did-fire-people-gazas-flour-massacre\" target=\"_blank\" rel=\"noopener\">Read it</a></figcaption></figure></div>",
       "dossier": [
+        {
+          "id": "the-missing-video",
+          "heading": "Play it again. Watch for the cut.",
+          "html": "<p style=\"margin:0.7rem 0\">The army filmed that night from a drone. What it published is <b>four pieces stuck together</b>, says the BBC. The first two show a crowd around the trucks. The next two show a spot about 500 metres down the road. There, people are lying still (<a href=\"https://www.bbc.co.uk/news/world-middle-east-68445973\" target=\"_blank\" rel=\"noopener\">BBC Verify</a>).</p><div class=\"gallery\"><figure class=\"wide\"><a href=\"/img/bbc-verify-flour-massacre-idf-drone-motionless-people-annotated.webp\"><img src=\"/img/bbc-verify-flour-massacre-idf-drone-motionless-people-annotated.webp\" alt=\"Frame from the Israeli army’s drone video, marked by the BBC. Ten red boxes: motionless people on the ground. Five blue boxes: aid lorries. Two Israeli military vehicles are labelled close by.\" width=\"976\" height=\"602\" loading=\"lazy\"></a><figcaption>Red: people lying still. Blue: food trucks. And two Israeli military vehicles, right there. Graphic: <a href=\"https://www.bbc.co.uk/news/world-middle-east-68445973\" target=\"_blank\" rel=\"noopener\">BBC Verify</a>, using the army’s video.</figcaption></figure></div><p style=\"margin:0.7rem 0\"><b>So what happened before they were lying there?</b> That part is missing. The BBC, CNN and NBC all asked for the full video. CNN was refused. NBC didn’t get it. The BBC’s article doesn’t mention an answer (<a href=\"https://www.bbc.co.uk/news/world-middle-east-68445973\" target=\"_blank\" rel=\"noopener\">BBC</a>, <a href=\"https://www.wral.com/archive/21370571/\" target=\"_blank\" rel=\"noopener\">CNN</a>, <a href=\"https://www.nbcnews.com/news/world/gaza-aid-convoy-deaths-al-rashid-israel-idf-hamas-rcna141497\" target=\"_blank\" rel=\"noopener\">NBC News</a>).</p><p style=\"margin:0.7rem 0\"><b>Our view:</b> if it proves you right, show it.</p><p style=\"margin:0.7rem 0\"><b>What you can’t see:</b> the clip alone doesn’t prove who is dead, or whether a bullet or a truck hit them. For that you need the hospitals and the witnesses, below.</p><p style=\"margin:0.7rem 0\"><b>About our clip:</b> 18 seconds from the army’s video (0:56 to 1:14), at normal speed. The cut is theirs. We added the labels and put the BBC’s frame at the end.</p>"
+        },
         {
           "id": "the-story-kept-changing",
           "heading": "The story kept changing",
-          "html": "<p style=\"margin:0.7rem 0\">One night. Five versions.</p>",
+          "html": "<p style=\"margin:0.7rem 0\">Nine days. Six versions.</p><div class=\"bites one\"><figure><iframe src=\"https://www.youtube-nocookie.com/embed/WfpBw_xrSOk\" title=\"Mark Regev interviewed about the flour massacre\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe><figcaption><span class=\"tag no\">Mark Regev, adviser to Israel’s prime minister</span><b>“Israel was not involved directly in any way.”</b>On CNN, the same day. Christiane Amanpour: but your army just said it opened fire? Him: “different place, different time”.<br><a class=\"go\" href=\"https://www.youtube.com/watch?v=WfpBw_xrSOk\" target=\"_blank\" rel=\"noopener\">▶ On YouTube</a></figcaption></figure></div>",
           "table": {
             "cols": [
-              "Version",
+              "When",
               "What Israel said",
               "Source"
             ],
             "rows": [
               [
-                "1",
-                "<b>It was the crowd.</b> People pushed, fell and were run over by the trucks.",
-                "<a href=\"https://www.aljazeera.com/news/2024/3/1/flour-massacre-how-gaza-food-killings-unfolded-and-israels-story-changed\" target=\"_blank\" rel=\"noopener\">Al Jazeera</a>"
+                "29 February, 1 pm",
+                "<b>It was the crowd.</b> People were hurt “as a result of pushing and trampling”. No word about shooting.",
+                "<a href=\"https://www.bbc.co.uk/news/world-middle-east-68445973\" target=\"_blank\" rel=\"noopener\">BBC</a>"
               ],
               [
-                "2",
-                "<b>We fired, but in the air.</b> “Warning shots”, not at people looking for food.",
-                "<a href=\"https://www.wral.com/archive/21370571/\" target=\"_blank\" rel=\"noopener\">CNN</a>"
+                "Later that day",
+                "<b>OK, we fired. A bit.</b> “A few warning shots.”",
+                "<a href=\"https://www.bbc.co.uk/news/world-middle-east-68445973\" target=\"_blank\" rel=\"noopener\">BBC</a>"
               ],
               [
-                "3",
-                "<b>It wasn’t us at all.</b> “Israel was not involved directly in any way.”",
-                "<a href=\"https://www.youtube.com/watch?v=WfpBw_xrSOk\" target=\"_blank\" rel=\"noopener\">Mark Regev on CNN, same day</a>"
+                "Between 8 and 9 pm",
+                "<b>It wasn’t us at all.</b> The prime minister’s adviser says Israel wasn’t involved. Any gunfire was “Palestinian armed groups”.",
+                "<a href=\"https://www.bbc.co.uk/news/world-middle-east-68445973\" target=\"_blank\" rel=\"noopener\">BBC</a>"
               ],
               [
-                "4",
-                "<b>We fired at people, but only a few died from it.</b> Officials said “no more than 10”.",
-                "<a href=\"https://www.newarab.com/news/israeli-troops-did-fire-people-gazas-flour-massacre\" target=\"_blank\" rel=\"noopener\">The New Arab</a>"
+                "10:35 pm",
+                "<b>We were leaving.</b> The tanks were backing up, “not shooting at the mob”.",
+                "<a href=\"https://www.bbc.co.uk/news/world-middle-east-68445973\" target=\"_blank\" rel=\"noopener\">BBC</a>"
               ],
               [
-                "5",
-                "<b>8 March, the army’s own review:</b> soldiers “did fire at a number of suspects” who “posed a real threat”.",
+                "3 March",
+                "<b>OK, we shot at some people.</b> Soldiers “responded towards several individuals”. But most died in the crush.",
+                "<a href=\"https://www.bbc.co.uk/news/world-middle-east-68445973\" target=\"_blank\" rel=\"noopener\">BBC</a>"
+              ],
+              [
+                "8 March",
+                "<b>The army’s own review:</b> soldiers “did fire at a number of suspects” who came too close and “posed a real threat”.",
                 "<a href=\"https://www.newarab.com/news/israeli-troops-did-fire-people-gazas-flour-massacre\" target=\"_blank\" rel=\"noopener\">The New Arab</a>"
               ]
             ]
@@ -4394,7 +4417,7 @@
         {
           "id": "minute-by-minute",
           "heading": "The clock doesn’t match",
-          "html": "<p style=\"margin:0.7rem 0\">CNN collected videos and stories from 22 witnesses. Phones save the exact time. So CNN compared them with the army’s timeline (<a href=\"https://www.wral.com/archive/21370571/\" target=\"_blank\" rel=\"noopener\">CNN, full text at WRAL</a>).</p>",
+          "html": "<p style=\"margin:0.7rem 0\">CNN did the homework: <b>22 eyewitnesses, dozens of videos</b>, and experts on the sound of gunfire. Phones save the exact time. So CNN put them next to the army’s timeline (<a href=\"https://www.wral.com/archive/21370571/\" target=\"_blank\" rel=\"noopener\">CNN, full text at WRAL</a>).</p>",
           "table": {
             "cols": [
               "Time",
@@ -4438,12 +4461,7 @@
         {
           "id": "bullets-or-stampede",
           "heading": "Bullets or a stampede? Both.",
-          "html": "<ul><li><b>Al-Awda Hospital:</b> 176 wounded. 142 had been shot, 34 hurt in the crush.</li><li><b>Kamal Adwan Hospital:</b> most of the wounded there were shot in the upper body. Many of the dead were shot in the head, neck or chest. The doctor who said this is Hussam Abu Safiya. Israel later locked him up: see <a href=\"/doctors-under-fire/\">Doctors under fire</a>.</li><li><b>Al-Shifa Hospital:</b> a UN team saw “a large number of gunshot wounds”.</li></ul><p style=\"margin:0.7rem 0\">All three: <a href=\"https://www.lbc.co.uk/article/b4c0abae035a4c7c88971ee521ef0ab6-5HjcfSr_2/\" target=\"_blank\" rel=\"noopener\">Associated Press, via LBC</a>.</p><p style=\"margin:0.7rem 0\"><b>Fair is fair.</b> Trucks did kill people. A Palestinian journalist who was there says <i>most</i> of the dead were hit by the trucks, “while trying to escape the Israeli gunfire” (<a href=\"https://www.wral.com/archive/21370571/\" target=\"_blank\" rel=\"noopener\">CNN</a>). So why were people running? He says the chaos only started once soldiers began shooting.</p>"
-        },
-        {
-          "id": "the-missing-video",
-          "heading": "Israel has the video. It cut out the key moment.",
-          "html": "<p style=\"margin:0.7rem 0\">The army filmed that night from a drone. The clip it published shows a crowd around the trucks. Then it jumps. Now there are bodies on the ground. What happened in between is missing. CNN and NBC both asked for the full video. They didn’t get it (<a href=\"https://www.wral.com/archive/21370571/\" target=\"_blank\" rel=\"noopener\">CNN</a>, <a href=\"https://www.nbcnews.com/news/world/gaza-aid-convoy-deaths-al-rashid-israel-idf-hamas-rcna141497\" target=\"_blank\" rel=\"noopener\">NBC News</a>).</p><p style=\"margin:0.7rem 0\"><b>Our view:</b> if it proves you right, show it.</p>"
+          "html": "<ul><li><b>Al-Awda Hospital:</b> 176 wounded. 142 had been shot, 34 hurt in the crush.</li><li><b>Kamal Adwan Hospital:</b> most of the wounded there were shot in the upper body. Many of the dead were shot in the head, neck or chest. The doctor who said this is Hussam Abu Safiya. Israel later locked him up: see <a href=\"/doctors-under-fire/\">Doctors under fire</a>.</li><li><b>Al-Shifa Hospital:</b> a UN team saw “a large number of gunshot wounds”.</li></ul><p style=\"margin:0.7rem 0\">The BBC was given the same Al-Awda numbers (<a href=\"https://www.bbc.co.uk/news/world-middle-east-68445973\" target=\"_blank\" rel=\"noopener\">BBC</a>). All three: <a href=\"https://www.lbc.co.uk/article/b4c0abae035a4c7c88971ee521ef0ab6-5HjcfSr_2/\" target=\"_blank\" rel=\"noopener\">Associated Press, via LBC</a>.</p><p style=\"margin:0.7rem 0\"><b>Fair is fair.</b> Trucks did kill people. A Palestinian journalist who was there says <i>most</i> of the dead were hit by the trucks, “while trying to escape the Israeli gunfire” (<a href=\"https://www.wral.com/archive/21370571/\" target=\"_blank\" rel=\"noopener\">CNN</a>). So why were people running? He says the chaos only started once soldiers began shooting.</p>"
         },
         {
           "id": "not-the-only-time",
