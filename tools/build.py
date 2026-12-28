@@ -367,7 +367,7 @@ def reader_markup(t, published):
         return mm.group(1) + json.dumps(new, ensure_ascii=False, separators=(',', ':')) + mm.group(3)
     return re.sub(r'(<script type="application/ld\+json">)(.*?)(<\/script>)', fix_ld, t, count=1, flags=re.S)
 
-STATIC_DIRS = ('talking-about-war-crimes-is-not-antisemitic', 'antisemitism-weaponized', 'official-government-sources-exercise-extra-caution', 'img', 'video', 'archive')  # hand-written pages and assets, never cleaned up
+STATIC_DIRS = ('talking-about-war-crimes-is-not-antisemitic', 'antisemitism-weaponized', 'official-government-sources-exercise-extra-caution', 'img', 'video', 'archive', 'sde-teiman-riots')  # short link /sde-teiman-riots/ redirects to 09  # hand-written pages and assets, never cleaned up
 
 def main():
     ids = {d['id'] for d in incidents} | {path(d) for d in incidents}
@@ -387,6 +387,16 @@ def main():
                 f'<link rel="canonical" href="{SITE}{target}"><meta name="robots" content="noindex">'
                 f'<meta http-equiv="refresh" content="0; url={target}"><script>location.replace("{target}"+location.hash)</script>'
                 f'<a href="{target}">{e(plain(d["title"]))}</a>\n')
+    # short link for 09 (Sde Teiman riots): /sde-teiman-riots/ redirects to the 09 page
+    d = next(x for x in incidents if x['id'] == 'right-to-rape'); out = ROOT / path(d)
+    old = ROOT / 'sde-teiman-riots'; old.mkdir(exist_ok=True)
+    target = f'/{path(d)}/'
+    # link previews are read from the short URL itself, so copy the page's og:/twitter: tags onto the redirect
+    og = ''.join(re.findall(r'<meta (?:property="og:|name="twitter:)[^>]*>', (out / 'index.html').read_text()))
+    (old / 'index.html').write_text(f'<!doctype html><meta charset="utf-8"><title>War Crimes Safari — moved</title>{og}'
+        f'<link rel="canonical" href="{SITE}{target}"><meta name="robots" content="noindex">'
+        f'<meta http-equiv="refresh" content="0; url={target}"><script>location.replace("{target}"+location.hash)</script>'
+        f'<a href="{target}">{e(plain(d["title"]))}</a>\n')
     for f in ['index.html'] + [f'{x}/index.html' for x in STATIC_PAGES]:  # hand-written pages share the stylesheet
         fp = ROOT / f; t = fp.read_text(); n = re.sub(r'href="/?site\.css(\?v=\w+)?"', f'href="{CSS}"', t)
         if f != 'index.html':
