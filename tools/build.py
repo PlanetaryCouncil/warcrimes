@@ -84,13 +84,13 @@ def labels():
     return out
 LABEL = labels()
 def _order_key(d):
-    sec = ['developing', 'main', 'closers', 'beyond', 'docket', 'hamas', 'propaganda', 'courageous', 'politics', 'hamas-politics', 'outrage', 'weaponized', 'before-oct7', 'framing'].index(d['section'])  # standalone category pages come last in the pager chain
+    sec = ['developing', 'main', 'closers', 'beyond', 'docket', 'hamas', 'propaganda', 'courageous', 'politics', 'hamas-politics', 'outrage', 'weaponized', 'before-oct7', 'framing', 'reports'].index(d['section'])  # standalone category pages come last in the pager chain
     if d['section'] in ('main', 'closers'):  # numbered entries: walk them by their stable number (07, 07B, 08 …), whichever list they sit in
         return (1, LABEL[d['id']], 0)
     return (sec, '', incidents.index(d))
 ORDER = sorted(incidents, key=_order_key)
-SECTION_NAME = {'weaponized': 'Weaponized antisemitism', 'beyond': 'Beyond Gaza', 'framing': 'Framing and coverage', 'developing': 'Developing situation', 'main': 'Incidents', 'closers': 'Closers', 'docket': 'The Docket', 'hamas': 'Hamas', 'propaganda': 'Propaganda desk', 'courageous': 'Courageous reporting', 'politics': 'Israeli Politics', 'hamas-politics': 'Hamas politics', 'outrage': 'Things that cause outrage (or make you think, one way or another)', 'before-oct7': 'History didn\'t start on October 7th'}
-SECTION_ANCHOR = {'weaponized': '#sec-weaponized', 'beyond': '#sec-beyond', 'framing': '#sec-framing', 'developing': '#sec-developing', 'main': '#top', 'closers': '#sec-closers', 'docket': '#sec-docket', 'hamas': '#sec-hamas', 'propaganda': '#sec-propaganda', 'courageous': '#sec-courageous', 'politics': '#sec-israeli-politics', 'hamas-politics': '#sec-hamas-politics', 'outrage': '#sec-outrage', 'before-oct7': '#sec-before-oct7'}
+SECTION_NAME = {'weaponized': 'Weaponized antisemitism', 'beyond': 'Beyond Gaza', 'framing': 'Framing and coverage', 'developing': 'Developing situation', 'main': 'Incidents', 'closers': 'Closers', 'docket': 'The Docket', 'hamas': 'Hamas', 'propaganda': 'Propaganda desk', 'courageous': 'Courageous reporting', 'politics': 'Israeli Politics', 'hamas-politics': 'Hamas politics', 'outrage': 'Things that cause outrage (or make you think, one way or another)', 'before-oct7': 'History didn\'t start on October 7th', 'reports': 'The Reports'}
+SECTION_ANCHOR = {'weaponized': '#sec-weaponized', 'beyond': '#sec-beyond', 'framing': '#sec-framing', 'developing': '#sec-developing', 'main': '#top', 'closers': '#sec-closers', 'docket': '#sec-docket', 'hamas': '#sec-hamas', 'propaganda': '#sec-propaganda', 'courageous': '#sec-courageous', 'politics': '#sec-israeli-politics', 'hamas-politics': '#sec-hamas-politics', 'outrage': '#sec-outrage', 'before-oct7': '#sec-before-oct7', 'reports': '#sec-reports'}
 
 def plain(s): return re.sub(r'<[^>]+>', '', s)
 def first_sentence(s):
@@ -301,6 +301,7 @@ def page(d, prev, nxt):
   <a href="/#sec-hamas">Hamas</a>
   <a href="/#sec-propaganda">Propaganda</a>
   <a href="/#sec-courageous">Courageous</a>
+  <a href="/#sec-reports">The Reports</a>
   <a href="/#sec-israeli-politics">Israeli Politics</a>
   <a href="/#sec-hamas-politics">Hamas politics</a>
   <a href="/#sec-outrage">Outrage</a>
