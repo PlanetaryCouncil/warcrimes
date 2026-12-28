@@ -1,5 +1,9 @@
 {
  "essential": [
+  "wck-strike",
+  "al-nasr-babies",
+  "flour-massacre",
+  "doha-strike",
   "hind-rajab",
   "nasser-double-tap",
   "dogs-torture",
@@ -59,8 +63,9 @@
    "image": "/img/sde-teiman-channel-12-leaked-cctv-riot-shields-blocking-camera.webp"
   },
   "wck-strike": {
-   "short": "Seven aid workers, three strikes",
-   "line": "Three successive Israeli drone strikes killed seven World Central Kitchen aid workers in a clearly marked convoy on a route the charity had coordinated with the army."
+   "short": "The logo was on the roof. So is the hole",
+   "line": "Three cars, three missiles, seven World Central Kitchen aid workers killed. The army had agreed their route. In August 2026 Israel said there would be no criminal investigation.",
+   "image": "/img/world-central-kitchen-car-roof-logo-missile-hole-deir-al-balah-april-2024.webp"
   },
   "children-sniped": {
    "short": "Children shot in the head",
@@ -85,8 +90,8 @@
    "line": "TRT cameraman Sami Shehada lost his right leg in an Israeli strike in Nuseirat; he says the crew wore press-marked flak jackets beside a marked press vehicle, and CPJ called for an investigation."
   },
   "anas-al-sharif": {
-   "short": "Anas al-Sharif and the press tent",
-   "line": "An Israeli strike on the journalists' tent outside al-Shifa Hospital killed Al Jazeera's Anas al-Sharif and four colleagues; by CPJ's count, at least 192 journalists had been killed by Israel by that day."
+   "short": "Anas al-Sharif, “the voice of Gaza”",
+   "line": "Israel threatened him, called him Hamas, then killed him in a press tent with five other journalists. CPJ calls it murder, and says Israel’s evidence isn’t credible."
   },
   "terrorist-label": {
    "short": "The expanding “terrorist” label",
@@ -324,6 +329,10 @@
    "short": "The Reports: “Welcome to Hell”, PCHR’s Annual Report 2025, and the major human-rights reports",
    "line": "B’Tselem’s August 2024 report “Welcome to Hell”, based on testimonies from 55 released Palestinian detainees, and PCHR’s Annual Report 2025, with the figures on the “Welcome to Hell” graphic checked against PHRI, HaMoked, Reuters and AP. Plus the main UN, Israeli, Palestinian and international reports, and Israel’s responses.",
    "image": "/img/reports-welcome-to-hell-card-single-centred.webp"
+  },
+  "journalists-killed": {
+   "short": "They showed us the war. Then they were killed",
+   "line": "Nine journalists to remember, from Shireen Abu Akleh to Anas al-Sharif. What happened, what Israel said, and which word is right: killed, murdered or assassinated?"
   }
  },
  "israel": {
