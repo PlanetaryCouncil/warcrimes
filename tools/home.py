@@ -12,7 +12,7 @@ home = json.loads((ROOT / 'tools/home.json').read_text())
 CARDS = home['cards']
 path = lambda d: d.get('slug') or d['id']
 sec = lambda s: [d for d in incidents if d['section'] == s]
-ESSENTIAL = home['essential'] + home['films']  # the ten at the very top, in this order; they leave their own section's grid
+ESSENTIAL = home['essential'] + home['films']  # the essentials at the very top, in this order; they leave their own section's grid
 rest_of = lambda s: [d for d in sec(s) if d['id'] not in ESSENTIAL]
 
 # labels exactly as the incident pages show them (tools/build.py): stable numbers, 07B-style focus entries, L/D/H/P
@@ -78,8 +78,8 @@ MAIN = f'''<header id="top" class="home-head">
   <p class="curation-note">No one can take in thousands of bloody, mutilated bodies and massacres. That is why we highlight the most researched, best-documented and most unambiguous war crimes here; for the full raw record, see <a href="https://archivegenocide.com/" target="_blank" rel="noopener">Archive Genocide ↗</a>.</p>
 </header>
 <div class="section" id="essential">
-  <h2>Start here: 10 essential pieces of evidence</h2>
-  <p class="sub">Short on time? See these ten first. Seven stories, then three films.</p>
+  <h2>Start here: 14 essential pieces of evidence</h2>
+  <p class="sub">Short on time? See these first. Eleven stories, then three films.</p>
 </div>
 {ranked(home['essential'], 1)}
 <div class="section" id="three-films">
@@ -89,7 +89,7 @@ MAIN = f'''<header id="top" class="home-head">
 {ranked(home['films'], len(home['essential']) + 1)}
 <div class="section" id="top20">
   <h2>Already researched: the rest of the Top 20</h2>
-  <p class="sub">Each with its original number, which never changes. Missing a number? It’s in the ten above.</p>
+  <p class="sub">Each with its original number, which never changes. Missing a number? It’s in the essentials above.</p>
 </div>
 <span id="sec-incidents"></span>
 {grid(first20)}
@@ -100,7 +100,7 @@ MAIN = f'''<header id="top" class="home-head">
 {grid(sec('developing'))}
 <div class="section" id="sec-beyond">
   <h2>Beyond Gaza</h2>
-  <p class="sub">An apology first: we started with Gaza and stayed there. While Israel was striking Lebanon, we were not documenting it. There is always a new war crime around the corner, so this section covers alleged war crimes elsewhere, and we may go back for ones we missed. Already on file: <a href="#nepali-peacekeepers">BG1, four Nepali peacekeepers</a> (in the ten above), and <a href="/doha-strike/">18, the strike on Doha, Qatar</a>.</p>
+  <p class="sub">An apology first: we started with Gaza and stayed there. While Israel was striking Lebanon, we were not documenting it. There is always a new war crime around the corner, so this section covers alleged war crimes elsewhere, and we may go back for ones we missed. Already on file: <a href="#nepali-peacekeepers">BG1, four Nepali peacekeepers</a> (in the essentials above), and <a href="/doha-strike/">18, the strike on Doha, Qatar</a>.</p>
 </div>
 {grid(rest_of('beyond')) if rest_of('beyond') else ''}
 <div class="section" id="sec-closers">
