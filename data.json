@@ -2579,7 +2579,7 @@
           "headline": "Gaza baby tortured by Israel traumatised, mother tells New Arab"
         },
         {
-          "url": "https://www.aol.com/articles/israel-denies-torturing-toddler-215741092.html",
+          "url": "https://web.archive.org/web/20260328005218/https://www.aol.com/articles/israel-denies-torturing-toddler-215741092.html",
           "source": "The Telegraph (syndicated via AOL)",
           "headline": "Israel denies torturing toddler"
         },
@@ -2743,7 +2743,7 @@
           "published": "2024-07-05"
         },
         {
-          "url": "https://abcnews.go.com/International/wireStory/latest-israeli-delegation-arrives-cairo-gaza-cease-fire-112056318",
+          "url": "https://web.archive.org/web/20240726003858/https://abcnews.go.com/International/wireStory/latest-israeli-delegation-arrives-cairo-gaza-cease-fire-112056318",
           "source": "ABC News",
           "headline": "The Latest | Israeli politician's visit to a Jerusalem holy site threatens Gaza cease-fire talks",
           "published": "2024-07-18"
@@ -4420,7 +4420,8 @@
           "html": "<ul class=\"why\"><li><b>Armed men were on the aid truck that night.</b> The army showed reporters drone footage of one of them (<a href=\"https://www.bbc.com/news/world-middle-east-68714128\" target=\"_blank\" rel=\"noopener\">BBC</a>).</li><li><b>Australia’s own adviser,</b> a former head of its armed forces, found the army’s first response “timely, appropriate and, with some exceptions, sufficient” (<a href=\"https://www.dfat.gov.au/sites/default/files/special-advisers-public-report-israels-response-wck-strikes-august-2024.pdf\" target=\"_blank\" rel=\"noopener\">the report</a>).</li><li><b>WCK let some staff go in December 2024</b> after Israel accused them of Hamas links (<a href=\"https://www.abc.net.au/news/2026-08-27/idf-colonel-in-gaza-wcf-convoy-strike-defends-decision/107071348\" target=\"_blank\" rel=\"noopener\">ABC News</a>). The commander says he didn’t know about that on the night.</li></ul><p style=\"margin:0.7rem 0\">None of that explains missile two. Or missile three.</p>"
         }
       ],
-      "share": "/img/world-central-kitchen-car-roof-logo-missile-hole-deir-al-balah-april-2024.webp"
+      "share": "/img/world-central-kitchen-car-roof-logo-missile-hole-deir-al-balah-april-2024.webp",
+      "wikipedia": "https://en.wikipedia.org/wiki/World_Central_Kitchen_aid_convoy_attack"
     },
     {
       "id": "children-sniped",
@@ -5141,7 +5142,7 @@
           "published": "2023-11-07"
         },
         {
-          "url": "https://edition.cnn.com/middleeast/live-news/israel-hamas-war-gaza-news-11-05-23/h_f35c4d691c31d46084555613ad16253f",
+          "url": "https://web.archive.org/web/20231110024247/https://edition.cnn.com/middleeast/live-news/israel-hamas-war-gaza-news-11-05-23/h_f35c4d691c31d46084555613ad16253f",
           "source": "CNN",
           "headline": "November 5, 2023 Israel-Hamas war news | CNN",
           "published": "2023-11-05"
@@ -5218,6 +5219,12 @@
           "headline": "Israeli president visits soldiers near Gaza",
           "published": "2023-12-26",
           "stance": "pro-palestinian"
+        },
+        {
+          "url": "https://www.un.org/unispal/en/document/commission-of-inquiry-report-genocide-in-gaza-a-hrc-60-crp-3",
+          "source": "UN Commission of Inquiry",
+          "headline": "Commission of Inquiry: Israeli authorities and Israeli security forces have committed and are continuing to commit genocide against the Palestinians in the Gaza Strip (A/HRC/60/CRP.3)",
+          "published": "2025-09-16"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/List_of_statements_by_Israeli_officials_cited_as_genocidal",
