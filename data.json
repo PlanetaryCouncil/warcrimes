@@ -8359,7 +8359,7 @@
       "section": "docket",
       "title": "Benjamin Netanyahu — Prime Minister of Israel",
       "date": "ICC arrest warrant: 21 Nov 2024; \"Amalek\" statement: 28 Oct 2023; ICJ hearings citing it: 11 Jan 2024",
-      "summary": "ICC Pre-Trial Chamber I found \"reasonable grounds to believe\" that Netanyahu bears criminal responsibility as a co-perpetrator for the war crime of starvation as a method of warfare and the crimes against humanity of murder, persecution, and other inhumane acts in Gaza (covering conduct from at least 8 October 2023 to at least 20 May 2024), and his 28 October 2023 exhortation to troops to \"remember what Amalek has done to you\" is cited in South Africa's ICJ genocide application as evidence of genocidal intent. The ICC issued an arrest warrant for him on 21 November 2024 — obligating all 125 states parties to arrest him on their territory — while the ICJ genocide case in which his statements are cited remains pending.",
+      "summary": "ICC Pre-Trial Chamber I found \"reasonable grounds to believe\" that Netanyahu bears criminal responsibility as a co-perpetrator for the war crime of starvation as a method of warfare and the crimes against humanity of murder, persecution, and other inhumane acts in Gaza (covering conduct from at least 8 October 2023 to at least 20 May 2024), and his 28 October 2023 exhortation to troops to \"remember what Amalek has done to you\" is cited in South Africa's ICJ genocide application as evidence of genocidal intent. The ICC issued an arrest warrant for him on 21 November 2024 — obligating all 125 states parties to arrest him on their territory — while the ICJ genocide case in which his statements are cited remains pending. On 16 September 2025, the UN Independent International Commission of Inquiry (A/HRC/60/CRP.3) concluded that Netanyahu, President Isaac Herzog, and former Defence Minister Yoav Gallant incited the commission of genocide in Gaza; Israel categorically rejected the report.",
       "links": [
         {
           "url": "https://www.icc-cpi.int/news/situation-state-palestine-icc-pre-trial-chamber-i-rejects-state-israels-challenges",
@@ -8451,10 +8451,16 @@
           "published": "2024-11-21"
         },
         {
-          "url": "https://abcnews.go.com/International/wireStory/france-work-closely-netanyahu-despite-international-arrest-warrant-116267533",
+          "url": "https://web.archive.org/web/20241129023757/https://abcnews.go.com/International/wireStory/france-work-closely-netanyahu-despite-international-arrest-warrant-116267533",
           "source": "ABC News",
           "headline": "France says it will work closely with Netanyahu despite international arrest warrant",
           "published": "2024-11-27"
+        },
+        {
+          "url": "https://www.un.org/unispal/en/document/commission-of-inquiry-report-genocide-in-gaza-a-hrc-60-crp-3",
+          "source": "UN Commission of Inquiry",
+          "headline": "Commission of Inquiry: Israeli authorities and Israeli security forces have committed and are continuing to commit genocide against the Palestinians in the Gaza Strip (A/HRC/60/CRP.3)",
+          "published": "2025-09-16"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
@@ -8582,6 +8588,12 @@
           "source": "The Independent",
           "headline": "What is the International Criminal Court and what does Netanyahu arrest warrant mean?",
           "published": "2024-11-23"
+        },
+        {
+          "url": "https://www.un.org/unispal/en/document/commission-of-inquiry-report-genocide-in-gaza-a-hrc-60-crp-3",
+          "source": "UN Commission of Inquiry",
+          "headline": "Commission of Inquiry: Israeli authorities and Israeli security forces have committed and are continuing to commit genocide against the Palestinians in the Gaza Strip (A/HRC/60/CRP.3)",
+          "published": "2025-09-16"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/Yoav_Gallant",
@@ -8682,7 +8694,7 @@
           "published": "2025-06-10"
         },
         {
-          "url": "https://abcnews.go.com/International/wireStory/uk-canada-australia-new-zealand-norway-sanction-2-122689718",
+          "url": "https://web.archive.org/web/20250617054058/https://abcnews.go.com/International/wireStory/uk-canada-australia-new-zealand-norway-sanction-2-122689718",
           "source": "ABC News",
           "headline": "UK, Canada, Australia, New Zealand and Norway sanction 2 far-right Israeli Cabinet ministers",
           "published": "2025-06-10"
@@ -8797,7 +8809,7 @@
           "published": "2025-06-10"
         },
         {
-          "url": "https://abcnews.go.com/International/wireStory/uk-canada-australia-new-zealand-norway-sanction-2-122689718",
+          "url": "https://web.archive.org/web/20250617054058/https://abcnews.go.com/International/wireStory/uk-canada-australia-new-zealand-norway-sanction-2-122689718",
           "source": "ABC News",
           "headline": "UK, Canada, Australia, New Zealand and Norway sanction 2 far-right Israeli Cabinet ministers",
           "published": "2025-06-10"
@@ -9109,6 +9121,12 @@
           "source": "CNN",
           "headline": "January 12, 2024 Israel-Hamas war | CNN",
           "published": "2024-01-12"
+        },
+        {
+          "url": "https://www.un.org/unispal/en/document/commission-of-inquiry-report-genocide-in-gaza-a-hrc-60-crp-3",
+          "source": "UN Commission of Inquiry",
+          "headline": "Commission of Inquiry: Israeli authorities and Israeli security forces have committed and are continuing to commit genocide against the Palestinians in the Gaza Strip (A/HRC/60/CRP.3)",
+          "published": "2025-09-16"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/Isaac_Herzog",
@@ -9530,7 +9548,7 @@
           "published": "2023-10-07"
         },
         {
-          "url": "https://edition.cnn.com/middleeast/live-news/israel-hamas-war-gaza-10-11-23/h_da642257df354fdb9c5c12a4a62ae50e",
+          "url": "https://web.archive.org/web/20231018004417/https://edition.cnn.com/middleeast/live-news/israel-hamas-war-gaza-10-11-23/h_da642257df354fdb9c5c12a4a62ae50e",
           "source": "CNN",
           "headline": "October 11, 2023 - Israel-Hamas war news | CNN",
           "published": "2023-10-11"
@@ -9565,6 +9583,18 @@
           "source": "Sydney Morning Herald",
           "headline": "Hamas-Israel conflict LIVE updates: Gaza ground invasion imminent as Biden warns Iran over possible involvement; Dutton accuses Labor of antisemitism following PM’s speech",
           "published": "2023-10-15"
+        },
+        {
+          "url": "https://www.icc-cpi.int/defendant/deif",
+          "source": "International Criminal Court",
+          "headline": "Case Information: Mohammed Diab Ibrahim Al-Masri (Deif) — arrest warrant issued 21 November 2024",
+          "published": "2024-11-21"
+        },
+        {
+          "url": "https://www.icc-cpi.int/court-record/icc-01/18-417",
+          "source": "International Criminal Court",
+          "headline": "Decision terminating proceedings against Mr Mohammed Diab Ibrahim Al-Masri (Deif) (ICC-01/18-417)",
+          "published": "2025-02-26"
         }
       ],
       "wikipedia": "https://en.wikipedia.org/wiki/October_7_attacks",
@@ -9615,7 +9645,7 @@
           "published": "2021-11-19"
         },
         {
-          "url": "https://abcnews.go.com/International/wireStory/uk-make-hamas-banned-terrorist-organization-81274454",
+          "url": "https://web.archive.org/web/20211125201616/https://abcnews.go.com/International/wireStory/uk-make-hamas-banned-terrorist-organization-81274454",
           "source": "ABC News",
           "headline": "UK says it will make Hamas a banned terrorist organization",
           "published": "2021-11-19"
@@ -14541,7 +14571,7 @@
         {
           "id": "rules",
           "heading": "The rules: State Archives guidelines and the Archives Law",
-          "html": "\n<p>The State Archives' <i>Guidelines for managing and depositing archival material in ministers' offices</i> (procedure 03-001, published June 2021) say: <span class=\"st\">verified</span> <a href=\"https://www.archives.gov.il/media/tzlbgyjk/%D7%94%D7%A4%D7%A7%D7%93%D7%95%D7%AA-%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA-%D7%9C%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%95%D7%94%D7%A4%D7%A7%D7%93%D7%AA-%D7%97%D7%95%D7%9E%D7%A8-%D7%90%D7%A8%D7%9B%D7%99%D7%95%D7%A0%D7%99-%D7%91%D7%9C%D7%A9%D7%9B%D7%95%D7%AA-%D7%A9%D7%A8%D7%99%D7%9D.pdf\" target=\"_blank\" rel=\"noopener\">State Archives PDF</a></p>\n<div class=\"tw\"><table class=\"facts\"><thead><tr><th>Section</th><th>What it says (our translation)</th></tr></thead><tbody>\n<tr><td>1.1</td><td>Documents and other information in any format, including computer files and emails, created by a minister, advisers or office staff, or received in the office, and connected directly or indirectly to the minister's actions as minister, belong to the state.</td></tr>\n<tr><td>1.2–1.3</td><td>The same applies to professional documents taken home or elsewhere and not returned. Professional material stays in the office, and material held elsewhere must be returned to it.</td></tr>\n<tr><td>1.5</td><td>Material about the minister's personal and party activity is private, belongs to the minister, and need not be deposited in the State Archives.</td></tr>\n<tr><td>7.3.8</td><td>Paper material may not be destroyed, and digital archival material may not be deleted, without the State Archives' approval.</td></tr>\n<tr><td>7.4.2</td><td>Incoming and outgoing email containing information about decisions taken in the office is to be filed like any professional document.</td></tr>\n<tr><td>7.5.1</td><td>As a rule, paper documents that were scanned are not to be shredded.</td></tr>\n<tr><td>7.5.3</td><td>Scanned paper is kept in a parallel paper file and deposited in the State Archives at the end of the term.</td></tr>\n<tr><td>7.6.1–7.6.2</td><td>At the end of a minister's term, professional material held outside the office is returned, and professional subject folders are deposited in the State Archives.</td></tr>\n<tr><td>7.6.3</td><td>Personal folders may be deleted or kept for personal use as their creators wish, after approval by the State Archivist.</td></tr>\n</tbody></table></div>\n<p>Two qualifications. First, these guidelines are written for ministers' offices; we have not found a separate published procedure for the Prime Minister's own office, though the Times of Israel reported in December 2026 that under civil service regulations documents must be retained at the PMO for archiving, “including personal papers and copies”. Second, private and party material follows separate rules (1.5), so it is not accurate to say that every personal paper must be archived; personal folders may be deleted, but only with the State Archivist's approval (7.6.3). Digital archiving of originals does not by itself authorise shredding scanned paper (7.5.1, 7.5.3), which bears on Likud's 2021 argument about copies.</p>\n<p><b>Archives Law, 1955, section 12.</b> Archival material in a state institution may be destroyed only in accordance with the regulations (12(a)). Section 12(c) says the section “shall not apply to archival material whose destruction is urgently required for reasons of state security”. <span class=\"st\">verified</span> <a href=\"https://normot.co.il/u/u-b59-043-s12\" target=\"_blank\" rel=\"noopener\">Archives Law s.12</a>, <a href=\"https://www.nevo.co.il/law_html/law00/74404.htm\" target=\"_blank\" rel=\"noopener\">full law text (Nevo)</a>. We found no report that this exception was invoked in 2021 or 2026.</p>"
+          "html": "\n<p>The State Archives' <i>Guidelines for managing and depositing archival material in ministers' offices</i> (procedure 03-001, published June 2021) say: <span class=\"st\">verified</span> <a href=\"https://www.archives.gov.il/media/tzlbgyjk/%D7%94%D7%A4%D7%A7%D7%93%D7%95%D7%AA-%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA-%D7%9C%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%95%D7%94%D7%A4%D7%A7%D7%93%D7%AA-%D7%97%D7%95%D7%9E%D7%A8-%D7%90%D7%A8%D7%9B%D7%99%D7%95%D7%A0%D7%99-%D7%91%D7%9C%D7%A9%D7%9B%D7%95%D7%AA-%D7%A9%D7%A8%D7%99%D7%9D.pdf\" target=\"_blank\" rel=\"noopener\">State Archives PDF</a></p>\n<div class=\"tw\"><table class=\"facts\"><thead><tr><th>Section</th><th>What it says (our translation)</th></tr></thead><tbody>\n<tr><td>1.1</td><td>Documents and other information in any format, including computer files and emails, created by a minister, advisers or office staff, or received in the office, and connected directly or indirectly to the minister's actions as minister, belong to the state.</td></tr>\n<tr><td>1.2–1.3</td><td>The same applies to professional documents taken home or elsewhere and not returned. Professional material stays in the office, and material held elsewhere must be returned to it.</td></tr>\n<tr><td>1.5</td><td>Material about the minister's personal and party activity is private, belongs to the minister, and need not be deposited in the State Archives.</td></tr>\n<tr><td>7.3.8</td><td>Paper material may not be destroyed, and digital archival material may not be deleted, without the State Archives' approval.</td></tr>\n<tr><td>7.4.2</td><td>Incoming and outgoing email containing information about decisions taken in the office is to be filed like any professional document.</td></tr>\n<tr><td>7.5.1</td><td>As a rule, paper documents that were scanned are not to be shredded.</td></tr>\n<tr><td>7.5.3</td><td>Scanned paper is kept in a parallel paper file and deposited in the State Archives at the end of the term.</td></tr>\n<tr><td>7.6.1–7.6.2</td><td>At the end of a minister's term, professional material held outside the office is returned, and professional subject folders are deposited in the State Archives.</td></tr>\n<tr><td>7.6.3</td><td>Personal folders may be deleted or kept for personal use as their creators wish, after approval by the State Archivist.</td></tr>\n</tbody></table></div>\n<p>Two qualifications. First, these guidelines are written for ministers' offices; we have not found a separate published procedure for the Prime Minister's own office, though the Times of Israel reported in December 2026 that under civil service regulations documents must be retained at the PMO for archiving, “including personal papers and copies”. Second, private and party material follows separate rules (1.5), so it is not accurate to say that every personal paper must be archived; personal folders may be deleted, but only with the State Archivist's approval (7.6.3). Digital archiving of originals does not by itself authorise shredding scanned paper (7.5.1, 7.5.3), which bears on Likud's 2021 argument about copies.</p>\n<p><b>Archives Law, 1955, section 12.</b> Archival material in a state institution may be destroyed only in accordance with the regulations (12(a)). Section 12(c) says the section “shall not apply to archival material whose destruction is urgently required for reasons of state security”. <span class=\"st\">verified</span> <a href=\"https://normot.co.il/u/u-b59-043-s12\" target=\"_blank\" rel=\"noopener\">Archives Law s.12</a>, <a href=\"https://web.archive.org/web/20260717203649/https://www.nevo.co.il/law_html/law00/74404.htm\" target=\"_blank\" rel=\"noopener\">full law text (Nevo)</a>. We found no report that this exception was invoked in 2021 or 2026.</p>"
         },
         {
           "id": "baseline",
