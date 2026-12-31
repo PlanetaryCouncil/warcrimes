@@ -11102,7 +11102,7 @@
           "published": "2000-10-06"
         },
         {
-          "url": "http://archive.totallyjewish.com/news/honestreporting-launches-uk-site/",
+          "url": "https://web.archive.org/web/20160601060922/http://archive.totallyjewish.com/news/honestreporting-launches-uk-site/",
           "source": "Jewish News (UK)",
           "headline": "HonestReporting Launches UK Site",
           "headline_via": "wikipedia"
@@ -11795,7 +11795,7 @@
               [
                 "15 Jul 2026",
                 "First informational materials filed with the Justice Department; 64 filed by 29 Sep",
-                "<a href=\"https://efile.fara.gov/ords/fara/f?p=1381:200::::200:P200_REG_NUMBER:7732\" target=\"_blank\" rel=\"noopener\">FARA register</a> <span class=\"st\">verified</span>"
+                "<a href=\"https://efile.fara.gov/ords/fara/f?p=API:REGISTRANTDOCS-F_HTML:::::F_HTML_REG_NUM,F_HTML_CC,F_HTML_DOC_TYPE:7732,,\" target=\"_blank\" rel=\"noopener\">FARA register</a> <span class=\"st\">verified</span>"
               ],
               [
                 "20 Jul 2026",
@@ -11844,7 +11844,7 @@
           "stance": "israeli-gov"
         },
         {
-          "url": "https://efile.fara.gov/ords/fara/f?p=1381:200::::200:P200_REG_NUMBER:7732",
+          "url": "https://efile.fara.gov/ords/fara/f?p=API:REGISTRANTDOCS-F_HTML:::::F_HTML_REG_NUM,F_HTML_CC,F_HTML_DOC_TYPE:7732,,",
           "source": "US Department of Justice — FARA register",
           "headline": "Registration 7732: Piro, Inc. — foreign principal Havas Media Germany GmbH on behalf of the Israel Government Advertising Agency (LaPam)"
         },
@@ -12048,7 +12048,7 @@
               [
                 "11 Oct 2023",
                 "Four days after October 7, the same kind of footage resurfaces with a new twist: The Daily Telegraph reports the EU funded water pipelines “that terrorists turned into rockets”; the claim spreads as “EU-funded water pipes”. The EU says it funds Hamas neither “directly or indirectly”",
-                "<a href=\"https://www.pressreader.com/uk/the-daily-telegraph/20231011/282359749364238\" target=\"_blank\" rel=\"noopener\">The Telegraph, via PressReader</a> <span class=\"st\">reported</span>"
+                "<a href=\"https://web.archive.org/web/20250731054424/https://www.pressreader.com/uk/the-daily-telegraph/20231011/282359749364238\" target=\"_blank\" rel=\"noopener\">The Telegraph, via PressReader</a> <span class=\"st\">reported</span>"
               ],
               [
                 "10 Nov 2023",
@@ -12147,7 +12147,7 @@
           "headline": "Board of Peace warns Gaza winter aid ‘insufficient’ despite 8,200 truck deliveries"
         },
         {
-          "url": "https://www.pressreader.com/uk/the-daily-telegraph/20231011/282359749364238",
+          "url": "https://web.archive.org/web/20250731054424/https://www.pressreader.com/uk/the-daily-telegraph/20231011/282359749364238",
           "source": "The Daily Telegraph (print edition, via PressReader)",
           "headline": "EU funded water pipelines that terrorists turned into rockets",
           "published": "2023-10-11"
@@ -12206,7 +12206,7 @@
         {
           "id": "wikipedia-campaign",
           "heading": "The 2008 Wikipedia campaign",
-          "html": "<p>In 2008 CAMERA organised a campaign, later reported by <a href=\"https://www.theguardian.com/world/2010/aug/18/wikipedia-editing-zionist-groups\" target=\"_blank\" rel=\"noopener\">the Guardian</a>, <a href=\"https://harpers.org/archive/2008/07/0082086/\" target=\"_blank\" rel=\"noopener\">Harper's Magazine</a> (“Candid camera,” July 2008), <a href=\"https://prospect.org/article/mideast-editing-wars\" target=\"_blank\" rel=\"noopener\">Gershom Gorenberg in The American Prospect</a> and <a href=\"https://www.telegraph.co.uk/news/1934857/Israeli-battles-rage-on-Wikipedia.html\" target=\"_blank\" rel=\"noopener\">The Daily Telegraph</a>, to alter Wikipedia articles on the Israeli–Palestinian conflict. Wikipedia's article on CAMERA, citing those reports, says the campaign suggested that pro-Israel editors should pretend to be interested in other topics until elected as administrators, and then misuse those powers to suppress pro-Palestinian editors. Five editors involved were sanctioned by Wikipedia administrators, who wrote that the encyclopaedia's open nature “is fundamentally incompatible with the creation of a private group to surreptitiously coordinate editing.” Gorenberg wrote that the affair was “a reminder — not the first — that CAMERA is ready to exempt itself from the demands for accuracy that it aims at the media.”</p>"
+          "html": "<p>In 2008 CAMERA organised a campaign, later reported by <a href=\"https://www.theguardian.com/world/2010/aug/18/wikipedia-editing-zionist-groups\" target=\"_blank\" rel=\"noopener\">the Guardian</a>, <a href=\"https://web.archive.org/web/20250815221728/https://harpers.org/archive/2008/07/0082086/\" target=\"_blank\" rel=\"noopener\">Harper's Magazine</a> (“Candid camera,” July 2008), <a href=\"https://prospect.org/article/mideast-editing-wars\" target=\"_blank\" rel=\"noopener\">Gershom Gorenberg in The American Prospect</a> and <a href=\"https://www.telegraph.co.uk/news/1934857/Israeli-battles-rage-on-Wikipedia.html\" target=\"_blank\" rel=\"noopener\">The Daily Telegraph</a>, to alter Wikipedia articles on the Israeli–Palestinian conflict. Wikipedia's article on CAMERA, citing those reports, says the campaign suggested that pro-Israel editors should pretend to be interested in other topics until elected as administrators, and then misuse those powers to suppress pro-Palestinian editors. Five editors involved were sanctioned by Wikipedia administrators, who wrote that the encyclopaedia's open nature “is fundamentally incompatible with the creation of a private group to surreptitiously coordinate editing.” Gorenberg wrote that the affair was “a reminder — not the first — that CAMERA is ready to exempt itself from the demands for accuracy that it aims at the media.”</p>"
         }
       ],
       "links": [
@@ -12283,7 +12283,7 @@
           "published": "2010-08-18"
         },
         {
-          "url": "https://harpers.org/archive/2008/07/0082086/",
+          "url": "https://web.archive.org/web/20250815221728/https://harpers.org/archive/2008/07/0082086/",
           "source": "Harper's Magazine",
           "headline": "Candid camera",
           "published": "2008-07-01"
@@ -16420,7 +16420,7 @@
         {
           "id": "ex-5",
           "heading": "5. Human shields: “It’s Hamas who does that!”",
-          "html": "<dl class=\"flip\"><dt>Accused of</dt><dd>Israeli soldiers used Palestinians as human shields.</dd><dt>The comeback</dt><dd>It’s banned, and we’re looking into it. In the wider argument: Hamas does it.</dd><dt>Never answered</dt><dd>If it’s banned, why do soldiers say it was routine?</dd></dl><details class=\"dgrp\"><summary>Real quotes and sources</summary><p style=\"margin:0.7rem 0\"><b>The accusation.</b> Israeli soldiers and Palestinian former detainees told the Associated Press that troops <a href=\"https://www.mprnews.org/story/2025/05/24/israeli-use-of-human-shields-in-gaza-was-systematic-soldiers-and-former-detainees-tell-the-ap\" target=\"_blank\" rel=\"noopener\">systematically forced Palestinians to act as human shields</a>. See <a href=\"/human-shields/\">the mosquito procedure</a>.</p><p style=\"margin:0.7rem 0\"><b>The reply.</b> The army said it strictly prohibits the practice and was investigating several cases. AP noted that Israel has long accused Hamas of the same thing, and blames it for the civilian death toll.</p><p style=\"margin:0.7rem 0\"><b>What to notice.</b> This is a partial fit. The army’s statement was a denial, not an attack. The reversal is in the wider argument, where “Hamas uses human shields” is the standard answer to civilian deaths. Hamas does fight from among civilians. Our page on <a href=\"/henry-jackson-society-hamas-human-shield-report-israeli-army-sources-funding/\">the Henry Jackson Society report</a> shows how that case is built. Both accusations can be true.</p></details>"
+          "html": "<dl class=\"flip\"><dt>Accused of</dt><dd>Israeli soldiers used Palestinians as human shields.</dd><dt>The comeback</dt><dd>It’s banned, and we’re looking into it. In the wider argument: Hamas does it.</dd><dt>Never answered</dt><dd>If it’s banned, why do soldiers say it was routine?</dd></dl><details class=\"dgrp\"><summary>Real quotes and sources</summary><p style=\"margin:0.7rem 0\"><b>The accusation.</b> Israeli soldiers and Palestinian former detainees told the Associated Press that troops <a href=\"https://www.mprnews.org/story/2025/05/24/israeli-use-of-human-shields-in-gaza-was-systematic-soldiers-and-former-detainees-tell-the-ap\" target=\"_blank\" rel=\"noopener\">systematically forced Palestinians to act as human shields</a>. See <a href=\"/human-shields/\">the mosquito procedure</a>.</p><p style=\"margin:0.7rem 0\"><b>The reply.</b> The army said it strictly prohibits the practice and was investigating several cases. AP noted that Israel has long accused Hamas of the same thing, and blames it for the civilian death toll.</p><p style=\"margin:0.7rem 0\"><b>What to notice.</b> This is a partial fit. The army’s statement was a denial, not an attack. The reversal is in the wider argument, where “Hamas uses human shields” is the standard answer to civilian deaths. Hamas does fight from among civilians. Our page on the <a href=\"/henry-jackson-society-hamas-human-shield-report-israeli-army-sources-funding/\">Henry Jackson Society (a pro-Israel organisation tied to Hasbara advocacy) human-shields report</a> shows how that case is built. Both accusations can be true.</p></details>"
         },
         {
           "id": "ex-6",
