@@ -4305,6 +4305,36 @@
           "url": "https://en.wikipedia.org/wiki/World_Central_Kitchen_aid_convoy_attack",
           "source": "Wikipedia",
           "headline": "World Central Kitchen aid convoy attack"
+        },
+        {
+          "url": "https://news.sky.com/story/grave-mistake-idf-releases-findings-of-what-went-wrong-in-strike-that-killed-aid-workers-13108160",
+          "source": "Sky News",
+          "headline": "'They are a target in his eyes': IDF releases findings of what went wrong in strike that killed aid workers",
+          "published": "2024-04-05"
+        },
+        {
+          "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41862",
+          "source": "UK Parliament",
+          "label": "Written answer 41862: whether Syensqo was told it needs no licence to export to Elbit",
+          "published": "2026-11-18"
+        },
+        {
+          "url": "https://www.declassifieduk.org/made-in-wrexham-the-uk-factory-secretly-supplying-israels-largest-arms-firm/",
+          "source": "Declassified UK",
+          "headline": "Made in Wrexham: The UK factory secretly supplying Israel’s largest arms firm",
+          "published": "2026-12-03"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DhAWw3oIfav/",
+          "source": "Declassified UK, Instagram",
+          "label": "Reel, 2 min 39 s: UK shipments to Elbit and the Hermes 450 drone",
+          "published": "2026-12-16"
+        },
+        {
+          "url": "https://nation.cymru/news/plaid-cymru-mss-call-for-inquiry-into-claim-that-welsh-factory-is-linked-to-killing-of-aid-workers-in-gaza/",
+          "source": "Nation.Cymru",
+          "headline": "Plaid Cymru MSs call for inquiry into claim that Welsh factory is linked to killing of aid workers in Gaza",
+          "published": "2026-12-16"
         }
       ],
       "official": {
@@ -4378,6 +4408,11 @@
           "id": "was-anyone-punished",
           "heading": "Was anyone punished?",
           "html": "<ul class=\"why\"><li><b>April 2024:</b> two officers dismissed, others reprimanded. The army says it showed reporters drone footage, but hasn’t released it all.</li><li><b>19 August 2026:</b> no criminal investigation.</li><li><b>The reaction:</b> Australia and Poland called in Israel’s ambassadors (<a href=\"https://www.aljazeera.com/news/2026/8/21/western-allies-slam-israel-for-ending-world-central-kitchen-strike-probe\" target=\"_blank\" rel=\"noopener\">Al Jazeera</a>). The UK, Canada and Australia said the decision came “without further explanation” (<a href=\"https://www.gov.uk/government/news/joint-statement-israel-closing-the-investigation-into-strikes-on-world-central-kitchen-convoy\" target=\"_blank\" rel=\"noopener\">GOV.UK</a>).</li></ul>"
+        },
+        {
+          "id": "declassified-uk-reel",
+          "heading": "Were British materials used in the drone?",
+          "html": "<iframe src=\"https://www.instagram.com/reel/DhAWw3oIfav/embed\" title=\"Declassified UK and Misan Harriman on Instagram: UK materials and the Elbit drone used in the World Central Kitchen strike\" loading=\"lazy\" style=\"display:block;width:100%;max-width:400px;height:680px;margin:0 auto;border:0;border-radius:8px\" allowfullscreen></iframe>\n<p style=\"margin:0.7rem 0\">This 2-minute 39-second <a href=\"https://www.instagram.com/reel/DhAWw3oIfav/\" target=\"_blank\" rel=\"noopener\">Instagram reel</a> is a collaboration between <b>Declassified UK</b> (@declassifieduk) and <b>Misan Harriman</b> (@misanharriman), posted on 16 December 2026. Reporter John McEvoy shows what he describes as shipping documents from Syensqo, a maker of advanced materials with factories in Wrexham and Reading, to Elbit Systems in Israel. The reel also includes Neil Henderson, whose son James was one of the three British aid workers killed, and clips of former foreign secretary David Cameron.</p>\n<p style=\"margin:0.7rem 0\"><b>What Declassified reports:</b> in its <a href=\"https://www.declassifieduk.org/made-in-wrexham-the-uk-factory-secretly-supplying-israels-largest-arms-firm/\" target=\"_blank\" rel=\"noopener\">investigation of 3 December 2026</a>, Declassified says Syensqo’s UK sites sent at least 30 shipments to Elbit between October 2023 and October 2026, including epoxy resin and carbon fibre. It says the materials appear to be linked to Elbit’s Hermes 450, the model of drone used in the attack (<a href=\"https://news.sky.com/story/grave-mistake-idf-releases-findings-of-what-went-wrong-in-strike-that-killed-aid-workers-13108160\" target=\"_blank\" rel=\"noopener\">Sky News, 5 April 2024</a>). According to Declassified, Syensqo replied that the products “are not classified as military or dual-use items under the applicable UK export controls list” and that it follows UK export controls.</p>\n<p style=\"margin:0.7rem 0\"><b>The UK government’s position:</b> the reel opens by saying the UK government claims to have no knowledge of UK-made weaponry being involved in the attack. In a <a href=\"https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41862\" target=\"_blank\" rel=\"noopener\">written answer on 18 November 2026</a>, ministers said they do not routinely comment on specific licensing cases, and that they continue to refuse licences for controlled drone components for Israel where these might be used in military operations in Gaza or materially support the occupation.</p>\n<p style=\"margin:0.7rem 0\"><b>What is not established:</b> Declassified itself describes the link between the shipments and the Hermes 450 as apparent. We have not independently examined the shipping documents. The caption’s statement that these were “the raw materials used to make these killer drones”, and the reel’s description of a “glaring loophole”, are Declassified’s claims. Nothing cited here shows that material from these shipments went into the drone that struck the convoy.</p>\n<p style=\"margin:0.7rem 0\">On 16 December 2026, two Plaid Cymru members of the Welsh Senedd called for an inquiry into the reported supplies (<a href=\"https://nation.cymru/news/plaid-cymru-mss-call-for-inquiry-into-claim-that-welsh-factory-is-linked-to-killing-of-aid-workers-in-gaza/\" target=\"_blank\" rel=\"noopener\">Nation.Cymru</a>).</p>"
         },
         {
           "id": "fair-is-fair",
