@@ -9017,7 +9017,14 @@
           "published": "2026-06-10"
         }
       ],
-      "wikipedia": "https://en.wikipedia.org/wiki/May_Golan"
+      "wikipedia": "https://en.wikipedia.org/wiki/May_Golan",
+      "dossier": [
+        {
+          "id": "related",
+          "heading": "Related page",
+          "html": "<p><a href=\"/may-golan-proud-of-the-ruins-of-gaza-knesset-hebrew-piers-morgan-english/\">IP2 — May Golan’s Knesset speech of 19 February 2024 and her interview with Piers Morgan →</a></p>"
+        }
+      ]
     },
     {
       "id": "docket-herzog",
@@ -16645,7 +16652,7 @@
         {
           "id": "i-felt-happy",
           "heading": "“I felt happy.” Wait, what?",
-          "html": "<p style=\"margin:0.7rem 0\">We looked for this footage for a long time. We couldn’t find it: there were too many <i>other</i> hospital airstrikes. Then Al Jazeera’s reel came out, and there it was. We felt happy.</p><p style=\"margin:0.7rem 0\"><b>Happy that we found it. Not about what’s in it.</b> People were killed here. When you can’t find one hospital airstrike because there are so many, something is very wrong.</p><div class=\"gallery\"><figure class=\"wide\"><a href=\"/img/irony-i-felt-happy-hospital-airstrike-live-on-tv.webp\"><img src=\"/img/irony-i-felt-happy-hospital-airstrike-live-on-tv.webp\" alt=\"Poster. “IRONY. I wanted to show a friend some disturbing footage I’d seen live on TV. I searched for: hospital airstrike live on TV. I couldn’t find it. There were too many other hospital airstrikes. A few days ago, a follow-up report came out. I finally found the footage. I felt happy. This is not normal.”\" loading=\"lazy\" width=\"1122\" height=\"1402\"></a><figcaption>Poster by Mars Robertson. The small pictures are generated illustrations, not the footage. Why it’s irony and not satire: <a href=\"https://planetarycouncil.github.io/absurdscale/specimens/019c-irony.html\" target=\"_blank\" rel=\"noopener\">specimen 019C on the Absurd Scale ↗</a></figcaption></figure></div>"
+          "html": "<p style=\"margin:0.7rem 0\">We looked for this footage for a long time. We couldn’t find it: there were too many <i>other</i> hospital airstrikes. Then Al Jazeera’s reel came out, and there it was. We felt happy.</p><p style=\"margin:0.7rem 0\"><b>Happy that we found it. Not about what’s in it.</b> People were killed here. When you can’t find one hospital airstrike because there are so many, something is very wrong.</p><div class=\"gallery\"><figure class=\"wide\"><a href=\"/img/irony-i-felt-happy-hospital-airstrike-live-on-tv.webp\"><img src=\"/img/irony-i-felt-happy-hospital-airstrike-live-on-tv.webp\" alt=\"Poster. “IRONY. I wanted to show a friend some disturbing footage I’d seen live on TV. I searched for: hospital airstrike live on TV. I couldn’t find it. There were too many other hospital airstrikes. A few days ago, a follow-up report came out. I finally found the footage. I felt happy. This is not normal.”\" loading=\"lazy\" width=\"1122\" height=\"1402\"></a><figcaption>Poster by Marsita the Ultra. The small pictures are generated illustrations, not the footage. Why it’s irony and not satire: <a href=\"https://planetarycouncil.github.io/absurdscale/specimens/019c-irony.html\" target=\"_blank\" rel=\"noopener\">specimen 019C on the Absurd Scale ↗</a></figcaption></figure></div>"
         },
         {
           "id": "more-footage",
