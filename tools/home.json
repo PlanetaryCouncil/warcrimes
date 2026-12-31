@@ -333,6 +333,11 @@
   "journalists-killed": {
    "short": "They showed us the war. Then they were killed",
    "line": "Nine journalists to remember, from Shireen Abu Akleh to Anas al-Sharif. What happened, what Israel said, and which word is right: killed, murdered or assassinated?"
+  },
+  "marwan-barghouti": {
+   "short": "Marwan Barghouti: Fatah leader imprisoned since 2002",
+   "line": "An Israeli court sentenced the Fatah leader to five life sentences plus 40 years in 2004 for attacks that killed five people; he denied involvement, and the Inter-Parliamentary Union criticised the fairness of his trial. He remains the most popular Palestinian leader in PCPSR polls.",
+   "image": "/img/marwan-barghouti-arrest-ramallah-april-2002.webp"
   }
  },
  "israel": {

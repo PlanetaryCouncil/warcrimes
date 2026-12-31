@@ -115,7 +115,7 @@ MAIN = f'''<header id="top" class="home-head">
 {grid(sec('framing'))}
 <div class="section" id="sec-before-oct7">
   <h2>History didn't start on October 7th</h2>
-  <p class="sub">What happened in Gaza before 7 October 2023. It starts with the front page of The Times on 3 January 2009, the day written into Bitcoin’s first block, and a reel posted on the 18th anniversary of Operation Cast Lead.</p>
+  <p class="sub">What happened in Gaza and the West Bank before 7 October 2023. It starts with the front page of The Times on 3 January 2009, the day written into Bitcoin’s first block, and a reel posted on the 18th anniversary of Operation Cast Lead. Another entry covers Fatah leader Marwan Barghouti, held by Israel since 2002.</p>
 </div>
 {grid(sec('before-oct7'))}
 <div class="section" id="ten-names">

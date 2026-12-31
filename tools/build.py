@@ -212,6 +212,12 @@ def page(d, prev, nxt):
           'inLanguage': 'en', 'datePublished': published, 'dateModified': UPDATED[d['id']],
           'citation': [l['url'] for l in ordered] + ([d['wikipedia']] if d.get('wikipedia') else [])}
     fig = d.get('figure')
+    if d['id'] == 'marwan-barghouti':
+        ld.update({'author': {'@type': 'Organization', 'name': 'Planetary Council', 'url': 'https://planetarycouncil.org/'},
+                   'publisher': {'@type': 'Organization', 'name': 'Planetary Council', 'url': 'https://planetarycouncil.org/'},
+                   'articleSection': SECTION_NAME[d['section']],
+                   'about': {'@type': 'Person', 'name': 'Marwan Barghouti', 'sameAs': 'https://en.wikipedia.org/wiki/Marwan_Barghouti'},
+                   'keywords': ['Marwan Barghouti', 'Fatah', 'Second Intifada', 'Palestinian prisoners', 'Israel Prison Service']})
     # share (optional) is a social-preview image only; otherwise the poster doubles as the preview
     # img/share/<id>.jpg (tools/share_cards.py) exists only where the page has no landscape picture of its own
     auto = f'/img/share/{d["id"]}.jpg'
