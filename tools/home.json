@@ -15,7 +15,8 @@
  "films": [
   "doctors-under-fire",
   "naza-propaganda",
-  "breaking-ranks"
+  "breaking-ranks",
+  "bodies-of-evidence"
  ],
  "note": "Curated home page. Every homepage card is number + title + image + one short paragraph; each entry appears once. Titles and paragraphs live in `cards`; images, numbers and URLs come from data.json. Rendered into index.html by tools/home.py.",
  "cards": {
@@ -348,6 +349,11 @@
    "short": "Yifat Tomer-Yerushalmi: the Military Advocate General who approved the release of the Sde Teiman video",
    "line": "The army’s top lawyer from September 2021 resigned on 31 October 2025, admitting she had approved releasing the Sde Teiman video “in an attempt to counter the false propaganda directed against the military law enforcement authorities”. Two days later she went missing, was found on a beach and arrested. The charges against the five reservists were withdrawn in March 2026; as of December 2026 we have found no report that she has been indicted.",
    "image": "/img/tomer-yerushalmi-official-portrait-idf-spokesperson-card.webp"
+  },
+  "bodies-of-evidence": {
+   "short": "Bodies of Evidence: Palestinian detainees testify",
+   "line": "An hour-long Al Jazeera documentary, free on YouTube since 9 June 2026. Former Palestinian detainees describe sexual violence and torture in Israeli custody, alongside lawyers, a former International Criminal Court judge and a UN expert. Testimony, not court findings; Israel’s prison service says it acts within the law.",
+   "image": "/img/share/bodies-of-evidence.jpg"
   }
  },
  "israel": {

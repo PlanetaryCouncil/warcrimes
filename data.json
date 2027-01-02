@@ -16266,6 +16266,65 @@
       ]
     },
     {
+      "id": "bodies-of-evidence",
+      "slug": "bodies-of-evidence-israels-darkest-weapon-al-jazeera-documentary-palestinian-detainees",
+      "section": "courageous",
+      "title": "Bodies of Evidence: Israel's Darkest Weapon — former Palestinian detainees testify, on Al Jazeera",
+      "date": "YouTube premiere 9 Jun 2026 · checked 1 Jan 2027",
+      "summary": "Bodies of Evidence: Israel's Darkest Weapon is a 57-minute Al Jazeera English documentary, directed by Awad Joumaa and released on 9 June 2026, in which former Palestinian detainees describe sexual violence and torture in Israeli custody. Al Jazeera says the accounts of survivors who stayed anonymous were checked against medical records, legal filings, lawyers' testimony and rights groups' documentation, and that the film does not claim to have independently verified every detail.",
+      "bullets": [
+        "<b>The film:</b> an Al Jazeera Original, 57 min 42 s, free on YouTube since 9 June 2026.",
+        "<b>Who speaks:</b> former detainees, some named and some with names, faces or voices concealed; also Israeli lawyer Ben Marmarelli, Palestinian lawyer Raji Sourani, UN Special Rapporteur Francesca Albanese and former International Criminal Court judge Cuno Tarfusser.",
+        "<b>What they describe:</b> being stripped, bound, beaten, filmed and sexually assaulted, including with dogs. These are testimonies, not court findings.",
+        "<b>What it doesn't claim:</b> that every detail was independently verified, or that every soldier, guard or official took part."
+      ],
+      "verify": "Written from Al Jazeera's own film page, YouTube description and companion article; the film itself has not yet been transcribed for this entry. The film and the companion article share the same reporting, so they count as one source, not two.",
+      "dossier": [
+        {
+          "id": "the-film",
+          "heading": "The film",
+          "html": "<figure class=\"poster\" style=\"max-width:640px;margin:0.8rem auto\"><div style=\"position:relative;padding-top:56.25%\"><iframe src=\"https://www.youtube-nocookie.com/embed/e3pApprHfrY\" title=\"Bodies of Evidence (Al Jazeera English)\" style=\"position:absolute;inset:0;width:100%;height:100%;border:0\" loading=\"lazy\" allow=\"accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe></div><figcaption><i>Bodies of Evidence</i>, on the Al Jazeera English YouTube channel. <b>Content warning:</b> descriptions of rape and torture. <a href=\"https://www.youtube.com/watch?v=e3pApprHfrY\" target=\"_blank\" rel=\"noopener\">Watch on YouTube ↗</a></figcaption></figure>\n<p>Awad Joumaa directed the film and was its executive producer. Al Jazeera says it approached dozens of former detainees and families, and that most declined to speak, often for fear of reprisal or stigma (<a href=\"https://www.aljazeera.com/features/2026/6/9/shackled-bleeding-raped-palestinians-describe-abuse-in-israels-prisons\" target=\"_blank\" rel=\"noopener\">Al Jazeera</a>).</p>"
+        },
+        {
+          "id": "israeli-response",
+          "heading": "The Israeli response",
+          "html": "<p>As reported in <a href=\"https://www.aljazeera.com/features/2026/6/9/shackled-bleeding-raped-palestinians-describe-abuse-in-israels-prisons\" target=\"_blank\" rel=\"noopener\">Al Jazeera’s companion article</a>: the Israel Prison Service told Israeli media that it works within the law and under strict oversight, and that prisoners’ basic rights are protected. Israel’s ambassador to the United States, Yechiel Leiter, said complaints should go to investigative bodies and would be reviewed. Israeli officials and allied media figures called recent reporting on sexual abuse of detainees, especially the claims about dogs, a “blood libel”. These responses address the allegations in general; the article does not say whether the army or the prison service was asked about the individual accounts in the film.</p>"
+        },
+        {
+          "id": "related-custody",
+          "heading": "Related entries",
+          "html": "<p><a href=\"/sde-teiman-dogs/\">07, torture and sexual violence against Palestinian detainees</a>; <a href=\"/dogs-torture/\">07B, dogs</a>; <a href=\"/sde-teiman-right-to-rape-riots-base-break-ins-leaked-video-military-advocate-general-tomer-yerushalmi/\">09, the Sde Teiman riots and the leaked video</a>, including the charges against five reservists that were dropped in March 2026.</p>"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=e3pApprHfrY",
+          "source": "Al Jazeera English (YouTube)",
+          "published": "2026-06-09",
+          "headline": "Bodies of Evidence | Al Jazeera Originals",
+          "label": "Documentary, 57 min 42 s"
+        },
+        {
+          "url": "https://www.aljazeera.com/features/2026/6/9/shackled-bleeding-raped-palestinians-describe-abuse-in-israels-prisons",
+          "source": "Al Jazeera",
+          "published": "2026-06-09",
+          "headline": "Shackled, bleeding, raped: Palestinians describe abuse in Israel’s prisons"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/6/9/they-were-laughing-israels-use-of-rape-and-sexual-abuse-in-prisons",
+          "source": "Al Jazeera",
+          "published": "2026-06-09",
+          "headline": "‘They used dogs’: New Al Jazeera film exposes Israel’s use of rape in jails"
+        },
+        {
+          "url": "https://www.aljazeera.com/video/al-jazeera-originals/2026/7/11/israels-darkest-weapon-al-jazeera-originals-2",
+          "source": "Al Jazeera",
+          "published": "2026-07-11",
+          "headline": "Israel’s Darkest Weapon | Al Jazeera Originals"
+        }
+      ]
+    },
+    {
       "id": "darvo",
       "slug": "darvo-deny-attack-reverse-victim-offender-examples",
       "section": "framing",
