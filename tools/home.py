@@ -78,13 +78,13 @@ MAIN = f'''<header id="top" class="home-head">
   <p class="curation-note">No one can take in thousands of bloody, mutilated bodies and massacres. That is why we highlight the most researched, best-documented and most unambiguous war crimes here; for the full raw record, see <a href="https://archivegenocide.com/" target="_blank" rel="noopener">Archive Genocide ↗</a>.</p>
 </header>
 <div class="section" id="essential">
-  <h2>Start here: 14 essential pieces of evidence</h2>
-  <p class="sub">Short on time? See these first. Eleven stories, then three films.</p>
+  <h2>Start here: 15 essential pieces of evidence</h2>
+  <p class="sub">Short on time? See these first. Eleven stories, then four films.</p>
 </div>
 {ranked(home['essential'], 1)}
 <div class="section" id="three-films">
-  <h2>Three films about Gaza. Watch them.</h2>
-  <p class="sub">Doctors who were there. Israeli insiders. Israeli soldiers. In their own words.</p>
+  <h2>Four films about Gaza and Israeli custody. Watch them.</h2>
+  <p class="sub">Doctors who were there. Israeli insiders. Israeli soldiers. Former Palestinian detainees. In their own words.</p>
 </div>
 {ranked(home['films'], len(home['essential']) + 1)}
 <div class="section" id="top20">
