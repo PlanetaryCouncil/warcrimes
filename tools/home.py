@@ -83,7 +83,7 @@ MAIN = f'''<header id="top" class="home-head">
 </div>
 {ranked(home['essential'], 1)}
 <div class="section" id="three-films">
-  <h2>Four films about Gaza and Israeli custody. Watch them.</h2>
+  <h2>Films documenting the situation</h2>
   <p class="sub">Doctors who were there. Israeli insiders. Israeli soldiers. Former Palestinian detainees. In their own words.</p>
 </div>
 {ranked(home['films'], len(home['essential']) + 1)}
