@@ -10983,6 +10983,335 @@
       ]
     },
     {
+      "id": "hamas-reading-list",
+      "slug": "hamas-reading-list-interviews-documents-analysis-critics",
+      "section": "hamas",
+      "title": "What does Hamas say, and who answers back? A reading list, with a frozen chicken",
+      "date": "Sources from 2018 to 2026 · checked 2 Jan 2027",
+      "hero": "<div class=\"notice\" style=\"margin-top:1.1rem\"><b>Plain disclaimer.</b> This is a reading list, for research, journalism and criticism. We do not support Hamas, we do not invite anyone to support it, and we do not endorse what its officials say in these texts. Hamas is a proscribed organisation in the UK and elsewhere. Its attack on civilians on 7 October 2023 is <a href=\"/hamas-oct7/\">entry H1 on this site</a>.</div><div class=\"notice\"><b>Why we do this.</b> This is public-interest research. We do education, awareness and research. We have no academic credentials, and we don’t pretend to. When UK law lists good reasons for studying sensitive material, it names journalism and academic research, then says the list is “<b>not limited to</b>” them (<a href=\"https://www.legislation.gov.uk/ukpga/2000/11/section/58\" target=\"_blank\" rel=\"noopener\">Terrorism Act 2000, section 58</a>). We work in that space: documenting war crimes and showing what both sides say. Context matters, so every entry says who is speaking and who disagrees.</div><div class=\"notice\"><b>Our interest, declared.</b> Planetary Council is taking part in the legal process about removing the UK ban on Hamas, because we want every side at the peace table (<a href=\"https://planetarycouncil.org/publications/hamas-deproscription.html\" target=\"_blank\" rel=\"noopener\">our position</a>). That is a view about the ban. It is not support for Hamas, and it does not excuse 7 October.</div><div class=\"satire\"><span class=\"satire-tag\">Satirical disclaimer</span><p style=\"margin:0.7rem 0\">Seeking consent for sex with a <a href=\"https://wordshaping.org/frozen/\" target=\"_blank\" rel=\"noopener\">frozen chicken</a> does not imply that consent is being sought.</p><p style=\"margin:0.7rem 0\">Likewise, reading an interview with Hamas does not imply that you have joined it.</p><p style=\"margin:0.7rem 0\">No chicken was involved, sexually or otherwise, consensually or otherwise, in the preparation of this reading list.</p></div>",
+      "summary": "Interviews with Hamas officials, analysis of what they say, and the people who disagree with them, including Palestinians in Gaza and human rights investigators. Each entry says who is speaking and what to watch for. Reading a party to a war is how you check it, not how you join it.",
+      "bullets": [
+        "<b>Short of time?</b> Read the Drop Site interviews, then +972’s critique, then the voices from Gaza.",
+        "<b>How to read Hamas:</b> as good evidence of what it wants you to believe, and weak evidence of what happened.",
+        "<b>The same rule</b> applies to every army and government on this site."
+      ],
+      "figure": {
+        "src": "/img/opposition-to-prohibition-is-not-endorsement-of-the-prohibited.webp",
+        "title": "The principle",
+        "alt": "Satirical public notice from the “Department of Public Information and Inadequate Satire”, with a flamingo and a rabbit on its crest. Headline: “Opposition to prohibition is not endorsement of the prohibited”. Left, a bagged frozen chicken stamped “No sex”: from 29 September 2026, sexual touching of a living or dead animal is criminalised; questioning a prohibition is not endorsing the practice. Right, a file marked “Hamas proscription” beside scales: questioning proscription is not supporting Hamas. Below: “Same logical distinction. Different legal and moral questions.”",
+        "caption": "Satire about a real law. Planetary Council. The offence is in section 114 of the Crime and Policing Act 2026, in force since 29 September 2026:",
+        "credit": {
+          "label": "read it on legislation.gov.uk",
+          "url": "https://www.legislation.gov.uk/ukpga/2026/20/section/114"
+        }
+      },
+      "dossier": [
+        {
+          "id": "interviews",
+          "heading": "Hamas officials, interviewed",
+          "html": "<p style=\"margin:0.7rem 0\">Journalists asked the questions. Some pushed back harder than others.</p>",
+          "table": {
+            "cols": [
+              "Read",
+              "Who is speaking",
+              "What to watch for"
+            ],
+            "rows": [
+              [
+                "<a href=\"https://www.dropsitenews.com/p/on-the-record-with-hamas\" target=\"_blank\" rel=\"noopener\">On the Record with Hamas</a><br>Drop Site News, July 2024",
+                "Basem Naim and Ghazi Hamad, with Palestinian scholars",
+                "The fullest account in English of why Hamas says it attacked. The reporter discusses whether publishing this is propaganda."
+              ],
+              [
+                "<a href=\"https://www.dropsitenews.com/p/osama-hamdan-hamas-interview-podcast-gaza-israel\" target=\"_blank\" rel=\"noopener\">Hamas on the Record: Osama Hamdan</a><br>Drop Site News, May 2025",
+                "A senior Hamas official",
+                "Negotiations and disarmament, in the middle of the blockade."
+              ],
+              [
+                "<a href=\"https://www.dropsitenews.com/p/senior-hamas-leader-mousa-abu-marzouk-gaza-ceasefire-israel\" target=\"_blank\" rel=\"noopener\">Mousa Abu Marzouk on Trump’s Gaza plan</a><br>Drop Site News, October 2025",
+                "One of Hamas’s founding members",
+                "Printed in full, days before the ceasefire."
+              ],
+              [
+                "<a href=\"https://news.yahoo.com/hamas-thinking-now-162953988.html\" target=\"_blank\" rel=\"noopener\">What Is Hamas Thinking Now?</a><br>HuffPost, April 2024",
+                "Abu Marzouk and Naim",
+                "The strongest fact-checking: when Naim says there was “no intention” to harm civilians, the article sets out the evidence against it."
+              ],
+              [
+                "<a href=\"https://www.rsn.org/001/what-was-hamas-thinking.html\" target=\"_blank\" rel=\"noopener\">What Was Hamas Thinking?</a><br>The New Yorker, October 2023 (reposted)",
+                "Abu Marzouk, five days after the attack",
+                "He says the political leaders abroad were not told in advance."
+              ],
+              [
+                "<a href=\"https://www.wlrn.org/npr-breaking-news/2024-08-12/hamas-leader-tells-npr-about-oct-7-attack-and-the-war-with-israel\" target=\"_blank\" rel=\"noopener\">Hamas leader tells NPR about Oct. 7</a><br>NPR, August 2024",
+                "Basem Naim",
+                "“There is a difference between regrets and mistakes.”"
+              ],
+              [
+                "<a href=\"https://english.aawsat.com/features/5116270-how-will-hamas-handle-musa-abu-marzouk-after-his-latest-comments\" target=\"_blank\" rel=\"noopener\">How will Hamas handle Abu Marzouk?</a><br>Asharq Al-Awsat, February 2025",
+                "A report on his New York Times interview",
+                "He said he would not have backed the attack had he known what it would bring to Gaza. Hamas said he was misrepresented."
+              ],
+              [
+                "<a href=\"https://www.ynetnews.com/articles/0,7340,L-5364286,00.html\" target=\"_blank\" rel=\"noopener\">Sinwar’s 2018 interview</a><br>Ynetnews, October 2018",
+                "Yahya Sinwar, five years before the attack",
+                "“I don’t want war anymore.” Read it beside <a href=\"/wsj-sinwar-messages-gaza-civilian-deaths-necessary-sacrifices-june-2024/\">what the Wall Street Journal says he wrote in 2024</a>."
+              ]
+            ]
+          }
+        },
+        {
+          "id": "documents",
+          "heading": "Hamas’s own documents: what changed",
+          "html": "<p style=\"margin:0.7rem 0\">Hamas has published its case twice under the title “Our Narrative”: <a href=\"https://www.globalsecurity.org/military/library/report/2024/our-narrative-operation-al-aqsa-flood_hamas_20240121.pdf\" target=\"_blank\" rel=\"noopener\">a short version in January 2024</a> and <a href=\"https://www.mohammedamin.com/Downloads/Hamas-2025-document-on-Gaza-Flood.pdf\" target=\"_blank\" rel=\"noopener\">a 42-page one in December 2025</a>. These are the statements of a party to the war. We compared how each one deals with the civilians killed on 7 October:</p>",
+          "table": {
+            "cols": [
+              "",
+              "January 2024",
+              "December 2025"
+            ],
+            "rows": [
+              [
+                "<b>On fault</b>",
+                "“Maybe some faults happened”, which it blames on the collapse of Israel’s defences and chaos at the border",
+                "We searched the English text for “fault”, “mistake”, “regret” and “apology”, and found none"
+              ],
+              [
+                "<b>On killing civilians</b>",
+                "Avoiding harm to civilians is a religious and moral commitment",
+                "“We avoid it whenever we can”"
+              ],
+              [
+                "<b>What investigators found</b>",
+                "Human Rights Watch: <a href=\"https://www.hrw.org/report/2024/07/17/i-cant-erase-all-blood-my-mind/palestinian-armed-groups-october-7-assault-israel\" target=\"_blank\" rel=\"noopener\">war crimes and crimes against humanity</a>, including murder and hostage-taking",
+                "Amnesty International: <a href=\"https://www.amnestyusa.org/wp-content/uploads/2025/12/Targeting-Civilians-Murder-Hostage-Taking-and-Other-Violations-by-Palestinian-Armed-Groups-in-Israel-and-Gaza-Executive-Summary.pdf\" target=\"_blank\" rel=\"noopener\">crimes against humanity</a>, including murder and extermination"
+              ]
+            ],
+            "note": "<b>Read these as propaganda.</b> The 2025 document praises the attack; we do not. We link to copies kept by other websites, not by Hamas. Then read the critics: <a href=\"https://www.972mag.com/hamas-narrates-gaza-war-steadfastness/\" target=\"_blank\" rel=\"noopener\">+972</a>, and two pro-Israel institutes, <a href=\"https://www.inss.org.il/publication/hamas-papers/\" target=\"_blank\" rel=\"noopener\">INSS</a> and <a href=\"https://www.fdd.org/analysis/2025/12/30/updated-hamas-narrative-signals-confidence-about-keeping-power/\" target=\"_blank\" rel=\"noopener\">FDD</a>. The denial in the 2024 document is example 2 on <a href=\"/darvo-deny-attack-reverse-victim-offender-examples/#ex-2\">our DARVO page</a>."
+          }
+        },
+        {
+          "id": "order-and-book",
+          "heading": "The order before the attack, and the book after it",
+          "html": "<p style=\"margin:0.7rem 0\"><b>The order, 6 October 2023.</b> One page, dated the day before the attack, in the name of Izz al-Din al-Haddad, who commanded Hamas’s Gaza Brigade.</p><ul class=\"why\"><li><b>What it says:</b> broadcast live “the assault and takeover of the outposts and kibbutzim”. Bring flags to raise over them. The main goal: capture a large number of soldiers in the first moments and take them into Gaza. (<a href=\"https://christianpost.com/news/idf-uncovers-hamas-plans-for-oct-7-massacre-report.html\" target=\"_blank\" rel=\"noopener\">Christian Post</a>, on a report by Israel Hayom and Bild)</li><li><b>What it doesn’t say:</b> it has no instruction to kill or kidnap civilians. But a kibbutz is a place where families live, and the order treats it as a target.</li><li><b>Is it real?</b> The <a href=\"https://govextra.gov.il/media/ohzf4sdl/%D7%A4%D7%A7%D7%95%D7%93%D7%AA-%D7%9E%D7%91%D7%A6%D7%A2-%D7%9E%D7%91%D7%95%D7%9C-%D7%90%D7%9C-%D7%90%D7%A7%D7%A6%D7%90.png\" target=\"_blank\" rel=\"noopener\">copy we link</a> comes from the Israeli government, which is a party to the war. We have found no published independent test of it. What happened next is not in doubt: <a href=\"https://www.hrw.org/report/2024/07/17/i-cant-erase-all-blood-my-mind/palestinian-armed-groups-october-7-assault-israel\" target=\"_blank\" rel=\"noopener\">Human Rights Watch</a> documented the killing and abduction of civilians.</li></ul><p style=\"margin:0.7rem 0\"><b>The book, 14 December 2026.</b> 417 pages in Arabic by Hussein Khalil Fayyad, who commanded Hamas’s Beit Hanoun battalion. It was published by Hamas’s armed wing. Title: <span lang=\"ar\" dir=\"rtl\">بيت حانون: الثغر والعرين</span>, roughly “Beit Hanoun: The Frontier and the Den”.</p><ul class=\"why\"><li><b>Why it matters:</b> Ynet reports that, in the book, the attack plans called for “cleansing” the communities near the border, civilians as well as soldiers. (<a href=\"https://www.ynetnews.com/article/rywoumk11xg\" target=\"_blank\" rel=\"noopener\">Ynet</a>)</li><li><b>“Civilian captives”:</b> that is how he describes hostages freed in November 2023, in Ynet’s translation. (<a href=\"https://www.ynetnews.com/article/rywoumk11xg\" target=\"_blank\" rel=\"noopener\">Ynet</a>)</li><li><b>Who is telling us:</b> these reports come from Israeli and pro-Israel outlets. <a href=\"https://www.memri.org/reports/commander-beit-hanoun-battalion-hamass-military-wing-towns-residents-assisted-hamass\" target=\"_blank\" rel=\"noopener\">MEMRI</a> publishes longer translated extracts. We have not read the book ourselves.</li><li><b>Why there is no link:</b> it is the armed wing’s own book, written to honour its fighters. We say that it exists and what is reported to be in it. We don’t hand it out.</li></ul>"
+        },
+        {
+          "id": "analysis",
+          "heading": "Analysis",
+          "html": "",
+          "table": {
+            "cols": [
+              "Read",
+              "Where the author stands",
+              "The argument"
+            ],
+            "rows": [
+              [
+                "<a href=\"https://www.972mag.com/hamas-narrates-gaza-war-steadfastness/\" target=\"_blank\" rel=\"noopener\">“Steadfastness” without substance</a><br>+972 Magazine, January 2026",
+                "Menachem Klein, Israeli political scientist and former adviser to Israel’s negotiators",
+                "The new document drops the earlier “half-hearted apology”, takes credit for Israel’s mistakes and offers no political horizon."
+              ],
+              [
+                "<a href=\"https://foreignpolicy.com/2023/11/22/hamas-gaza-israel-netanyahu-palestine-apartheid-containment-resistance/\" target=\"_blank\" rel=\"noopener\">What Was Hamas Thinking?</a><br>Foreign Policy, November 2023",
+                "Tareq Baconi, Palestinian author of <i>Hamas Contained</i>",
+                "The attack as an attempt to break out of 16 years of containment in Gaza."
+              ],
+              [
+                "<a href=\"https://arabcenterdc.org/resource/hamas-in-gaza-before-and-after-october-7-moving-the-parameters-of-governance-resistance-and-diplomacy/\" target=\"_blank\" rel=\"noopener\">Hamas in Gaza Before and After October 7</a><br>Arab Center Washington DC, December 2026",
+                "A Washington think tank focused on the Arab world",
+                "How Hamas governed and fought at the same time, and why plans that ignore it may fail."
+              ],
+              [
+                "<a href=\"https://www.newyorker.com/magazine/2024/08/12/yahya-sinwar-profile-hamas-gaza-war-israel\" target=\"_blank\" rel=\"noopener\">Notes from Underground</a><br>The New Yorker, August 2024",
+                "David Remnick, the magazine’s editor",
+                "A long profile of Sinwar, starting from his 1999 interrogation file."
+              ],
+              [
+                "<a href=\"https://ctc.westpoint.edu/the-road-to-october-7-Hamas-long-game-clarified/\" target=\"_blank\" rel=\"noopener\">The Road to October 7</a><br>Combating Terrorism Center, West Point, November 2023",
+                "Published at the US military academy",
+                "The hostile reading: Hamas never moderated, and governing Gaza was preparation for war."
+              ]
+            ]
+          }
+        },
+        {
+          "id": "answering-back",
+          "heading": "The people who answer back",
+          "html": "<ul class=\"why\"><li><b>Gaza.</b> <a href=\"https://www.972mag.com/gazans-criticize-hamas-war-october-7/\" target=\"_blank\" rel=\"noopener\">“We’ve lost everything, for what?”</a> (+972, August 2024). Mahmoud Mushtaha reports the anger of people who lived through the war. They blame Israel first, and Hamas for starting it without a plan to protect them.</li><li><b>Human Rights Watch.</b> <a href=\"https://www.hrw.org/report/2024/07/17/i-cant-erase-all-blood-my-mind/palestinian-armed-groups-october-7-assault-israel\" target=\"_blank\" rel=\"noopener\">“I Can’t Erase All the Blood from My Mind”</a> (July 2024). 236 pages on 7 October, with Hamas’s written reply as an annex.</li><li><b>Amnesty International.</b> <a href=\"https://www.amnestyusa.org/wp-content/uploads/2025/12/Targeting-Civilians-Murder-Hostage-Taking-and-Other-Violations-by-Palestinian-Armed-Groups-in-Israel-and-Gaza-Executive-Summary.pdf\" target=\"_blank\" rel=\"noopener\">Targeting Civilians</a> (December 2025, summary). On 7 October and the treatment of hostages. Hamas rejected it.</li></ul><p style=\"margin:0.7rem 0\">If you read only the interviews, you have read half the list.</p>"
+        },
+        {
+          "id": "who-is-the-terrorist",
+          "heading": "“We need to tell you who is the terrorist”",
+          "html": "<p style=\"margin:0.7rem 0\">In the UK, the Home Secretary decides which groups go on the list, with Parliament’s approval. Courts can review the decision. Two of those decisions have been in front of judges in the last two months:</p><ul class=\"why\"><li><b>Hamas.</b> Its appeal against the ban was heard on 15 and 16 December 2026. The government asked for it to be thrown out. The hearing ended without a ruling. A decision on whether the case goes ahead is expected early in 2027. (<a href=\"https://aljazeera.com/news/2026/12/15/uk-battles-hamas-in-court-over-terror-group-designation\" target=\"_blank\" rel=\"noopener\">Al Jazeera</a>, <a href=\"https://www.jns.org/news/world/hamas-appeal-against-uk-terror-ban-concludes-without-ruling\" target=\"_blank\" rel=\"noopener\">JNS</a>)</li><li><b>Palestine Action.</b> The High Court found the ban unlawful in February 2026, the Court of Appeal reversed that in June, and the Supreme Court heard the case in November. <b>Its judgment is due on 6 January 2027.</b> Until then the ban stands. (<a href=\"https://www.supremecourt.uk/cases/uksc-2026-0099\" target=\"_blank\" rel=\"noopener\">Supreme Court</a>, <a href=\"https://www.aljazeera.com/news/2026/11/4/uk-supreme-court-hears-appeal-against-palestine-actions-proscription\" target=\"_blank\" rel=\"noopener\">Al Jazeera</a>; <a href=\"/terrorist-label/\">our page</a>)</li></ul><p style=\"margin:0.7rem 0\">Asking whether a ban is right is lawful, and the law itself provides <a href=\"/deproscription/\">the route to challenge it</a>. Asking does not change what happened on 7 October.</p><div class=\"satire\"><span class=\"satire-tag\">Satire</span><div class=\"gallery\"><figure class=\"wide\"><a href=\"/img/what-is-the-law-who-is-the-terrorist-poster.jpg\"><img src=\"/img/what-is-the-law-who-is-the-terrorist-poster.jpg\" alt=\"Poster in glowing green and orange over a dark map of the region with Gaza lit up and an eye above it: “What is the law? What is the truth? Who is the terrorist? Who is killing whom? How was 7 October allowed to happen? We need to tell you who is the terrorist, otherwise easy to make a mistake.”\" loading=\"lazy\"></a><figcaption>Planetary Council. The voice on the poster is an imagined government.</figcaption></figure></div><div class=\"gallery\"><figure class=\"wide\"><a href=\"/img/department-of-sufficiently-inadequate-satire-disclaimers.webp\"><img src=\"/img/department-of-sufficiently-inadequate-satire-disclaimers.webp\" alt=\"Satirical poster with a glitching Union Jack: “Compliant, compliance, complicity, no complaints”. It comments on UK arms exports to Israel and the Palestine Action ban, then gives a chain of disclaimers, each disclaiming the last, ending: “No chicken was involved, sexually or otherwise, consensually or otherwise, in the preparation of these disclaimers.”\" loading=\"lazy\"></a><figcaption>Department of Sufficiently Inadequate Satire. The full series: <a href=\"https://wordshaping.org/frozen/\" target=\"_blank\" rel=\"noopener\">Frozen, at Wordshaping</a>.</figcaption></figure></div></div>"
+        },
+        {
+          "id": "the-law",
+          "heading": "Can I read this?",
+          "html": "<p style=\"margin:0.7rem 0\">This is general information about UK law, not legal advice.</p><ul class=\"why\"><li><b>Supporting Hamas is a crime.</b> That includes inviting support, and expressing a supportive opinion while reckless about encouraging others. The maximum is 14 years. (<a href=\"https://www.legislation.gov.uk/ukpga/2000/11/section/12\" target=\"_blank\" rel=\"noopener\">Terrorism Act 2000, section 12</a>)</li><li><b>Reading for research has a defence.</b> Keeping or viewing information useful to terrorists is an offence unless you have a reasonable excuse. Journalism and academic research are named examples, and the list is “not limited to” them. (<a href=\"https://www.legislation.gov.uk/ukpga/2000/11/section/58\" target=\"_blank\" rel=\"noopener\">Terrorism Act 2000, section 58</a>)</li><li><b>Sharing is different.</b> The section 58 excuse covers reading and keeping. It does not cover passing things on.</li><li><b>Spreading a “terrorist publication” can be a crime.</b> It depends on whether the text encourages terrorism, on your intent or recklessness, and on the circumstances. There is a defence in some cases if the text did not express your views or have your endorsement, <i>and that was clear</i>. (<a href=\"https://www.legislation.gov.uk/ukpga/2006/11/section/2\" target=\"_blank\" rel=\"noopener\">Terrorism Act 2006, section 2</a>)</li><li><b>That is why the disclaimer at the top comes in two parts.</b> The plain one is there to be clear. The chicken is there because it is funny. Please do not rely on the chicken in court.</li><li><b>So is a link a crime? Google links to everything.</b> We looked into it: <a href=\"https://independenttribunal.org/research/information-offences/\" target=\"_blank\" rel=\"noopener\">Information offences: reading, keeping and linking</a>, on the Independent Tribunal.</li></ul>"
+        }
+      ],
+      "verify": "We opened the articles listed here, but read some of the longer ones only in part; the two rights reports are linked through their summaries. The New Yorker interview is linked from a repost. The INSS piece blocked our tools, so we read it only through search summaries.",
+      "links": [
+        {
+          "url": "https://www.ynetnews.com/articles/0,7340,L-5364286,00.html",
+          "source": "Ynetnews",
+          "headline": "Sinwar: 'It's time for a change, end the siege'",
+          "published": "2018-10-05"
+        },
+        {
+          "url": "https://www.rsn.org/001/what-was-hamas-thinking.html",
+          "source": "The New Yorker, via Reader Supported News",
+          "headline": "What Was Hamas Thinking?",
+          "published": "2023-10-14"
+        },
+        {
+          "url": "https://foreignpolicy.com/2023/11/22/hamas-gaza-israel-netanyahu-palestine-apartheid-containment-resistance/",
+          "source": "Foreign Policy",
+          "headline": "What Was Hamas Thinking?",
+          "published": "2023-11-22"
+        },
+        {
+          "url": "https://ctc.westpoint.edu/the-road-to-october-7-Hamas-long-game-clarified/",
+          "source": "Combating Terrorism Center at West Point",
+          "headline": "The Road to October 7: Hamas’ Long Game, Clarified",
+          "published": "2023-11-28"
+        },
+        {
+          "url": "https://news.yahoo.com/hamas-thinking-now-162953988.html",
+          "source": "HuffPost, via Yahoo News",
+          "headline": "What Is Hamas Thinking Now?",
+          "published": "2024-04-06"
+        },
+        {
+          "url": "https://www.dropsitenews.com/p/on-the-record-with-hamas",
+          "source": "Drop Site News",
+          "headline": "On the Record with Hamas",
+          "published": "2024-07-09"
+        },
+        {
+          "url": "https://www.hrw.org/report/2024/07/17/i-cant-erase-all-blood-my-mind/palestinian-armed-groups-october-7-assault-israel",
+          "source": "Human Rights Watch",
+          "headline": "“I Can’t Erase All the Blood from My Mind”",
+          "published": "2024-07-17"
+        },
+        {
+          "url": "https://www.newyorker.com/magazine/2024/08/12/yahya-sinwar-profile-hamas-gaza-war-israel",
+          "source": "The New Yorker",
+          "headline": "Notes from Underground",
+          "published": "2024-08-03"
+        },
+        {
+          "url": "https://www.972mag.com/gazans-criticize-hamas-war-october-7/",
+          "source": "+972 Magazine",
+          "headline": "‘We’ve lost everything, for what?’: Gazan anger at Hamas grows as war drags on",
+          "published": "2024-08-06"
+        },
+        {
+          "url": "https://www.wlrn.org/npr-breaking-news/2024-08-12/hamas-leader-tells-npr-about-oct-7-attack-and-the-war-with-israel",
+          "source": "NPR, via WLRN",
+          "headline": "Hamas leader tells NPR about Oct. 7 attack and the war with Israel",
+          "published": "2024-08-12"
+        },
+        {
+          "url": "https://english.aawsat.com/features/5116270-how-will-hamas-handle-musa-abu-marzouk-after-his-latest-comments",
+          "source": "Asharq Al-Awsat",
+          "headline": "How Will Hamas Handle Musa Abu Marzouk after his Latest Comments?",
+          "published": "2025-02-26"
+        },
+        {
+          "url": "https://www.dropsitenews.com/p/osama-hamdan-hamas-interview-podcast-gaza-israel",
+          "source": "Drop Site News",
+          "headline": "Hamas on the Record: An Exclusive Interview With Senior Hamas Official Osama Hamdan",
+          "published": "2025-05-05"
+        },
+        {
+          "url": "https://www.dropsitenews.com/p/senior-hamas-leader-mousa-abu-marzouk-gaza-ceasefire-israel",
+          "source": "Drop Site News",
+          "headline": "Exclusive: Senior Hamas Leader Mousa Abu Marzouk on Trump’s Gaza Plan and the Future of Hamas",
+          "published": "2025-10-07"
+        },
+        {
+          "url": "https://www.amnestyusa.org/wp-content/uploads/2025/12/Targeting-Civilians-Murder-Hostage-Taking-and-Other-Violations-by-Palestinian-Armed-Groups-in-Israel-and-Gaza-Executive-Summary.pdf",
+          "source": "Amnesty International",
+          "headline": "Targeting Civilians: Murder, Hostage-Taking and Other Violations by Palestinian Armed Groups in Israel and Gaza (Executive Summary)",
+          "published": "2025-12-11"
+        },
+        {
+          "url": "https://www.972mag.com/hamas-narrates-gaza-war-steadfastness/",
+          "source": "+972 Magazine",
+          "headline": "‘Steadfastness’ without substance: How Hamas narrates the Gaza war today",
+          "published": "2026-01-14"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/4/uk-supreme-court-hears-appeal-against-palestine-actions-proscription",
+          "source": "Al Jazeera",
+          "headline": "UK Supreme Court hears appeal against Palestine Action’s proscription",
+          "published": "2026-11-04"
+        },
+        {
+          "url": "https://aljazeera.com/news/2026/12/15/uk-battles-hamas-in-court-over-terror-group-designation",
+          "source": "Al Jazeera",
+          "headline": "UK battles Hamas in court over ‘terror group’ designation",
+          "published": "2026-12-15"
+        },
+        {
+          "url": "https://christianpost.com/news/idf-uncovers-hamas-plans-for-oct-7-massacre-report.html",
+          "source": "The Christian Post",
+          "headline": "Documents revealing Hamas’ plans for Gaza civilians to join Oct. 7 massacre uncovered by IDF: report",
+          "published": "2024-07-02"
+        },
+        {
+          "url": "https://govextra.gov.il/media/ohzf4sdl/%D7%A4%D7%A7%D7%95%D7%93%D7%AA-%D7%9E%D7%91%D7%A6%D7%A2-%D7%9E%D7%91%D7%95%D7%9C-%D7%90%D7%9C-%D7%90%D7%A7%D7%A6%D7%90.png",
+          "source": "Israeli government website",
+          "headline": "Copy of the order dated 6 October 2023 (image, Arabic)",
+          "stance": "israeli-gov"
+        },
+        {
+          "url": "https://www.ynetnews.com/article/rywoumk11xg",
+          "source": "Ynetnews",
+          "headline": "‘Cleanse Gaza border communities’: Hamas commander exposes October 7 atrocities in new book",
+          "published": "2026-12-23"
+        },
+        {
+          "url": "https://www.memri.org/reports/commander-beit-hanoun-battalion-hamass-military-wing-towns-residents-assisted-hamass",
+          "source": "MEMRI",
+          "headline": "Commander Of Beit Hanoun Battalion In Hamas’s Military Wing: The Town’s Residents Assisted Hamas’s Fighters On October 7 And Throughout The War",
+          "published": "2026-12-28",
+          "stance": "pro-israel"
+        },
+        {
+          "url": "https://www.inss.org.il/publication/hamas-papers/",
+          "source": "INSS",
+          "headline": "Hamas’s New Document: A Narrative of Confidence, Disregard for Criticism, and an Attempt to Return to Routine",
+          "stance": "pro-israel"
+        },
+        {
+          "url": "https://www.fdd.org/analysis/2025/12/30/updated-hamas-narrative-signals-confidence-about-keeping-power/",
+          "source": "FDD",
+          "headline": "Updated Hamas narrative signals confidence about keeping power",
+          "published": "2025-12-30",
+          "stance": "pro-israel"
+        },
+        {
+          "url": "https://www.jns.org/news/world/hamas-appeal-against-uk-terror-ban-concludes-without-ruling",
+          "source": "JNS",
+          "headline": "Hamas appeal against UK terror ban concludes without ruling",
+          "stance": "pro-israel"
+        },
+        {
+          "url": "https://www.supremecourt.uk/cases/uksc-2026-0099",
+          "source": "UK Supreme Court",
+          "headline": "R (on the application of Ammori) v Secretary of State for the Home Department: case page"
+        },
+        {
+          "url": "https://arabcenterdc.org/resource/hamas-in-gaza-before-and-after-october-7-moving-the-parameters-of-governance-resistance-and-diplomacy/",
+          "source": "Arab Center Washington DC",
+          "headline": "Hamas in Gaza Before and After October 7: Moving the Parameters of Governance, Resistance, and Diplomacy",
+          "published": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "honestreporting",
       "slug": "honestreporting-israel-advocacy-propaganda-media-watchdog",
       "section": "propaganda",
