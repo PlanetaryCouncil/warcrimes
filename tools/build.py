@@ -376,8 +376,11 @@ def reader_markup(t, published):
 
 STATIC_DIRS = ('talking-about-war-crimes-is-not-antisemitic', 'antisemitism-weaponized', 'official-government-sources-exercise-extra-caution', 'img', 'video', 'archive', 'sde-teiman-riots')  # short link /sde-teiman-riots/ redirects to 09  # hand-written pages and assets, never cleaned up
 
+# entries merged into another page: old address -> (entry id, section on that page). The old address redirects; its number is retired, not reused
+MERGED = {'rafah-paramedics': ('doctors-under-fire', 'rafah-paramedics')}
+
 def main():
-    ids = {d['id'] for d in incidents} | {path(d) for d in incidents}
+    ids = {d['id'] for d in incidents} | {path(d) for d in incidents} | set(MERGED)
     # remove pages for incidents that no longer exist (only dirs we generated: they contain a marker-free index.html next to nothing else)
     for p in ROOT.iterdir():
         if p.is_dir() and (p / 'index.html').exists() and p.name not in ids and p.name not in ('tools', '.git', '.claude') + STATIC_DIRS:
@@ -394,6 +397,14 @@ def main():
                 f'<link rel="canonical" href="{SITE}{target}"><meta name="robots" content="noindex">'
                 f'<meta http-equiv="refresh" content="0; url={target}"><script>location.replace("{target}"+location.hash)</script>'
                 f'<a href="{target}">{e(plain(d["title"]))}</a>\n')
+    for gone, (into, anchor) in MERGED.items():
+        d = next(x for x in incidents if x['id'] == into); page_url = f'/{path(d)}/'; target = f'{page_url}#{anchor}'
+        og = ''.join(re.findall(r'<meta (?:property="og:|name="twitter:)[^>]*>', (ROOT / path(d) / 'index.html').read_text()))
+        old = ROOT / gone; old.mkdir(exist_ok=True)
+        (old / 'index.html').write_text(f'<!doctype html><meta charset="utf-8"><title>War Crimes Safari — moved</title>{og}'
+            f'<link rel="canonical" href="{SITE}{page_url}"><meta name="robots" content="noindex">'
+            f'<meta http-equiv="refresh" content="0; url={target}"><script>location.replace("{target}")</script>'
+            f'<a href="{target}">{e(plain(d["title"]))}</a>\n')
     # short link for 09 (Sde Teiman riots): /sde-teiman-riots/ redirects to the 09 page
     d = next(x for x in incidents if x['id'] == 'right-to-rape'); out = ROOT / path(d)
     old = ROOT / 'sde-teiman-riots'; old.mkdir(exist_ok=True)

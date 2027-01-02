@@ -10,7 +10,7 @@
   --link: #a04b2f;
 }
 * { box-sizing: border-box; margin: 0; }
-html { scroll-behavior: smooth; }
+html:focus-within { scroll-behavior: smooth; } /* clicks inside the page only: on html itself it stops links that arrive with #section from jumping there */
 body {
   background: var(--bg);
   color: var(--text);

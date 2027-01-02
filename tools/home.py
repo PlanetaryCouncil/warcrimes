@@ -104,8 +104,8 @@ MAIN = f'''<header id="top" class="home-head">
 </div>
 {grid(rest_of('beyond')) if rest_of('beyond') else ''}
 <div class="section" id="sec-closers">
-  <h2>The closers — three you haven't heard, and the newest entry</h2>
-  <p class="sub">Because everything became completely normalized.</p>
+  <h2>The closers — stories you may not have heard, and the newest entries</h2>
+  <p class="sub">Because everything became completely normalized. Looking for 22, the Rafah medics? It is now part of <a href="/doctors-under-fire/#rafah-paramedics">13, Doctors under fire</a>.</p>
 </div>
 {grid(rest)}
 <div class="section" id="sec-framing">
